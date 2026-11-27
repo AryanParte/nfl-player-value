@@ -45,42 +45,40 @@ If the owning run is conclusively stopped and its token is available, release no
 6. Update the roadmap, project status/next task, and a dated learning report. Commit only reviewed files, push the feature branch, and open or update a reviewable PR. Never merge or push directly to `main`. The initial empty-repository bootstrap is a one-time exception handled during repository creation, not permission for future direct pushes.
 7. Report the PR link, verification evidence, unresolved uncertainties, and next priority. Release the lease even after a recoverable failure. If a tool failure prevents release, report the held lease and run ID so recovery can be deliberate.
 
-For active recovery evidence, read [endpoint results](ENDPOINT_CONTROL_RESULTS.md),
-its [original design](ENDPOINT_CONTROL_DESIGN.md) and the separately frozen
-[arithmetic repair](ENDPOINT_ARITHMETIC_REPAIR_DESIGN.md). The November 25 unit
-implements a smooth, analytically centered CDF control, completes the original
-768 arm-trials and exact replay, diagnoses catastrophic cancellation, and evaluates
-one justified arithmetic repair under a new frozen plan. All 896 repaired arm-trials
-complete; all 28 objects and the manifest match in the second offline build.
-Some mean/endpoint RMSEs worsen versus polynomial despite better precision counts;
-remote mode misses remain. Do not repeat either completed preflight as unfinished
-work or silently omit adverse cases.
+For active recovery evidence, read [fixed-work results](COARSE_WORK_RESULTS.md),
+the [frozen comparison](COARSE_WORK_DESIGN.md) and [solver recovery](SVD_REPAIR_DESIGN.md).
+The November 26 unit attempts all 1,536 arm-trials and reproduces all 48 objects
+and the manifest. Increasing coarse work fixes curved precision but does not
+prevent two shared fitting failures; no original budget is selected. Rare mode
+misses and adverse error comparisons remain. Do not repeat completed studies as
+unfinished work or hide their negative decisions.
 
-The original correlated case has only 2/32 joint coverage despite finding both
-modes in every trial. High-precision and Gaussian-quadrature tests reproduce its
-rounding defect. The repair gives 32/32 precision and 30/32 joint coverage on fresh
-randomizations, but stronger-curvature precision is 23/32. Nine endpoint
-error-plus-allowance sums exceed tolerance; mean checks pass. Coefficient norms
-are modest and the coarse term dominates the remaining variance. Both versions
-are rejected for progression. Small screens and exact replay are not calibration.
+A separately frozen, opt-in verified SVD fallback recovers case 6/trial 24 at all
+three budgets with exact repetition. Default successful fit records and historical
+plans remain unchanged. Case 11 receives an independent matrix diagnosis only.
+Consumed failure recovery is not fresh coverage, budget selection or player
+admission. The original rejected report stays immutable.
 
-Next freeze a bounded work/precision/convergence comparison of the unchanged
-repaired coarse integrator. Declare alternatives and work caps, independent fresh
-randomizations and representative known answers before evaluation. Measure the
-accuracy/cost relationship rather than assuming more work fixes it. Keep consumed
-geometries as regressions; preserve model, prior, intervals and acceptance rules.
-No automatic sample increases, favorable-seed retries or diagnostic winner selection.
-Full numerical coverage, archived comparison, unfinished 192-fit player calibration
-and observational admission remain necessary. Week 10 stays sealed and the archive
-still ends November 7 evening. Defense and qualification remain required.
+Next freeze one fixed repaired candidate and fresh numerical confirmation with
+all regressions, new draws/geometries and unchanged gates. The 2,048-point setting
+is a cost-supported hypothesis, not a selected global winner. Full numerical
+certification, archived comparison, unfinished 192-fit player calibration and
+observational admission remain necessary. Week 10 stays sealed; the current
+archive still ends November 7 evening. Defense and qualification remain required.
 
-The owner merged #37 during the run; origin main is 9c8d2fd and #38 now targets
-main directly. Inspect actual PR/review/CI state each run. November 25 metadata
-still shows no Pages site; the latest returned production run is the November 24
-first-bootstrap failure. Browser sign-in was last verified November 24. The
-connector lacks dispatch/Pages configuration. Authenticated bootstrap is an
-independent operational blocker, not a reason to stop modeling. Keep the development
-automation's identity/schedule unchanged.
+The owner merged #38 during this run; origin main is 1c49d2a and #39 targets main.
+The last push is blocked on Git authentication/transport; repair/final evidence
+commits are preserved locally and #39 remains draft at d013d13. Restore normal
+push, inspect final-head CI and mark ready only after the full change reaches
+GitHub. Do not overwrite local commits or mistake original producer CI for repair
+validation. Inspect actual PR/review/CI state each run. November 26 metadata still shows no
+Pages site; latest returned production is the November 24 first-bootstrap failure.
+A fresh browser check is signed out, GitHub CLI is unavailable and the connector
+lacks dispatch/Pages configuration. Authenticated bootstrap is an independent
+operational blocker, not a reason to stop modeling. Preserve development automation
+identity/schedule. Use the existing environment for checks:
+`make check PYTHON=.venv/bin/python`; do not install duplicate dependencies because
+the system Python lacks the project's development tools.
 
 No zero-likelihood substitution, arbitrary jitter, changed prior or favorable seed
 selection is permitted. Preserve negative season values and benchmark covariance.

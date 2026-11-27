@@ -642,3 +642,40 @@ more tests but makes each individual flag harder to trigger, reducing power. It
 does not strengthen evidence of nominal coverage. Preserve the frozen arithmetic
 and results; interpret every small-screen pass only as absence of a severe flag
 at the declared low-powered threshold, never proof of 95% numerical coverage.
+
+## November 26 work/precision selection contract
+
+Design bc35b36 precedes producer d013d13 and new outcomes. Each of three fixed
+budgets requests 32 trials on sixteen known-answer geometries (1,536 arm-trials;
+512 matched triplets). Cases 0–13 are consumed regressions; 14–15 are fresh
+geometries for this selection study. Common fitting/pilot inputs and separate
+final random domains are validated, including exact target-call accounting.
+Known-answer signed integrals, corrupted budgets/selection receipts and complete
+case-universe checks precede scientific draws.
+
+Precision remains .01 posterior SD/.001 endpoint CDF including numerical error,
+with at least 90% successes and complete confidence construction in every case.
+Family severe-undercoverage alpha .01 is split across all 48 arm/case tests, or
+336 marginal tests. This controls false flags across the larger comparison while
+reducing per-test power; it does not establish 95% coverage. A globally passing
+budget is selected by the frozen ascending work order for fresh confirmation,
+never per-case fallback or immediate numerical/football admission.
+
+The [results](COARSE_WORK_RESULTS.md) retain every failed/unattempted trial and
+adverse comparison. Matched error changes are descriptive comparisons of complete
+allocation/integration procedures, not proof of a theoretical QMC rate. Repeated
+offline builds establish reproducibility, not twice the validation sample size.
+The saved preflight remains inadmissible to the archived NFL runner. Full numerical
+coverage, archived comparison, player calibration and observational attribution
+review remain necessary before any contribution module or ranked publication.
+
+
+All 1,536 arm-trials are attempted; six arm-trials fail on two shared SVD matrices.
+No budget is selected. Both original builds reproduce all 48 objects and the
+manifest. The separately frozen solver recovery uses independent QR/identity
+checks, then only case 6/trial 24 at each budget, repeated exactly. All three
+recoveries pass precision and contain known answers, with fallback evidence
+recorded. Case 11 has an independent matrix diagnosis only. These consumed controls
+cannot revise the parent decision or count as fresh numerical coverage. A new
+fixed candidate and fresh confirmation must be frozen before future outcomes;
+full numerical certification and player calibration remain separate requirements.

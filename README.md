@@ -8,23 +8,24 @@ not yet constitute an admitted player-value ranking.
 
 ## Current status
 
-The November 25 [endpoint-control recovery](docs/ENDPOINT_CONTROL_RESULTS.md)
-identifies and repairs floating-point cancellation in the numerical reference.
-Independent high-precision tests verify the arithmetic correction. The repaired
-correlated case passes 32/32 precision checks, but a stronger fresh curved case
-passes only 23/32; progression to full numerical certification remains blocked.
-**No CAVAA module or MVP ranking is admitted.**
+The November 26 [work/precision study and solver recovery](docs/COARSE_WORK_RESULTS.md)
+complete three fixed-budget comparisons. Doubling computation fixes the curved-case
+precision screens, but shared fitting failures block every original budget.
+A separately frozen, verified SVD fallback recovers the selected consumed failure
+at all three budgets with exact replay. That is numerical recovery, not fresh
+calibration. **No CAVAA module or MVP ranking is admitted.**
 
 First-unit/equal-player/opportunity-weighted benchmarks, negative contributions and
 cumulative accounting remain intact for 57 QBs / 122 archived games ending November 7
-evening. All 17 modules remain unadmitted. Next freeze a bounded coarse-integration
-work/precision comparison with the repaired method and unchanged accuracy/coverage
-rules. Full numerical and player validation, participation, defense/comparability
-and scored history remain unfinished. Explorer still needs authenticated bootstrap.
+evening. All 17 modules remain unadmitted. Next freeze a fixed repaired candidate
+for fresh numerical confirmation, then complete numerical/player validation.
+Participation, defense/comparability and scored history remain unfinished.
+Explorer still needs authenticated bootstrap; a fresh browser check is signed out.
 
-The owner merged #37; [PR #38](https://github.com/AryanParte/nfl-player-value/pull/38)
-now targets main. See [milestones](docs/MILESTONES.md) and the
-[learning report](docs/learning/2026-11-25.md). Week 10 stays sealed.
+The owner merged #38; [PR #39](https://github.com/AryanParte/nfl-player-value/pull/39)
+now targets main; final push is blocked on Git authentication/transport, so it
+remains draft. See [milestones](docs/MILESTONES.md) and the
+[learning report](docs/learning/2026-11-26.md). Week 10 stays sealed.
 The summaries below describe historical snapshots, not current source freshness.
 
 Benchmark/qualification contracts, immutable source capture, pregame first-unit

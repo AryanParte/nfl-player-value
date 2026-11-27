@@ -1,0 +1,94 @@
+{
+  "run_date": "2026-11-26",
+  "recorded_at_utc": "2026-11-26T23:47:35.138719+00:00",
+  "main_sha": "1c49d2abf33d1c8368af1c76580fa1deab36ee10",
+  "parent_pr": 38,
+  "parent_state": "owner-merged during this run; initially open with no reviews or comments",
+  "parent_head": "9b96296128210b53218e6f7108d6b52ec65d41ee",
+  "parent_ci": {
+    "run": 45736253035,
+    "conclusion": "success"
+  },
+  "pr": "https://github.com/AryanParte/nfl-player-value/pull/39",
+  "base": "main",
+  "design_commit": "bc35b36",
+  "producer": "d013d13841c81dd2cbbbb6a50898841487e3671a",
+  "producer_ci": {
+    "run": 45912168256,
+    "jobs": [
+      {
+        "name": "contracts (3.11)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.12)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.13)",
+        "conclusion": "success"
+      },
+      {
+        "name": "dashboard",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "has_pages": false,
+  "latest_returned_production": {
+    "run": 45520666532,
+    "created_at": "2026-11-25T00:46:16Z",
+    "conclusion": "failure",
+    "known_reason": "first manual run requires bootstrap; same previously diagnosed failure"
+  },
+  "participation_feed": {
+    "url": "https://api.github.com/repos/nflverse/nflverse-data/releases/71636554",
+    "asset_count": 46,
+    "assets_named_2026": [],
+    "updated_at": "2026-02-10T18:54:08Z",
+    "limitation": "release metadata only, not all-provider absence or verified game coverage"
+  },
+  "admission": {
+    "modules": 17,
+    "admitted": 0
+  },
+  "original_model_sha256": "d5179596e957d1a7b2bc1d7c17cdee953f46b4cf2297bfdabe426c9096e89a21",
+  "original_predictions_sha256": "0c8c27b6d1001db0d881635d05989fe551730daadf76ba416be84492824d4a13",
+  "original_artifact_hashes_verified": true,
+  "nfl_outcomes_read": false,
+  "automation_changed": false,
+  "other_repository_changed": false,
+  "purchases": 0,
+  "dependencies_added": 0,
+  "initial_main_sha": "9c8d2fd7ff5594d92e5b0d33d3f87c8a5d19f1bf",
+  "owner_merge_observed_at_utc": "2026-11-27T00:19:53.139635+00:00",
+  "browser_access": {
+    "checked_at_utc": "2026-11-27T00:26:02.962603+00:00",
+    "signed_in": false,
+    "evidence": "fresh repository page shows Sign in and sign-in-required controls",
+    "github_cli_available": false,
+    "connector_dispatch_or_pages_config_available": false,
+    "deployment_mutation": false
+  },
+  "publication_check_at_utc": "2026-11-27T01:03:03.154680+00:00",
+  "repair_producer": "41edca52768211d8f38e46dfc9e962f095682ed8",
+  "repair_producer_ci": {
+    "workflow_runs": [],
+    "reason": "repair commit remains local; branch push blocked"
+  },
+  "publication": {
+    "remote_head": "d013d13841c81dd2cbbbb6a50898841487e3671a",
+    "pr_draft": true,
+    "reviews": 0,
+    "issue_comments": 0,
+    "normal_push_attempts_failed": 2,
+    "https_attempt_rewritten_to_ssh_failed": true,
+    "exact_https_override_result": "authentication failed: invalid username or token",
+    "direct_ssh_22_result": "connection timed out",
+    "direct_ssh_443_result": "connection timed out",
+    "configuration_changed": false,
+    "force_push": false,
+    "automatic_approval_rejection": false,
+    "next_action": "Restore Git authentication/transport, then push preserved local feature branch and inspect final-head CI; keep PR draft until complete."
+  }
+}

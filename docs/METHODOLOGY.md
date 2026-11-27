@@ -548,3 +548,29 @@ same signed CDF increment directly and uses stable centering. It preserves exact
 zero directions for constant auxiliary responses. Large coefficients are neither
 silently capped nor used as a score/admission rule. Independent high-precision
 arithmetic checks precede new randomizations; the rejected version remains archived.
+
+## November 26 fixed computational budgets
+
+The [frozen computation study](COARSE_WORK_DESIGN.md) compares the same repaired
+endpoint integrator at 1,024, 2,048 and 4,096 coarse points per replicate. These
+are numerical work settings, not alternative player-effect priors or shrinkage
+penalties. Training, proposal fitting and allocation-pilot inputs are identical;
+evaluation randomness is separate. The finite allocation is recomputed at each
+total budget while component probability masses continue to weight their means.
+Every signed correction and negative contribution remains intact.
+
+The lowest-work setting that clears every declared case may proceed only to a
+new frozen confirmation. A collection of per-case winners cannot form a usable
+method. Increased work is explicitly bounded before outcomes; no failed trial is
+topped up automatically. Expected-point targets, first-unit/equal-player/
+opportunity-weighted comparisons, eligibility and all season ledgers are unchanged.
+See [results](COARSE_WORK_RESULTS.md) for the actual decision and limitations.
+
+
+The comparison completes with no global passing budget. Extra coarse points fix
+curved-case precision but do not prevent SVD convergence failures during fitting.
+The separately frozen [solver recovery](SVD_REPAIR_DESIGN.md) adds an explicit
+opt-in, verified GESVD fallback for numerical factorization only. It preserves
+ridge fitting, the probability target, all sample counts and the old primary-only
+success path. It does not change player regularization or attribution. Selected
+consumed controls verify recovery; they do not select a budget or certify a model.
