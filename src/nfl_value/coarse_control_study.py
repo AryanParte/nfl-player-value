@@ -79,6 +79,21 @@ def plain_reference(total, contrasts, shifts, plan, sampling):
 
 
 def validate_point_fit(fit, sampling, entropy, plan, columns, endpoint_settings=None):
+    from nfl_value.stable_svd import validate_svd_evidence
+
+    policy = plan.get("control_svd_policy", "primary")
+    if (
+        policy not in ("primary", "gesdd_then_verified_gesvd_v1")
+        or (policy == "primary" and "control_svd" in fit)
+        or (
+            policy != "primary"
+            and (
+                not isinstance(fit.get("control_svd"), dict)
+                or fit["control_svd"].get("policy") != policy
+            )
+        )
+    ):
+        raise ValueError("fitted control SVD policy differs")
     dimension = len(sampling.mean)
     width = len(sampling.components("stabilized-mixture")) * (
         1 + dimension + dimension * (dimension + 1) // 2
@@ -100,6 +115,11 @@ def validate_point_fit(fit, sampling, entropy, plan, columns, endpoint_settings=
         width = basis.width
     elif "endpoint_basis" in fit or "endpoint_basis_sha256" in fit:
         raise ValueError("endpoint controls not part of this arm")
+    if policy != "primary":
+        validate_svd_evidence(
+            {k: v for k, v in fit["control_svd"].items() if k != "policy"},
+            (plan["training_nodes"], width),
+        )
     coefficients = np.asarray(fit["coefficients"], float)
     if (
         coefficients.shape != (width, columns)

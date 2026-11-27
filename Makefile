@@ -57,7 +57,9 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  src/nfl_value/component_allocation.py tests/test_component_allocation.py \
  src/nfl_value/endpoint_controls.py tests/test_endpoint_controls.py \
  src/nfl_value/cdf_increment.py tests/test_cdf_increment.py \
- src/nfl_value/coarse_work.py tests/test_coarse_work.py
+ src/nfl_value/coarse_work.py tests/test_coarse_work.py \
+ src/nfl_value/stable_svd.py tests/test_stable_svd.py \
+ scripts/replay_svd_failure.py scripts/diagnose_control_svd.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests

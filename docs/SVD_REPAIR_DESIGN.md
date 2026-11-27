@@ -28,6 +28,12 @@ and Frobenius orthogonality defects. Record the selected driver and fallback
 verification so a repair is not silent. Preserve the old success path numerically.
 An exception from the fallback must remain an explicit failed trial.
 
+Implementation policy: the repair is opt-in through
+`control_svd_policy=gesdd_then_verified_gesvd_v1`. All existing frozen plans retain
+the original primary-only solver and exactly the old successful fit record. An
+unknown policy fails explicitly. The consumed repair controls use this one stated
+policy override; they are not saved as a rerun of the original plan/report.
+
 ## Verification before repaired evaluation
 
 - Independent small rank-deficient and collinear synthetic fixtures with known

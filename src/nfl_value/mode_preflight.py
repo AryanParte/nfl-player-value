@@ -550,6 +550,7 @@ def validate_case(case, initial, truth, plan, target=None):
                     nodes=plan["training_nodes"],
                     relative_ridge=plan["relative_ridge"],
                     endpoint_settings=endpoint_settings,
+                    svd_policy=plan.get("control_svd_policy", "primary"),
                 ).record()
                 if json_bytes(replay) != json_bytes(r["fit"]):
                     raise ValueError("endpoint fitting evidence does not reconstruct")
