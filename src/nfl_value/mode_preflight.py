@@ -60,10 +60,22 @@ ENDPOINT_PLAN_HASH = "0dbab8e1f87cddf352b85ef627e33ea56e986e586dfb2755579efd3ff5
 ENDPOINT_REPAIR_PLAN_HASH = "98b684b106f66f79f06ed7b8b8f9b04a8c1a2d33aea5df52f76cd145f7302cbc"
 
 
+REPAIRED_WORK_PLAN_HASH = "147381d441a9c6ca32746a016b00fc008fab9b07772142327bf4c34b0bd5aac9"
+
+
+def repaired_work_plan(plan):
+    return plan["experiment"] == "repaired-work-preflight-v1"
+
+
 def endpoint_plan(plan):
-    return work_plan(plan) or plan["experiment"] in (
-        "endpoint-control-preflight-v1",
-        "endpoint-control-preflight-v2",
+    return (
+        work_plan(plan)
+        or repaired_work_plan(plan)
+        or plan["experiment"]
+        in (
+            "endpoint-control-preflight-v1",
+            "endpoint-control-preflight-v2",
+        )
     )
 
 
@@ -116,7 +128,9 @@ def arms(plan):
 
 def validate_plan(plan):
     expected = (
-        WORK_PLAN_HASH
+        REPAIRED_WORK_PLAN_HASH
+        if repaired_work_plan(plan)
+        else WORK_PLAN_HASH
         if work_plan(plan)
         else ENDPOINT_REPAIR_PLAN_HASH
         if plan["experiment"] == "endpoint-control-preflight-v2"

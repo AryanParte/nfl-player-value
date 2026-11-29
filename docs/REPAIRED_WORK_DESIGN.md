@@ -65,6 +65,11 @@ family rule is unchanged, and its smaller denominator makes each individual flag
 more stringent. Preserve nominal .95, the existing exact lower-tail binomial
 screen and wrong-endpoint diagnostics. Report counts plus exact 95% binomial
 intervals to expose the finite trial population's uncertainty.
+These are pointwise intervals for independent identical randomized procedures,
+not simultaneous guarantees. If the overall time budget censors any attempts,
+retain those attempts as noncoverage but mark the intervals descriptive: that
+censoring breaks the independent identical binomial interpretation. This caveat
+does not alter the frozen screen or requested denominator.
 
 The global confirmation passes only if every case passes. A pass authorizes
 planning the full numerical coverage/archived comparison stage, not NFL access,
