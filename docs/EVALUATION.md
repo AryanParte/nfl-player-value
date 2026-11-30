@@ -679,3 +679,34 @@ recorded. Case 11 has an independent matrix diagnosis only. These consumed contr
 cannot revise the parent decision or count as fresh numerical coverage. A new
 fixed candidate and fresh confirmation must be frozen before future outcomes;
 full numerical certification and player calibration remain separate requirements.
+
+## November 29 fresh repaired-reference confirmation
+
+Design `648d49d` and the [frozen plan](../config/repaired-work-preflight-v1.json)
+precede numerical producer `c8bb6c2` and new draws. One candidate requests 128
+randomizations on each of 18 cases (2,304 total). Cases 0–15 reuse geometries,
+not randomizations; cases 16–17 introduce two specified geometries. The .01 SD
+mean and .001 endpoint-CDF tolerances, complete-construction rule, 90% per-case
+precision requirement and severe-undercoverage formulas remain fixed. There are
+18 joint tests at .01/18 and 126 marginal tests at .01/126: two separate families
+with alpha .01 each, not a combined .01 guarantee (union bound .02). No per-case
+method selection or top-up.
+
+Report pointwise exact binomial intervals as finite-sample diagnostics, not a
+new acceptance gate or simultaneous guarantee. Unattempted trials remain in the
+requested denominator; if the global time budget censors trials, the binomial
+interpretation is explicitly inapplicable and these intervals are descriptive.
+Independent offline reconstruction must reproduce the full object set and
+manifest, but does not double the coverage sample size. Tests verify streamed
+records against the existing engine, block corruption and complete-case indexing,
+and rejection of this report before NFL inputs. Football calibration and admission
+cannot be inferred from this numerical confirmation.
+
+The [completed confirmation](REPAIRED_WORK_RESULTS.md) passes all eighteen frozen
+case screens, with 2,304 completed trials, 2,295 precision successes and nine
+retained precision failures. Three fresh SVD fallbacks verify successfully.
+Both full semantic traversals and all 54 objects plus the manifest reproduce.
+Minimum marginal coverage remains 114/128; small-screen nonrejection does not
+certify nominal 95% coverage. A separately frozen, powered numerical-validation
+stage, archived comparison and player calibration remain prerequisites. No NFL
+input, player prior, benchmark, qualification or admission decision changes.

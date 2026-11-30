@@ -45,40 +45,50 @@ If the owning run is conclusively stopped and its token is available, release no
 6. Update the roadmap, project status/next task, and a dated learning report. Commit only reviewed files, push the feature branch, and open or update a reviewable PR. Never merge or push directly to `main`. The initial empty-repository bootstrap is a one-time exception handled during repository creation, not permission for future direct pushes.
 7. Report the PR link, verification evidence, unresolved uncertainties, and next priority. Release the lease even after a recoverable failure. If a tool failure prevents release, report the held lease and run ID so recovery can be deliberate.
 
-For active recovery evidence, read [fixed-work results](COARSE_WORK_RESULTS.md),
-the [frozen comparison](COARSE_WORK_DESIGN.md) and [solver recovery](SVD_REPAIR_DESIGN.md).
-The November 26 unit attempts all 1,536 arm-trials and reproduces all 48 objects
-and the manifest. Increasing coarse work fixes curved precision but does not
-prevent two shared fitting failures; no original budget is selected. Rare mode
-misses and adverse error comparisons remain. Do not repeat completed studies as
-unfinished work or hide their negative decisions.
+For active recovery evidence, read [the original rejected comparison](COARSE_WORK_RESULTS.md),
+[solver recovery](SVD_REPAIR_DESIGN.md), the [fresh frozen design](REPAIRED_WORK_DESIGN.md)
+and its [completed confirmation](REPAIRED_WORK_RESULTS.md).
+The November 26 comparison attempted all 1,536 arm-trials and reproduced all 48
+objects plus the manifest. Its selection remains none. Consumed solver recovery
+is separate evidence, not a revision of that rejection or fresh calibration.
 
-A separately frozen, opt-in verified SVD fallback recovers case 6/trial 24 at all
-three budgets with exact repetition. Default successful fit records and historical
-plans remain unchanged. Case 11 receives an independent matrix diagnosis only.
-Consumed failure recovery is not fresh coverage, budget selection or player
-admission. The original rejected report stays immutable.
+The November 29 confirmation uses one fixed repaired 2,048-point candidate,
+128 fresh trials on each of 18 cases, unchanged precision/interval procedures,
+and complete failure retention. The [completed results](REPAIRED_WORK_RESULTS.md)
+pass all 18 case screens: 2,304 constructions, 2,295 precision successes, nine
+retained precision failures and three successfully verified fresh SVD fallbacks.
+Both semantic traversals and all 54 objects plus the manifest reproduce exactly.
+Do not rerun this completed screen. Freeze the full numerical-validation stage
+using the documented power/cost evidence and fresh randomness before new outcomes.
+The lowest marginal coverage is 114/128; nonrejection by a low-powered screen does
+not certify 95% coverage. Never count reconstruction as extra randomized trials.
 
-Next freeze one fixed repaired candidate and fresh numerical confirmation with
-all regressions, new draws/geometries and unchanged gates. The 2,048-point setting
-is a cost-supported hypothesis, not a selected global winner. Full numerical
-certification, archived comparison, unfinished 192-fit player calibration and
-observational admission remain necessary. Week 10 stays sealed; the current
-archive still ends November 7 evening. Defense and qualification remain required.
+Full numerical certification, archived comparison, unfinished 192-fit player
+calibration and observational admission remain necessary. The archive still ends
+November 7 evening; the sealed Week 10 evaluation and saved model inputs remain
+untouched. Defense, cross-position comparability and qualification remain required.
+The production readiness capture is separate from statistical validation.
 
-The owner merged #38 during this run; origin main is 1c49d2a and #39 targets main.
-The last push is blocked on Git authentication/transport; repair/final evidence
-commits are preserved locally and #39 remains draft at d013d13. Restore normal
-push, inspect final-head CI and mark ready only after the full change reaches
-GitHub. Do not overwrite local commits or mistake original producer CI for repair
-validation. Inspect actual PR/review/CI state each run. November 26 metadata still shows no
-Pages site; latest returned production is the November 24 first-bootstrap failure.
-A fresh browser check is signed out, GitHub CLI is unavailable and the connector
-lacks dispatch/Pages configuration. Authenticated bootstrap is an independent
-operational blocker, not a reason to stop modeling. Preserve development automation
-identity/schedule. Use the existing environment for checks:
-`make check PYTHON=.venv/bin/python`; do not install duplicate dependencies because
-the system Python lacks the project's development tools.
+The owner merged #39 at d013d13; three later local repair/evidence commits were
+preserved and published through [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40),
+based on main 616145c. Normal SSH push works; both preserved repair and new
+producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
+and CI state each run rather than assuming old push or merge blockers remain.
+Never merge or rewrite history yourself. The resumed run followed the documented
+lease recovery and preserved the old metadata; age alone remains insufficient.
+
+Pages is configured for GitHub Actions and the existing environment permits main
+only. The first authorized bootstrap reaches source readiness, then fails on
+three started games missing PBP; publication is skipped. After the PBP source
+updates, a second explicit bootstrap reconciles 177 games but blocks on newly due
+`2026_12_LV_CLE` without PBP at 01:20:05 UTC November 30. Both diagnostics are
+hash-verified. Wait for complete source evidence before another explicit bootstrap,
+then verify remote retention/replay and the live site. Do not weaken readiness or
+claim that Pages configuration is deployment.
+The [production runbook](PRODUCTION_REFRESH.md) records this independent blocker.
+Keep the existing daily automation identity and 7:30 PM America/New_York schedule.
+Use `make check PYTHON=.venv/bin/python`; do not install duplicate dependencies
+because system Python lacks the project's development tools.
 
 No zero-likelihood substitution, arbitrary jitter, changed prior or favorable seed
 selection is permitted. Preserve negative season values and benchmark covariance.

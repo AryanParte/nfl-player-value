@@ -8,24 +8,26 @@ not yet constitute an admitted player-value ranking.
 
 ## Current status
 
-The November 26 [work/precision study and solver recovery](docs/COARSE_WORK_RESULTS.md)
-complete three fixed-budget comparisons. Doubling computation fixes the curved-case
-precision screens, but shared fitting failures block every original budget.
-A separately frozen, verified SVD fallback recovers the selected consumed failure
-at all three budgets with exact replay. That is numerical recovery, not fresh
-calibration. **No CAVAA module or MVP ranking is admitted.**
+The November 29 [repaired-reference confirmation](docs/REPAIRED_WORK_RESULTS.md)
+completes all 2,304 known-answer trials and passes all 18 frozen case screens.
+Nine precision failures remain recorded; three fresh SVD failures recover through
+the verified fallback. Two offline builds reproduce all 54 objects and the
+manifest. Marginal coverage falls as low as 114/128, so these low-powered screens
+do not certify nominal 95% coverage. The original rejected comparison is preserved.
+**No CAVAA module or MVP ranking is admitted.**
 
 First-unit/equal-player/opportunity-weighted benchmarks, negative contributions and
 cumulative accounting remain intact for 57 QBs / 122 archived games ending November 7
-evening. All 17 modules remain unadmitted. Next freeze a fixed repaired candidate
-for fresh numerical confirmation, then complete numerical/player validation.
-Participation, defense/comparability and scored history remain unfinished.
-Explorer still needs authenticated bootstrap; a fresh browser check is signed out.
+evening. Player calibration, participation, defense/comparability and scored history
+remain unfinished. The sealed Week 10 model evaluation is unchanged.
 
-The owner merged #38; [PR #39](https://github.com/AryanParte/nfl-player-value/pull/39)
-now targets main; final push is blocked on Git authentication/transport, so it
-remains draft. See [milestones](docs/MILESTONES.md) and the
-[learning report](docs/learning/2026-11-26.md). Week 10 stays sealed.
+The owner merged #39 at its original producer. Preserved local repair/evidence
+commits and this new unit are on [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40);
+normal push and producer CI work. Pages now uses GitHub Actions, but two authorized
+bootstrap attempts fail source readiness and publish nothing. The latest reconciles
+177 games and blocks on one newly due game without PBP. See
+[milestones](docs/MILESTONES.md), [learning](docs/learning/2026-11-29.md) and the
+[production runbook](docs/PRODUCTION_REFRESH.md). No automation schedule changed.
 The summaries below describe historical snapshots, not current source freshness.
 
 Benchmark/qualification contracts, immutable source capture, pregame first-unit
@@ -104,9 +106,10 @@ November 7 adds the [independent Explorer refresh and publication workflow](docs
 It captures sources, tests the restored website, rechecks freshness, verifies an
 independent release-asset download before exposing the archive, and requests Pages
 deployment only after the gates pass. It preserves prior releases and never
-publishes CAVAA scores. Activation and hosted end-to-end validation remain pending;
-PRs #18 and #19 have since been merged by the owner. Hosted activation remains
-unverified; an Explorer release would still not be an admitted CAVAA leaderboard.
+publishes CAVAA scores. PRs #18 and #19 were subsequently merged by the owner.
+Pages was configured on November 29; the first bootstrap then failed source
+readiness. Remote retention and actual deployment remain unverified. An Explorer
+release would still not be an admitted CAVAA leaderboard.
 
 **No real CAVAA ranking is produced yet.** Broader stint verification, defensive
 validation, calibrated player uncertainty, attribution/admission, ranking/history

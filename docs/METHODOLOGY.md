@@ -574,3 +574,31 @@ opt-in, verified GESVD fallback for numerical factorization only. It preserves
 ridge fitting, the probability target, all sample counts and the old primary-only
 success path. It does not change player regularization or attribution. Selected
 consumed controls verify recovery; they do not select a budget or certify a model.
+
+## November 29 repaired-reference confirmation
+
+The [frozen confirmation](REPAIRED_WORK_DESIGN.md) tests one fixed repaired
+procedure, with 2,048 coarse points per replicate and the explicitly verified SVD
+fallback. It retains independent fitting, pilot and evaluation domains, signed
+integrals, probability masses, the original ridge objective and numerical bounds.
+The streamed runner reuses the same numerical trial and semantic validators;
+bounded record blocks preserve the complete logical case and unchanged object cap.
+It is not another statistical model or a new way of assigning team EPA to players.
+
+Fresh randomizations across consumed stress geometries provide new procedural
+evidence, while two frozen new geometries test limited within-family transfer.
+Neither establishes coverage across arbitrary NFL posteriors. The report cannot
+authorize archived NFL computation or admit CAVAA. The current season-level QB
+contrast still allocates its estimated effect over observed opportunities; its
+game ledger is not independently measured game-by-game player performance.
+Numerical reliability, player uncertainty and observational attribution remain
+separate claims.
+
+The [completed confirmation](REPAIRED_WORK_RESULTS.md) passes all eighteen frozen
+case screens, with 2,304 completed trials, 2,295 precision successes and nine
+retained precision failures. Three fresh SVD fallbacks verify successfully.
+Both full semantic traversals and all 54 objects plus the manifest reproduce.
+Minimum marginal coverage remains 114/128; small-screen nonrejection does not
+certify nominal 95% coverage. A separately frozen, powered numerical-validation
+stage, archived comparison and player calibration remain prerequisites. No NFL
+input, player prior, benchmark, qualification or admission decision changes.

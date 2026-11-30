@@ -9,13 +9,49 @@ are unchanged. A successful deployment cannot substitute for attribution evidenc
 
 ## Activation and access
 
+**November 29 current state:** authenticated owner access is available through
+Chrome. Pages now uses **GitHub Actions**, with HTTPS enforced and the existing
+`github-pages` environment allowing only the `main` branch and no tags. No new
+workflow, credential, paid service or schedule was created. The historical
+signed-out observations below no longer describe this session.
+
+The authorized first bootstrap [run 46320511433](https://github.com/AryanParte/nfl-player-value/actions/runs/46320511433)
+uses reviewed main `616145c`. Offline checks and the explicit bootstrap prerequisite
+pass. Source readiness then blocks capture-to-candidate progression: 174 completed
+games reconcile, but `2026_12_NE_LAC`, `2026_12_SEA_SF` and `2026_12_WAS_ARI` are
+started and missing PBP at `2026-11-29T22:58:21.356151+00:00`. Publication is skipped;
+no release, deployable candidate or live Explorer is claimed. This is the existing
+conservative whole-candidate policy, not a permission to omit started games.
+
+The 6,913-byte diagnostic artifact was downloaded and its GitHub SHA-256 verified:
+`6cf73649871a2d625f68609a4c0e0645c0add12de4a11adb30fcd2dec3510a46`.
+The PBP asset subsequently changes from its 22:01 UTC version to
+`2026-11-30T01:01:17Z`, with SHA-256
+`28f7838d17d5bbd3b1f2b1579a853c57dbbf5c5081f05f9680252e811191dcc7`.
+That changed evidence justifies one second explicit bootstrap from the same main:
+[run 46334034273](https://github.com/AryanParte/nfl-player-value/actions/runs/46334034273).
+It passes offline/prerequisite checks, then blocks at cutoff
+`2026-11-30T01:20:05.521272+00:00`: 177 completed games reconcile, while newly due
+`2026_12_LV_CLE` has no PBP. Publish is skipped again. The new 6,973-byte diagnostic
+ZIP verifies against `fd539286cfd04f30d8393a9da68494726fbf67a4c3e64c2b6370f7f42d76c8ab`.
+The source's changed timestamp alone does not certify complete candidate coverage.
+
+See the [operational audit](audits/2026-11-29-operations.json). Reattempt the explicit
+first bootstrap from main only after all started games have complete source
+evidence; do not blindly retry the unchanged coverage or omit the pending game.
+Remote release retention/replay and live-site verification still await a successful
+candidate. Production source capture is separate from model validation: these
+readiness diagnostics do not update model inputs or evaluate the sealed holdout.
+
+The entries below preserve the prior access and failure history.
+
 PRs #18 and #19 were merged by the owner on November 7; merged main CI passed.
-A subsequent inspection found no production run, a signed-out browser and a
-Pages Site not found response. Activation remains unverified. In this repository's
-Settings → Pages, choose **GitHub Actions** as the publishing source. Configure
-the `github-pages` environment for main only. No custom domain, secret or paid
-service is required for a public repository. This document does not claim those
-settings have been configured or that deployment has succeeded.
+The first subsequent inspection found no production run, a signed-out browser
+and a Pages Site not found response. At that check, Pages configuration and
+deployment were both unverified. The remaining setup was GitHub Actions as the
+Pages source and a main-only `github-pages` environment. The November 29 check
+above supersedes that configuration blocker; successful deployment is still open.
+No custom domain, secret or paid service is required for this public repository.
 
 November 10 access check: the repository API still reports `has_pages: false`.
 The in-app browser visibly shows **Sign in** and **No releases published** on the
