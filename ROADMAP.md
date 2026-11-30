@@ -2,6 +2,19 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## November 30 verified Explorer deployment
+
+The [live Explorer](https://aryanparte.github.io/nfl-player-value/) is verified
+from the existing production workflow: 178 completed games, 21,773 plays and
+621 observed players, with every CAVAA score explicitly unavailable. Hosted
+retention, downloaded archive replay, final freshness checks and publication
+pass. One bounded retry resolves an anonymous API rate-limit failure without
+changing code or readiness rules. Future refreshes use `bootstrap=false`; the
+existing independent timer is unchanged and its next success remains unobserved.
+This completes Explorer deployment, not the original ranking objective. The
+[powered numerical study](docs/POWERED_REFERENCE_DESIGN.md) is running on its
+frozen producer; scoring and player calibration remain the critical path.
+
 ## November 7 execution reset: scoring first
 
 The target arrived without a usable CAVAA ranking. The dated sections below are

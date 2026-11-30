@@ -1,6 +1,6 @@
 # Project status
 
-Updated for the November 29, 2026 run (America/New_York).
+Updated November 30, 2026 (America/New_York); powered study in progress.
 
 ## Current scoring milestone
 
@@ -58,40 +58,40 @@ replace the cross-position objective; unsupported contributions remain unavailab
 
 ## Deployment and execution state
 
-The owner merged #39 at d013d13, excluding three preserved local repair/evidence
-commits. Those commits now reach GitHub through
-[PR #40](https://github.com/AryanParte/nfl-player-value/pull/40), based on main
-616145c. Normal SSH push works. No merge, force-push or discarded work. The owner
-confirmed resumption; the interrupted lease metadata was archived under the
-workflow's recovery procedure before the new common-Git lease was acquired.
+**November 30: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
+The existing production workflow on main `616145c` completes hosted build,
+actual-release browser checks, immutable release retention, remote download/replay,
+final freshness verification and Pages publication. Its 21:13:51 UTC cutoff
+reconciles 178 completed games, 21,773 included plays and 621 observed players.
+A separate live browser inspection confirms that snapshot and explicit missing
+scores for all 17 unadmitted modules. Eighteen role cells remain unresolved.
+This is an exploratory product milestone, not the requested MVP leaderboard.
 
-Authenticated Chrome owner access is available. Pages is configured for GitHub
-Actions and the existing deployment environment already allows only main, no tags.
-The first authorized [bootstrap](https://github.com/AryanParte/nfl-player-value/actions/runs/46320511433)
-passes offline and first-run prerequisite checks, then fails source readiness.
-At cutoff 2026-11-29T22:58:21.356151+00:00, 174 games reconcile; three started games
-lack PBP. Publication is skipped. Its downloaded diagnostic artifact's SHA-256 is
-verified. A later PBP update to `2026-11-30T01:01:17Z` justifies a second
-[bootstrap](https://github.com/AryanParte/nfl-player-value/actions/runs/46334034273).
-At its 01:20:05 UTC cutoff, 177 completed games reconcile; newly due `2026_12_LV_CLE`
-has no PBP. Publication is again skipped and its diagnostic ZIP hash is verified.
-No retained release or live Explorer is claimed. No further unchanged retry.
-See the [runbook](docs/PRODUCTION_REFRESH.md) and
-[operational audit](docs/audits/2026-11-29-operations.json).
+[Run 46502543228](https://github.com/AryanParte/nfl-player-value/actions/runs/46502543228)
+first fails on an anonymous GitHub API rate limit before readiness. One bounded
+retry after the cooldown succeeds without code, gate, credential or schedule
+changes. The retained 51,536,247-byte release archive has SHA-256
+`6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94`.
+See [the runbook](docs/PRODUCTION_REFRESH.md) and
+[operational audit](docs/audits/2026-11-30-operations.json).
+Future refreshes use `bootstrap=false`; the next successful Tuesday/Friday
+16:17 UTC scheduled refresh is still unobserved. Preserve the last valid site
+when later readiness checks fail. Shared-runner API throttling is a measured risk.
 
-Before new draws, `make check PYTHON=.venv/bin/python` passes 574 Python tests.
-The separately committed independent-answer regression then passes the full check
-with 575 Python tests and 27 frontend contracts, Ruff/adopted formatting,
-TypeScript/build, compilation and whitespace. Preserved-repair, producer and
-answer-verification hosted CI pass Python 3.11–3.13 and dashboard/Chromium.
-Final reporting-head CI is inspected separately in the PR. Software checks are
-not scientific admission; numerical source stayed fixed through both builds and
-full semantic verification. See
-[learning](docs/learning/2026-11-29.md).
+[PR #40](https://github.com/AryanParte/nfl-player-value/pull/40) preserves the
+prior repair/evidence work and remains the prerequisite for stacked
+[PR #41](https://github.com/AryanParte/nfl-player-value/pull/41). No agent merge,
+force-push or discarded work. The new powered-study producer `c221224` passes
+local `make check` and hosted CI: Python 3.11–3.13 plus dashboard/browser checks.
+Its numerical study is in progress; software verification is not scientific
+admission. The design was committed before draws and numerical source stays fixed.
 
-Raw research stores and required parents remain local; exact replay is not durable
-remote retention. No new dependency, service cost, purchase, schedule change or
-other-repository edit. The 7:30 PM America/New_York automation is unchanged.
+Raw research stores and required parents remain local; numerical replay is not
+durable remote retention. The deployed Explorer closure is retained separately.
+Operational capture reads current NFL evidence, but those data do not enter the
+synthetic study or model tuning, and the sealed scoring holdout is not evaluated.
+No new dependency, service cost, purchase, automation change or other-repository
+edit. The 7:30 PM America/New_York development automation is unchanged.
 
 ## Earlier measured evidence (unchanged archives)
 
@@ -173,18 +173,19 @@ Only after the full numerical prerequisite passes should the archived comparison
 and unfinished 192-fit player calibration proceed. Keep the mandatory defensive
 workstream explicit; deployment must not displace scoring.
 
-The bounded operational action is the first successful Explorer bootstrap after
-source evidence becomes ready, followed by actual remote download/replay and
-live-site verification. Pages setup and PRs #18/#19 are no longer blockers.
+The Explorer bootstrap, remote download/replay and live-site verification now
+pass. Observe the next independent scheduled refresh with bootstrap disabled;
+Pages setup and PRs #18/#19 are no longer blockers.
 Preserve freshness, completion and last-valid-publication safeguards. Weekly
 production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
 7:30 PM America/New_York development automation. No paid service is required.
 
 ## Unfinished release gates
 
-Actual hosted retention/deployment and independent refresh have not yet been
-verified. Preserve all original/corrected release packages; their current/prior
-Explorer closures do not retain every research store. The 128 MiB archive bound
+Hosted Explorer retention, remote replay and live deployment are verified on
+November 30. A later scheduled refresh and ranked publication remain unverified.
+Preserve all original/corrected release packages; their current/prior Explorer
+closures do not retain every research store. The 128 MiB archive bound
 requires a reviewed growth strategy if exceeded. Administrative deletion and
 out-of-band deployment remain outside the workflow's guarantees.
 

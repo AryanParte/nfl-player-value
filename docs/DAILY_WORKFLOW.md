@@ -77,15 +77,16 @@ and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented
 lease recovery and preserved the old metadata; age alone remains insufficient.
 
-Pages is configured for GitHub Actions and the existing environment permits main
-only. The first authorized bootstrap reaches source readiness, then fails on
-three started games missing PBP; publication is skipped. After the PBP source
-updates, a second explicit bootstrap reconciles 177 games but blocks on newly due
-`2026_12_LV_CLE` without PBP at 01:20:05 UTC November 30. Both diagnostics are
-hash-verified. Wait for complete source evidence before another explicit bootstrap,
-then verify remote retention/replay and the live site. Do not weaken readiness or
-claim that Pages configuration is deployment.
-The [production runbook](PRODUCTION_REFRESH.md) records this independent blocker.
+The [Explorer is live](https://aryanparte.github.io/nfl-player-value/) as of
+November 30. Existing main `616145c` completes capture/readiness for 178 games,
+real-release browser checks, immutable remote retention, downloaded replay and
+Pages publication. A separate live inspection verifies the snapshot and missing
+CAVAA scores. Run 46502543228 first fails on anonymous API throttling, then succeeds
+on one bounded retry after cooldown; no gate, credential or schedule changes.
+Use `bootstrap=false` for future refreshes. The next successful scheduled refresh
+remains unobserved; retain this last valid site on any future readiness failure.
+The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
+Explorer deployment is complete; admitted ranking publication is not.
 Keep the existing daily automation identity and 7:30 PM America/New_York schedule.
 Use `make check PYTHON=.venv/bin/python`; do not install duplicate dependencies
 because system Python lacks the project's development tools.
@@ -128,7 +129,7 @@ claim is not an established estimate. Never fabricate activity.
 
 ## Production refresh is independent
 
-The deployed weekly ranking refresh must operate independently of this Codex development heartbeat. It consumes completed games, records exact source versions/cutoffs, computes reproducible outputs, and preserves prior weekly snapshots. A delayed development run must not stop publication of already validated production models. The merged Explorer production workflow has separate concurrency, retention and publication controls; its hosted activation remains unverified. It does not yet publish CAVAA rankings.
+The deployed weekly ranking refresh must operate independently of this Codex development heartbeat. It consumes completed games, records exact source versions/cutoffs, computes reproducible outputs, and preserves prior weekly snapshots. A delayed development run must not stop publication of already validated production models. The merged Explorer production workflow has separate concurrency, retention and publication controls; its hosted retention/replay and live activation are verified on November 30. A subsequent scheduled refresh remains unobserved. It does not yet publish CAVAA rankings.
 
 The 7:30 PM development schedule is separated from the existing Opponent Intelligence 8:00 AM schedule. Distinct repositories, environments, caches, and ports prevent accidental cross-project changes. The time difference reduces routine contention, but a long run can still overlap: inspect active work and defer expensive local fitting when the machine is busy. Never alter the other project's schedule or workspace as a workaround.
 
