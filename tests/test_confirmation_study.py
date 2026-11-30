@@ -51,6 +51,54 @@ def fixture():
 
 
 class ConfirmationTests(unittest.TestCase):
+    def test_fresh_answers_match_moments_and_reversed_convolution(self):
+        import numpy as np
+        from scipy.integrate import quad
+        from scipy.stats import norm, t
+
+        p = plan()
+        for i in (16, 17):
+            spec = p["fresh_targets"][str(i)]
+            target = (FreshCurvedTarget if i == 16 else FreshMixtureTarget)(spec)
+            answer = target.exact()
+            center = sum(w * m for w, m in zip(target.probabilities, target.means))
+            covariance = sum(
+                w * (c + np.outer(m - center, m - center))
+                for w, m, c in zip(target.probabilities, target.means, target.covariances)
+            )
+            np.testing.assert_allclose(answer["mean"], target.contrasts @ center, atol=1e-14)
+            np.testing.assert_allclose(
+                answer["sd"] ** 2,
+                np.diag(target.contrasts @ covariance @ target.contrasts.T)
+                + target.noise * 20 / 18,
+                rtol=1e-13,
+            )
+            # The producer integrates a Student-t CDF against normal density.
+            # Reverse that convolution: normal CDF against Student-t density,
+            # over the full real line. Curvature preserves latent normal mass.
+            for label, probability in (("low", 0.025), ("high", 0.975)):
+                for j, contrast in enumerate(target.contrasts):
+                    mass, error = 0.0, 0.0
+                    for w, m, c in zip(target.probabilities, target.means, target.covariances):
+                        mean, sd = contrast @ m, np.sqrt(contrast @ c @ contrast)
+                        value, bound = quad(
+                            lambda z: (
+                                t.pdf(z, 20)
+                                * norm.cdf(
+                                    (answer[label][j] - mean - np.sqrt(target.noise[j]) * z) / sd
+                                )
+                            ),
+                            -np.inf,
+                            np.inf,
+                            epsabs=1e-11,
+                            epsrel=1e-11,
+                        )
+                        mass += w * value
+                        error += w * bound
+                    with self.subTest(target=i, endpoint=label, contrast=j):
+                        self.assertLess(error, 1e-9)
+                        self.assertAlmostEqual(mass, probability, delta=1e-9)
+
     def test_frozen_single_candidate_freshness_and_policy(self):
         p = plan()
         validate_plan(p)
