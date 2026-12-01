@@ -9,7 +9,39 @@ are unchanged. A successful deployment cannot substitute for attribution evidenc
 
 ## Activation and access
 
-**November 29 current state:** authenticated owner access is available through
+**November 30 current state: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
+[Run 46502543228, attempt 2](https://github.com/AryanParte/nfl-player-value/actions/runs/46502543228)
+passes build and publication on existing main `616145c`. Its unchanged readiness
+gates reconcile 178 completed games at `2026-11-30T21:13:51.430788+00:00`, with no
+blockers. The real-release browser checks, immutable remote retention, downloaded
+archive replay and final current-time verification all pass. A separate live
+browser check confirms the loaded snapshot: 21,773 included plays, 621 observed
+players, 18 unresolved role cells and all 17 CAVAA modules explicitly unadmitted.
+The website is an archived observed-evidence Explorer, not an MVP leaderboard.
+
+The first attempt fails before readiness on GitHub's anonymous API rate limit.
+One bounded retry more than an hour later succeeds without code, credential,
+permission, schedule or gate changes. The rate-limit failure is retained as an
+operational risk; source capture errors before readiness currently lack a
+structured diagnostic artifact. Do not repeatedly retry a persistent failure.
+The successful 203,211-byte diagnostic ZIP is independently hash-verified as
+`12c3086662b76ec49c90be5af7ad5663d282285844959d9b43a608e23d706d59`.
+
+The first public prerelease retains the 51,536,247-byte archive with SHA-256
+`6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94`.
+The live snapshot is `6c074b7c55ad7347b91119957b457ab9c4f22b2610b06a7159006276c112f176`.
+See the [November 30 operational audit](audits/2026-11-30-operations.json).
+**Future refreshes must use `bootstrap=false`.** The existing Tuesday/Friday
+16:17 UTC production schedule is unchanged and independent of Codex. Its next
+successful scheduled execution has not yet been observed. Keep prior releases;
+a failed future refresh must leave this deployed snapshot available.
+
+Operational capture and live-page verification read current NFL evidence; those
+data do not enter the synthetic reference study or model tuning. The sealed
+scoring holdout is not evaluated. No numerical pass or admission is inferred from
+deployment. The earlier configuration/access and failed-capture history follows.
+
+**November 29 historical state:** authenticated owner access is available through
 Chrome. Pages now uses **GitHub Actions**, with HTTPS enforced and the existing
 `github-pages` environment allowing only the `main` branch and no tags. No new
 workflow, credential, paid service or schedule was created. The historical
@@ -36,11 +68,11 @@ It passes offline/prerequisite checks, then blocks at cutoff
 ZIP verifies against `fd539286cfd04f30d8393a9da68494726fbf67a4c3e64c2b6370f7f42d76c8ab`.
 The source's changed timestamp alone does not certify complete candidate coverage.
 
-See the [operational audit](audits/2026-11-29-operations.json). Reattempt the explicit
-first bootstrap from main only after all started games have complete source
-evidence; do not blindly retry the unchanged coverage or omit the pending game.
-Remote release retention/replay and live-site verification still await a successful
-candidate. Production source capture is separate from model validation: these
+See the [historical operational audit](audits/2026-11-29-operations.json). At that
+point the next action was a bootstrap after complete source evidence; unchanged
+coverage could not justify a retry or omission of a pending game. The November 30
+success above supersedes that historical retention/deployment blocker. Production
+source capture is separate from model validation: these
 readiness diagnostics do not update model inputs or evaluate the sealed holdout.
 
 The entries below preserve the prior access and failure history.
@@ -50,7 +82,8 @@ The first subsequent inspection found no production run, a signed-out browser
 and a Pages Site not found response. At that check, Pages configuration and
 deployment were both unverified. The remaining setup was GitHub Actions as the
 Pages source and a main-only `github-pages` environment. The November 29 check
-above supersedes that configuration blocker; successful deployment is still open.
+above supersedes that configuration blocker; the November 30 entry records the
+subsequent successful deployment.
 No custom domain, secret or paid service is required for this public repository.
 
 November 10 access check: the repository API still reports `has_pages: false`.

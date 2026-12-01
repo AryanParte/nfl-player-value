@@ -1,0 +1,133 @@
+{
+  "refresh": {
+    "run_id": 46502543228,
+    "code_revision": "616145cc6f877ef2eb3ef0c13bac4da0ed8f6520",
+    "bootstrap": true,
+    "conclusion": "success",
+    "attempts": [
+      {
+        "conclusion": "failure",
+        "failed_step": "Capture sources and build immutable candidate",
+        "error": "HTTP Error 403: rate limit exceeded",
+        "publish": "skipped",
+        "readiness_reached": false,
+        "diagnostic_artifacts": 0,
+        "attempt": 1
+      },
+      {
+        "attempt": 2,
+        "reason": "One bounded retry more than an hour after the anonymous API rate-limit failure; no gate or code change.",
+        "conclusion": "success",
+        "build": "success",
+        "publish": "success",
+        "diagnostics": {
+          "artifact_id": 15426010946,
+          "bytes": 203211,
+          "sha256": "12c3086662b76ec49c90be5af7ad5663d282285844959d9b43a608e23d706d59"
+        },
+        "cutoff": "2026-11-30T21:13:51.430788+00:00",
+        "completed_games": 178,
+        "readiness_blockers": [],
+        "site": "https://aryanparte.github.io/nfl-player-value/",
+        "live_browser_verified": true,
+        "observed_players": 621,
+        "included_plays": 21773,
+        "blocked_role_cells": 18,
+        "unadmitted_modules": 17,
+        "snapshot": "6c074b7c55ad7347b91119957b457ab9c4f22b2610b06a7159006276c112f176"
+      }
+    ]
+  },
+  "pbp_asset": [
+    {
+      "name": "play_by_play_2026.csv.gz",
+      "updated_at": "2026-11-30T17:17:01Z",
+      "digest": "sha256:280f59b19bb7a802d1afd5c0b1953f302fd70cb4b565233ef4397a47fd359800",
+      "size": 12471398
+    }
+  ],
+  "participation": {
+    "url": "https://api.github.com/repos/nflverse/nflverse-data/releases/tags/pbp_participation",
+    "asset_count": 46,
+    "assets_named_2026": [],
+    "scope": "Metadata from this public feed only; not evidence about every provider."
+  },
+  "producer_ci": {
+    "run_id": 46500774982,
+    "head": "c221224e48deb71a8fe780c816c8ca0a575f1131",
+    "jobs": [
+      {
+        "name": "dashboard",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.11)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.12)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.13)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "automation_changed": false,
+  "ranking_ready": false,
+  "release": {
+    "id": 463966638,
+    "tag_name": "explorer-2026-6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94",
+    "draft": false,
+    "published_at": "2026-11-30T21:30:41Z",
+    "html_url": "https://github.com/AryanParte/nfl-player-value/releases/tag/explorer-2026-6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94",
+    "assets": [
+      {
+        "name": "6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94.zip",
+        "digest": "sha256:6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94",
+        "size": 51536247
+      },
+      {
+        "name": "release.json",
+        "digest": "sha256:f38c3f9119a81602b62be4113f6a1ad880cbfa44057f250d92d2ad6b47c8b99b",
+        "size": 625
+      }
+    ]
+  },
+  "notes": [
+    "Operational production capture includes current NFL source metadata and observed outcomes; none enters the synthetic numerical study or model tuning. The sealed scoring holdout was not evaluated.",
+    "Explorer deployment is verified; the later independent scheduled refresh is not yet observed.",
+    "Anonymous shared-runner API throttling is a demonstrated recurring risk; no credential or gate change was made."
+  ],
+  "initial_observation_at": "2026-11-30T21:07:47Z",
+  "audit_updated_at": "2026-11-30T23:00:40.035033+00:00",
+  "owner_merge": {
+    "pr": 40,
+    "merged_at": "2026-12-01T00:13:19Z",
+    "commit": "4013bfe191c64e99a622960ea9027c65e8f1f814",
+    "agent_merge": false,
+    "pr_41_base": "main"
+  },
+  "ci_resource_fix": {
+    "prior_run": 46532978013,
+    "prior_python_3_12_conclusion": "cancelled",
+    "prior_python_3_12_tests": 581,
+    "prior_python_3_12_test_seconds": 570.924,
+    "change": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "timeout_minutes": 10,
+    "checks_removed": false,
+    "verified_run": 46546285873,
+    "all_four_jobs": "success",
+    "test_seconds": {
+      "3.11": 356.722,
+      "3.12": 331.21,
+      "3.13": 156.349
+    },
+    "coverage_percent_informational": 78.05,
+    "limitation": "Different shared runners; timings are observed, not a controlled speedup estimate."
+  }
+}

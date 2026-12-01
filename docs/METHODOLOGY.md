@@ -602,3 +602,21 @@ Minimum marginal coverage remains 114/128; small-screen nonrejection does not
 certify nominal 95% coverage. A separately frozen, powered numerical-validation
 stage, archived comparison and player calibration remain prerequisites. No NFL
 input, player prior, benchmark, qualification or admission decision changes.
+
+## November 30 powered numerical validation
+
+The [powered study](POWERED_REFERENCE_DESIGN.md) keeps the repaired estimator,
+player model, prior, intervals and tolerances fixed while increasing fresh
+randomizations to 768 per known geometry. Its [results](POWERED_REFERENCE_RESULTS.md)
+pass every frozen case gate, with 13,824 completed constructions and all 33
+precision failures retained. Both full semantic analyses match, and all 216 objects
+plus the manifest reproduce exactly. No CAVAA or position-admission flag changes.
+
+These tests concern numerical uncertainty in specified integrals. They do not
+identify the correct division of QB/team credit, establish causal replacement
+value, or calibrate player intervals in real football. A source-bound archived
+comparison must check the larger functional family, all prior variants and
+benchmark covariance before the unfinished player calibration proceeds. Never
+substitute the seven-coordinate control's smaller simultaneous critical value
+for the archived NFL calculation. A positive known-answer decision is not
+permission to reuse the incompatible legacy archive consumer.
