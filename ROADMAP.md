@@ -299,8 +299,8 @@ No schedule or other-project changes. Deployment access does not block modeling.
   precision is 23/32. All 896 arm-trials complete; all 28 objects/manifest match
   in a second offline build. Retain adverse RMSEs and rare discovery misses.
   Reject progression; retain the bounded two-version decision.
-- [ ] Freeze a work/precision/convergence comparison of the unchanged repaired
-  coarse integrator, including fixed alternatives, work caps and fresh checks.
+- [x] Freeze and complete the bounded work/precision/convergence comparison
+  on November 26, including fixed alternatives, work caps and fresh checks.
   Do not assume a sample increase will pass or top up failed trials automatically.
 - [ ] Full numerical certification, archived comparison, unfinished 192-fit player
   calibration and contribution admission. Neither small screen admits a module.
@@ -310,6 +310,69 @@ and [M1–M6](docs/MILESTONES.md). #37 was owner-merged during this run; #38 now
 main. Deployment remains at the independently blocked first-bootstrap step.
 Defense/participation and cross-position comparability remain required. No new NFL
 outcomes or sealed Week 10 evidence were read; no automation was changed.
+
+## November 26: fixed work, complete comparison and solver failure recovery
+
+- [x] Freeze three budgets and sixteen mandatory known-answer cases at bc35b36
+  before producer d013d13. Preserve fitting/pilot identity, separate evaluation
+  domains, work accounting and whole-method selection.
+- [x] Attempt all 1,536 arm-trials and complete two independent offline builds;
+  all 48 objects and the manifest match. Six arm-trials fail on two shared fitting
+  matrices. Preserve failures, adverse RMSEs and rare discovery misses.
+- [x] Record no global passing budget. Doubling clears both curved-case precision
+  screens (20/32 to 32/32); quadrupling adds no case-screen passes.
+- [x] Diagnose both finite matrices with independent SVD drivers. Separately freeze
+  one deterministic opt-in repair at 56b69cc before producer 41edca5. Verify
+  reconstruction/orthogonality and signed ridge fits against independent QR.
+- [x] Run the three declared consumed case-6/trial-24 controls twice. All complete,
+  pass precision and contain known answers, with actual fallback evidence and
+  exact replay. Preserve the original immutable rejection; case 11 remains a
+  matrix diagnosis only. Default frozen plans do not silently adopt the repair.
+- [x] Freeze one repaired candidate and fresh numerical confirmation on November 29,
+  with all regression cases and unchanged gates. The 2,048-point setting is a
+  hypothesis supported by cost/precision evidence, not a revised original winner.
+- [ ] Full numerical certification, archived comparison, unfinished 192-fit player
+  calibration and observational admission. No small screen or consumed recovery
+  admits a CAVAA module.
+
+See [results](docs/COARSE_WORK_RESULTS.md), [learning](docs/learning/2026-11-26.md)
+and [M1–M6](docs/MILESTONES.md). #38 was owner-merged; #39 now targets main.
+Defense and participation remain mandatory. No NFL outcome or Week 10 inspection.
+Fresh operational checks still find no Pages site and a signed-out browser;
+authenticated bootstrap remains independent of modeling. No automation change.
+
+## November 29: fresh repaired-reference confirmation
+
+- [x] Preserve the three repair/evidence commits omitted from the owner-merged
+  PR #39, restore normal push, and verify the preserved repair's hosted CI.
+- [x] Freeze one explicit repaired 2,048-point candidate at 648d49d before producer
+  c8bb6c2 and any new draws. Require 128 trials on each of 18 cases, retaining
+  every regression geometry, two new geometries, all failures and unchanged gates.
+- [x] Implement complete bounded case storage/replay using the existing format,
+  failure-inclusive binomial diagnostics and refusal before NFL archive access.
+  Verify local checks and producer Python 3.11–3.13/dashboard CI before full runs.
+- [x] Complete both full offline builds and failure analysis. All 2,304 trials
+  finish, 2,295 meet precision and all 18 case screens pass; nine precision failures
+  remain recorded. Three fresh SVD fallbacks recover. Both semantic traversals and
+  all 54 objects plus the manifest reproduce exactly. Lowest marginal coverage is
+  114/128; a passing small screen does not certify nominal 95% coverage.
+- [x] Resolve authenticated Pages configuration and execute the authorized first
+  bootstrap. After its three missing-PBP games and a changed upstream version,
+  a second explicit bootstrap reconciles 177 games but blocks on newly due
+  LV–CLE without PBP. Both publish jobs skip. Preserve gates and both schedules.
+- [ ] Full numerical certification, archived comparison, unfinished 192-fit player
+  calibration and observational module admission. A small screen cannot admit CAVAA.
+- [ ] After source readiness changes, complete first Explorer retention/replay,
+  deployment and live verification. Pages configuration alone is not deployment.
+
+See [frozen design](docs/REPAIRED_WORK_DESIGN.md),
+[complete results and power/cost analysis](docs/REPAIRED_WORK_RESULTS.md),
+[learning](docs/learning/2026-11-29.md) and [M1–M6](docs/MILESTONES.md).
+PR #40 targets main and preserves the previous rejected evidence. Model inputs,
+first-unit and both sensitivity benchmarks, eligibility independence, negative
+contributions and the sealed Week 10 evaluation remain unchanged. Production
+capture is a separate operational activity. Defense/comparability remains required.
+No automation, dependency, paid-service or other-repository change.
 
 ## October 18: bootstrap
 

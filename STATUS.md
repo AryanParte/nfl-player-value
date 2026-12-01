@@ -1,48 +1,43 @@
 # Project status
 
-Updated for the November 25, 2026 run (America/New_York).
+Updated for the November 29, 2026 run (America/New_York).
 
 ## Current scoring milestone
 
 The November 7 target was missed. **No CAVAA module or MVP ranking is admitted.**
 All 17 registry modules remain unavailable. Scoring remains critical; optional
-infrastructure is paused. No unmeasured completion percentage is justified.
-See the concrete [M1–M6 backlog](docs/MILESTONES.md).
+infrastructure is paused. See the concrete [M1–M6 backlog](docs/MILESTONES.md).
 
-The [endpoint-control unit](docs/ENDPOINT_CONTROL_RESULTS.md) implements and tests
-an analytically centered control, diagnoses a floating-point cancellation defect,
-then freezes and evaluates one arithmetic repair. All 768 original and 896 repaired
-arm-trials finish; independent builds reproduce every object/manifest exactly.
-Both numerical candidates are rejected for progression. The first version's correlated-mixture case passes joint
-numerical coverage in only 2/32 trials, despite finding both modes in every trial.
-Direct subtraction of near-one CDFs creates tiny quantized features and enormous
-coefficients; independent high-precision/zero-integral checks verify the defect.
+The [fresh repaired-reference confirmation](docs/REPAIRED_WORK_RESULTS.md) is
+complete under frozen producer c8bb6c2. All 2,304 trials complete, 2,295 meet
+precision and every one of 18 cases passes its frozen screen. Nine precision
+failures remain in the denominator: seven remote-mode and two curved-target cases.
+Three fresh primary SVD failures recover with the explicit verified fallback.
+Both full semantic traversals and exact reconstruction of 54 objects plus the
+manifest pass. No favorable retries, larger work budgets or interval changes.
 
-The stable increment repair passes those checks and the correlated-case screen:
-32/32 precision and 30/32 joint coverage under newly frozen randomizations. It
-passes 13/14 small screens, but a fresh stronger-curvature case passes precision
-in only 23/32. All its means pass; nine endpoint discrepancy-plus-allowance sums
-exceed .001, reaching .00130947. Coefficient norms remain modest, and coarse
-integration dominates endpoint variance. This is a remaining precision failure,
-not grounds to widen intervals, relax gates or silently raise work limits.
+This is a preflight decision, not nominal-coverage certification: the lowest
+marginal coverage is 114/128 (89.1%), with pointwise exact interval 82.3%–93.9%.
+The joint severe-undercoverage screen has only 13.9% power against true 90%
+coverage at this sample size. A powered, bounded full numerical-validation design
+is the next prerequisite; no new NFL/model evaluation is authorized by this report.
 
-Next freeze a bounded work/precision/convergence comparison of the unchanged
-repaired coarse integrator, with fixed alternatives, work caps, fresh randomizations
-and representative known answers. Quantify whether additional coarse computation
-is useful before adopting it; no automatic top-ups or diagnostic winner selection.
-Keep consumed cases as regressions. Full numerical coverage, archived comparison,
-unfinished 192-fit player calibration and observational admission remain required.
-The small severe-undercoverage screens are not certification of 95% coverage.
-Remote mode misses remain, and some mean/endpoint RMSEs worsen versus polynomial
-controls despite improved precision counts; see the complete matched comparisons.
+The [original fixed-budget rejection](docs/COARSE_WORK_RESULTS.md) and consumed
+solver recovery remain unchanged. Fresh randomizations do not erase the original
+six failed arm-trials. Numerical coverage, repeatable computation and player
+calibration are distinct. Full numerical certification, archived comparison,
+unfinished 192-fit player calibration and observational admission remain necessary.
+Small severe-undercoverage screens do not certify nominal 95% coverage.
 
 Original model/prediction hashes are verified unchanged: 57 QBs / 122 archived
 completed 2026 games / 8,996 dropbacks, 37 first-unit members, 57 sensitivity members
 and 38 negative first-unit estimates. Training uses 48,776 dropbacks across 2024–26
 without adding historical-season points. The archive ends November 7 at 20:41:17
-Eastern; evidence cutoff is 2026-11-08T02:47:32.067979Z. This is not November 25 live
-coverage. Cumulative nonduplicated accounting, all three benchmarks and negative
-values remain intact. No new NFL outcomes were read; Week 10 stays sealed.
+Eastern; evidence cutoff is 2026-11-08T02:47:32.067979Z. This is not current live
+coverage. All three benchmarks and cumulative nonduplicated accounting persist.
+Season-fitted effects allocated across game opportunities are not separately
+identified causal game effects. Model inputs and the sealed Week 10 evaluation
+remain untouched; separate production readiness capture does not validate scoring.
 
 ## Other product milestones
 
@@ -52,7 +47,7 @@ not ineligibility; qualification remains independent of benchmark membership.
 
 M4 retains the required defensive information-loss experiment and Defense Explorer:
 131 games / 15,803 plays / 895 defenders; residualized rank 856 versus 193 after
-aggregation. November 25 metadata has no 2026-named asset among 46 in the checked
+aggregation. November 29 metadata has no 2026-named asset among 46 in the checked
 participation release. That is one feed's metadata, not universal absence or
 verified game coverage. Permitted lineups, roles, calibrated uncertainty and
 cross-position comparability remain unfinished. No defensive score is invented.
@@ -63,32 +58,40 @@ replace the cross-position objective; unsupported contributions remain unavailab
 
 ## Deployment and execution state
 
-The owner merged #37 during this run; its final PR CI passed. Origin main is 9c8d2fd;
-[PR #38](https://github.com/AryanParte/nfl-player-value/pull/38) now targets main.
-It initially stacked on #37; no agent merge, rebase or history rewrite occurred.
+The owner merged #39 at d013d13, excluding three preserved local repair/evidence
+commits. Those commits now reach GitHub through
+[PR #40](https://github.com/AryanParte/nfl-player-value/pull/40), based on main
+616145c. Normal SSH push works. No merge, force-push or discarded work. The owner
+confirmed resumption; the interrupted lease metadata was archived under the
+workflow's recovery procedure before the new common-Git lease was acquired.
 
-The latest returned [production run 45520666532](https://github.com/AryanParte/nfl-player-value/actions/runs/45520666532)
-remains the November 24 failure: `no retained Explorer; first manual run requires bootstrap`.
-November 25 repository metadata still reports no Pages site. The connector lacks
-dispatch/Pages configuration; no new bootstrap was attempted. Browser sign-in was
-last checked November 24, not reverified today. Authenticated bootstrap, remote
-retention/replay and live verification remain blocked. See the
-[runbook](docs/PRODUCTION_REFRESH.md). Explorer deployment would not be an admitted
-CAVAA leaderboard and does not block modeling.
+Authenticated Chrome owner access is available. Pages is configured for GitHub
+Actions and the existing deployment environment already allows only main, no tags.
+The first authorized [bootstrap](https://github.com/AryanParte/nfl-player-value/actions/runs/46320511433)
+passes offline and first-run prerequisite checks, then fails source readiness.
+At cutoff 2026-11-29T22:58:21.356151+00:00, 174 games reconcile; three started games
+lack PBP. Publication is skipped. Its downloaded diagnostic artifact's SHA-256 is
+verified. A later PBP update to `2026-11-30T01:01:17Z` justifies a second
+[bootstrap](https://github.com/AryanParte/nfl-player-value/actions/runs/46334034273).
+At its 01:20:05 UTC cutoff, 177 completed games reconcile; newly due `2026_12_LV_CLE`
+has no PBP. Publication is again skipped and its diagnostic ZIP hash is verified.
+No retained release or live Explorer is claimed. No further unchanged retry.
+See the [runbook](docs/PRODUCTION_REFRESH.md) and
+[operational audit](docs/audits/2026-11-29-operations.json).
 
-Before repaired-study draws, local make check passes 560 Python tests, 27 frontend
-contracts, Ruff/format, TypeScript/build, compilation and whitespace. Both numerical
-producer CI runs pass all four jobs, including Python 3.11–3.13 and dashboard/browser:
-[original](https://github.com/AryanParte/nfl-player-value/actions/runs/45724338274),
-[repair](https://github.com/AryanParte/nfl-player-value/actions/runs/45727731668).
-Final reporting-head CI is inspected separately in the PR. Numerical source remains
-unchanged after the respective frozen producer starts its study. See the
-[learning report](docs/learning/2026-11-25.md).
+Before new draws, `make check PYTHON=.venv/bin/python` passes 574 Python tests.
+The separately committed independent-answer regression then passes the full check
+with 575 Python tests and 27 frontend contracts, Ruff/adopted formatting,
+TypeScript/build, compilation and whitespace. Preserved-repair, producer and
+answer-verification hosted CI pass Python 3.11–3.13 and dashboard/Chromium.
+Final reporting-head CI is inspected separately in the PR. Software checks are
+not scientific admission; numerical source stayed fixed through both builds and
+full semantic verification. See
+[learning](docs/learning/2026-11-29.md).
 
-Software verification, numerical coverage and player validation remain distinct.
-Raw research stores and required parents remain local; replay is not durable remote
-retention. No new dependency, service cost, purchase, schedule change or other-repository
-edit. The 7:30 PM America/New_York automation is unchanged.
+Raw research stores and required parents remain local; exact replay is not durable
+remote retention. No new dependency, service cost, purchase, schedule change or
+other-repository edit. The 7:30 PM America/New_York automation is unchanged.
 
 ## Earlier measured evidence (unchanged archives)
 
@@ -156,23 +159,26 @@ The earlier recovery unit passed `make check`: 373 Python tests, 27 frontend con
 Ruff/adopted formatting, TypeScript, production build, compile and whitespace.
 The full real-source recovery and variance control replay with HTTP forbidden.
 Earlier production browser rehearsals remain documented in their dated audit;
-this model-only run does not represent them as a new hosted deployment check.
+that earlier modeling run did not include a new hosted deployment check.
 Hosted CI for that earlier PR is recorded in its learning report. Existing coverage remains
 informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Complete the model-centered M1/M2 unit described above, with the mandatory M4
-recovery diagnosis included. Do not allow deployment access to displace this work.
-Reserve fresh evaluation evidence and record a decision after meaningful trials,
-not merely another isolated component or unsuccessful fit.
+Freeze the full numerical-validation stage using the measured power/cost analysis
+and fresh random domains, then execute it through its decision. Preserve all
+remote-mode failures and low marginal coverages. Do not repeat this completed
+small screen or mistake its pass for permission to read the archived NFL inputs.
+Only after the full numerical prerequisite passes should the archived comparison
+and unfinished 192-fit player calibration proceed. Keep the mandatory defensive
+workstream explicit; deployment must not displace scoring.
 
-The bounded operational action remains authenticated Pages setup and one manual
-Explorer bootstrap from main, followed by actual remote download/replay and
-live-site verification. PRs #18/#19 no longer await merge. Preserve freshness,
-completion and last-valid-publication safeguards. Weekly production refresh is
-Tuesday/Friday at 16:17 UTC, independently of development. No paid service is
-required or approved; the current access limitation is explicit in M6.
+The bounded operational action is the first successful Explorer bootstrap after
+source evidence becomes ready, followed by actual remote download/replay and
+live-site verification. Pages setup and PRs #18/#19 are no longer blockers.
+Preserve freshness, completion and last-valid-publication safeguards. Weekly
+production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
+7:30 PM America/New_York development automation. No paid service is required.
 
 ## Unfinished release gates
 

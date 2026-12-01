@@ -1,0 +1,511 @@
+{
+  "manifest": {
+    "report_id": "06758c49d91198f460fba45c264eb631965f2be0e1f8374d55ebab5ea779f7ab",
+    "experiment": "svd-repair-consumed-controls-v1",
+    "parent_report": "d3984cc222964fd84278a2117f0a441672cdd770757c81dbfc63eb0373de56d0",
+    "parent_producer": "d013d13841c81dd2cbbbb6a50898841487e3671a",
+    "base_plan_sha256": "873954f7cc6fab574a6b09dcd81250abb5019ae93d3d5b586258cb203ef8eb28",
+    "code_revision": "41edca52768211d8f38e46dfc9e962f095682ed8",
+    "kernel_sha256": "f8826e22f3421572ae1f82615788525f973338a30dc9db0dfe4c20080d5281ca",
+    "control_svd_policy": "gesdd_then_verified_gesvd_v1",
+    "environment": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "python": "3.13.2",
+      "system": "Darwin",
+      "machine": "arm64",
+      "linear_algebra_build": {
+        "numpy": {
+          "blas": {
+            "name": "accelerate",
+            "found": true,
+            "version": "unknown",
+            "detection method": "system",
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown"
+          },
+          "lapack": {
+            "name": "accelerate",
+            "found": true,
+            "version": "unknown",
+            "detection method": "system",
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown"
+          }
+        },
+        "scipy": {
+          "blas": {
+            "name": "Accelerate",
+            "found": true,
+            "version": "unknown",
+            "detection method": "extraframeworks",
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown"
+          },
+          "lapack": {
+            "name": "Accelerate",
+            "found": true,
+            "version": "unknown",
+            "detection method": "extraframeworks",
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown"
+          },
+          "pybind11": {
+            "name": "pybind11",
+            "version": "2.13.6",
+            "detection method": "config-tool",
+            "include directory": "unknown"
+          }
+        }
+      }
+    },
+    "target": 6,
+    "trial": 24,
+    "requested": 3,
+    "identical_offline_repetitions": 2,
+    "objects": [
+      {
+        "arm": "candidate",
+        "object": "a3c565bdf6ac1dc595124060ff5ae9f787c163f465a6e067ffe46e413fd539bf"
+      },
+      {
+        "arm": "double",
+        "object": "312d5283686acb1b4991df811ba65a8aaec62b5581554fbe2cd09a37ebdbf5e3"
+      },
+      {
+        "arm": "quadruple",
+        "object": "e3892368eab66e5515f1ec571f041fc7b9bf403f88b75c5fcd45903f3c122df9"
+      }
+    ],
+    "summary": [
+      {
+        "arm": "candidate",
+        "status": "complete",
+        "error": null,
+        "precision_passed": true,
+        "simultaneous_covered": true,
+        "work": {
+          "counts": {
+            "search_cloud": 1024,
+            "search_center": 1,
+            "optimizer_0": 20,
+            "optimizer_1": 40,
+            "optimizer_2": 45,
+            "optimizer_3": 45,
+            "optimizer_4": 45,
+            "optimizer_5": 20,
+            "optimizer_6": 20,
+            "optimizer_7": 20,
+            "optimizer_8": 25,
+            "optimizer_9": 20,
+            "optimizer_10": 20,
+            "optimizer_11": 20,
+            "optimizer_12": 25,
+            "optimizer_13": 25,
+            "optimizer_14": 25,
+            "optimizer_15": 20,
+            "hessian_0": 33,
+            "mode_heights": 2,
+            "hessian_1": 33,
+            "mass_pilot": 4096,
+            "em_pilot_0": 2048,
+            "em_pilot_1": 2048,
+            "coarse_evaluation": 71680,
+            "fine_evaluation": 2048
+          },
+          "total": 83448
+        }
+      },
+      {
+        "arm": "double",
+        "status": "complete",
+        "error": null,
+        "precision_passed": true,
+        "simultaneous_covered": true,
+        "work": {
+          "counts": {
+            "search_cloud": 1024,
+            "search_center": 1,
+            "optimizer_0": 20,
+            "optimizer_1": 40,
+            "optimizer_2": 45,
+            "optimizer_3": 45,
+            "optimizer_4": 45,
+            "optimizer_5": 20,
+            "optimizer_6": 20,
+            "optimizer_7": 20,
+            "optimizer_8": 25,
+            "optimizer_9": 20,
+            "optimizer_10": 20,
+            "optimizer_11": 20,
+            "optimizer_12": 25,
+            "optimizer_13": 25,
+            "optimizer_14": 25,
+            "optimizer_15": 20,
+            "hessian_0": 33,
+            "mode_heights": 2,
+            "hessian_1": 33,
+            "mass_pilot": 4096,
+            "em_pilot_0": 2048,
+            "em_pilot_1": 2048,
+            "coarse_evaluation": 137216,
+            "fine_evaluation": 2048
+          },
+          "total": 148984
+        }
+      },
+      {
+        "arm": "quadruple",
+        "status": "complete",
+        "error": null,
+        "precision_passed": true,
+        "simultaneous_covered": true,
+        "work": {
+          "counts": {
+            "search_cloud": 1024,
+            "search_center": 1,
+            "optimizer_0": 20,
+            "optimizer_1": 40,
+            "optimizer_2": 45,
+            "optimizer_3": 45,
+            "optimizer_4": 45,
+            "optimizer_5": 20,
+            "optimizer_6": 20,
+            "optimizer_7": 20,
+            "optimizer_8": 25,
+            "optimizer_9": 20,
+            "optimizer_10": 20,
+            "optimizer_11": 20,
+            "optimizer_12": 25,
+            "optimizer_13": 25,
+            "optimizer_14": 25,
+            "optimizer_15": 20,
+            "hessian_0": 33,
+            "mode_heights": 2,
+            "hessian_1": 33,
+            "mass_pilot": 4096,
+            "em_pilot_0": 2048,
+            "em_pilot_1": 2048,
+            "coarse_evaluation": 268288,
+            "fine_evaluation": 2048
+          },
+          "total": 280056
+        }
+      }
+    ],
+    "numerical_certified": false,
+    "ranking_ready": false,
+    "fresh_validation": false,
+    "replaces_parent_decision": false,
+    "nfl_data_used": false
+  },
+  "design_commit": "56b69cc",
+  "diagnoses": [
+    {
+      "parent_report": "d3984cc222964fd84278a2117f0a441672cdd770757c81dbfc63eb0373de56d0",
+      "parent_producer": "d013d13841c81dd2cbbbb6a50898841487e3671a",
+      "case": 6,
+      "trial": 24,
+      "matrices": [
+        {
+          "shape": [
+            2048,
+            152
+          ],
+          "finite": true,
+          "max_abs": 0.6114032921620672,
+          "sha256": "729d974b1dbb4a748f5bf97641a0063b7335985fd3efcada4f7428560f7b1139",
+          "references": {
+            "gesdd": {
+              "complete": false,
+              "error": "SVD did not converge"
+            },
+            "gesvd": {
+              "complete": true,
+              "singular_max": 2.7745666584949435,
+              "singular_min": 3.996589721820378e-18,
+              "relative_reconstruction": 3.939971040619711e-15,
+              "left_orthogonality": 3.140166354720515e-14,
+              "right_orthogonality": 2.6412845332403184e-14
+            }
+          }
+        }
+      ],
+      "purpose": "consumed linear-algebra diagnosis, not numerical coverage or admission",
+      "reproduced_error": "SVD did not converge"
+    },
+    {
+      "parent_report": "d3984cc222964fd84278a2117f0a441672cdd770757c81dbfc63eb0373de56d0",
+      "parent_producer": "d013d13841c81dd2cbbbb6a50898841487e3671a",
+      "case": 11,
+      "trial": 20,
+      "matrices": [
+        {
+          "shape": [
+            2048,
+            152
+          ],
+          "finite": true,
+          "max_abs": 0.8119415831665462,
+          "sha256": "861ebd5f1b2af0713d942da6dbe6d4b646a8f108cb4156866610f91142fa9dbf",
+          "references": {
+            "gesdd": {
+              "complete": false,
+              "error": "SVD did not converge"
+            },
+            "gesvd": {
+              "complete": true,
+              "singular_max": 2.7131213658065305,
+              "singular_min": 1.6206419545214508e-17,
+              "relative_reconstruction": 5.354507039130636e-15,
+              "left_orthogonality": 3.276334167434273e-14,
+              "right_orthogonality": 2.677027885718472e-14
+            }
+          }
+        }
+      ],
+      "purpose": "consumed linear-algebra diagnosis, not numerical coverage or admission",
+      "reproduced_error": "SVD did not converge"
+    }
+  ],
+  "consumed_controls": [
+    {
+      "arm": "candidate",
+      "status": "complete",
+      "target": 6,
+      "trial": 24,
+      "entropy": [
+        2026112601,
+        0,
+        6,
+        24
+      ],
+      "geometry_sha256": "2a91809788a969726351f3187603a59e58ab0cfa0ac7a0b38f710d8d6746064a",
+      "precision_passed": true,
+      "simultaneous_covered": true,
+      "maximum_mean_difference_plus_error_sd": 0.0001302010044417254,
+      "maximum_endpoint_cdf_difference_plus_error": 0.0006732470697016213,
+      "work": {
+        "counts": {
+          "coarse_evaluation": 71680,
+          "em_pilot_0": 2048,
+          "em_pilot_1": 2048,
+          "fine_evaluation": 2048,
+          "hessian_0": 33,
+          "hessian_1": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 2,
+          "optimizer_0": 20,
+          "optimizer_1": 40,
+          "optimizer_10": 20,
+          "optimizer_11": 20,
+          "optimizer_12": 25,
+          "optimizer_13": 25,
+          "optimizer_14": 25,
+          "optimizer_15": 20,
+          "optimizer_2": 45,
+          "optimizer_3": 45,
+          "optimizer_4": 45,
+          "optimizer_5": 20,
+          "optimizer_6": 20,
+          "optimizer_7": 20,
+          "optimizer_8": 25,
+          "optimizer_9": 20,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 83448
+      },
+      "fit": {
+        "control_svd": {
+          "driver": "scipy_gesvd",
+          "fallback": true,
+          "policy": "gesdd_then_verified_gesvd_v1",
+          "primary_error": "SVD did not converge",
+          "tolerance": 4.547473508864641e-11,
+          "verification": {
+            "left_orthogonality": 3.140166354720515e-14,
+            "reconstruction": 3.941479483353278e-15,
+            "right_orthogonality": 2.6412845332403184e-14
+          }
+        },
+        "coefficients_sha256": "82c9aba8511d723494e0a6c6d66ae17161ee0061da6fef8454b11d9b20a1f1d6",
+        "feature_count": 152,
+        "numerical_rank": 113,
+        "coefficient_norm": 6017681.1894975845,
+        "relative_ridge": 1e-06,
+        "points_sha256": "b9fba5db2e064cc1e5c6a4953e84bec6a30a7f1d17b92797f77745f019bf7e5f",
+        "responses_sha256": "37b556f1f449c6f10833df539b0690bb60d2bf7e19cd8d75affcbe443da63aea",
+        "weights_sha256": "8cc5fdcf7f2dd9e6fa9b445a912d534cfdd078387f566ac8c107dfa9877a8f1a"
+      }
+    },
+    {
+      "arm": "double",
+      "status": "complete",
+      "target": 6,
+      "trial": 24,
+      "entropy": [
+        2026112601,
+        7,
+        6,
+        24
+      ],
+      "geometry_sha256": "2a91809788a969726351f3187603a59e58ab0cfa0ac7a0b38f710d8d6746064a",
+      "precision_passed": true,
+      "simultaneous_covered": true,
+      "maximum_mean_difference_plus_error_sd": 0.00010394666394136908,
+      "maximum_endpoint_cdf_difference_plus_error": 0.0002760449683847366,
+      "work": {
+        "counts": {
+          "coarse_evaluation": 137216,
+          "em_pilot_0": 2048,
+          "em_pilot_1": 2048,
+          "fine_evaluation": 2048,
+          "hessian_0": 33,
+          "hessian_1": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 2,
+          "optimizer_0": 20,
+          "optimizer_1": 40,
+          "optimizer_10": 20,
+          "optimizer_11": 20,
+          "optimizer_12": 25,
+          "optimizer_13": 25,
+          "optimizer_14": 25,
+          "optimizer_15": 20,
+          "optimizer_2": 45,
+          "optimizer_3": 45,
+          "optimizer_4": 45,
+          "optimizer_5": 20,
+          "optimizer_6": 20,
+          "optimizer_7": 20,
+          "optimizer_8": 25,
+          "optimizer_9": 20,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 148984
+      },
+      "fit": {
+        "control_svd": {
+          "driver": "scipy_gesvd",
+          "fallback": true,
+          "policy": "gesdd_then_verified_gesvd_v1",
+          "primary_error": "SVD did not converge",
+          "tolerance": 4.547473508864641e-11,
+          "verification": {
+            "left_orthogonality": 3.140166354720515e-14,
+            "reconstruction": 3.941479483353278e-15,
+            "right_orthogonality": 2.6412845332403184e-14
+          }
+        },
+        "coefficients_sha256": "82c9aba8511d723494e0a6c6d66ae17161ee0061da6fef8454b11d9b20a1f1d6",
+        "feature_count": 152,
+        "numerical_rank": 113,
+        "coefficient_norm": 6017681.1894975845,
+        "relative_ridge": 1e-06,
+        "points_sha256": "b9fba5db2e064cc1e5c6a4953e84bec6a30a7f1d17b92797f77745f019bf7e5f",
+        "responses_sha256": "37b556f1f449c6f10833df539b0690bb60d2bf7e19cd8d75affcbe443da63aea",
+        "weights_sha256": "8cc5fdcf7f2dd9e6fa9b445a912d534cfdd078387f566ac8c107dfa9877a8f1a"
+      }
+    },
+    {
+      "arm": "quadruple",
+      "status": "complete",
+      "target": 6,
+      "trial": 24,
+      "entropy": [
+        2026112601,
+        8,
+        6,
+        24
+      ],
+      "geometry_sha256": "2a91809788a969726351f3187603a59e58ab0cfa0ac7a0b38f710d8d6746064a",
+      "precision_passed": true,
+      "simultaneous_covered": true,
+      "maximum_mean_difference_plus_error_sd": 0.00011545280500212227,
+      "maximum_endpoint_cdf_difference_plus_error": 0.0001935180875876734,
+      "work": {
+        "counts": {
+          "coarse_evaluation": 268288,
+          "em_pilot_0": 2048,
+          "em_pilot_1": 2048,
+          "fine_evaluation": 2048,
+          "hessian_0": 33,
+          "hessian_1": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 2,
+          "optimizer_0": 20,
+          "optimizer_1": 40,
+          "optimizer_10": 20,
+          "optimizer_11": 20,
+          "optimizer_12": 25,
+          "optimizer_13": 25,
+          "optimizer_14": 25,
+          "optimizer_15": 20,
+          "optimizer_2": 45,
+          "optimizer_3": 45,
+          "optimizer_4": 45,
+          "optimizer_5": 20,
+          "optimizer_6": 20,
+          "optimizer_7": 20,
+          "optimizer_8": 25,
+          "optimizer_9": 20,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 280056
+      },
+      "fit": {
+        "control_svd": {
+          "driver": "scipy_gesvd",
+          "fallback": true,
+          "policy": "gesdd_then_verified_gesvd_v1",
+          "primary_error": "SVD did not converge",
+          "tolerance": 4.547473508864641e-11,
+          "verification": {
+            "left_orthogonality": 3.140166354720515e-14,
+            "reconstruction": 3.941479483353278e-15,
+            "right_orthogonality": 2.6412845332403184e-14
+          }
+        },
+        "coefficients_sha256": "82c9aba8511d723494e0a6c6d66ae17161ee0061da6fef8454b11d9b20a1f1d6",
+        "feature_count": 152,
+        "numerical_rank": 113,
+        "coefficient_norm": 6017681.1894975845,
+        "relative_ridge": 1e-06,
+        "points_sha256": "b9fba5db2e064cc1e5c6a4953e84bec6a30a7f1d17b92797f77745f019bf7e5f",
+        "responses_sha256": "37b556f1f449c6f10833df539b0690bb60d2bf7e19cd8d75affcbe443da63aea",
+        "weights_sha256": "8cc5fdcf7f2dd9e6fa9b445a912d534cfdd078387f566ac8c107dfa9877a8f1a"
+      }
+    }
+  ],
+  "parent_objects_hash_verified": 48,
+  "parent_decision_unchanged": {
+    "arm_passed": {
+      "candidate": false,
+      "double": false,
+      "quadruple": false
+    },
+    "fresh_confirmation_required": true,
+    "numerical_certified": false,
+    "policy": "lowest_global_passing_budget_for_fresh_confirmation_only",
+    "ranking_ready": false,
+    "selected_arm": null,
+    "selected_coarse_nodes": null
+  },
+  "limitations": [
+    "Only case 6 trial 24 receives a full repaired integration; case 11 is an independent matrix diagnosis only.",
+    "Consumed selected failures do not constitute fresh calibration, budget selection or player admission.",
+    "Original semantic validation ran under d013d13 before numerical-source changes; all parent objects are hash-verified again.",
+    "All raw stores remain local; no durable remote retention is claimed."
+  ]
+}

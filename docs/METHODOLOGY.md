@@ -548,3 +548,57 @@ same signed CDF increment directly and uses stable centering. It preserves exact
 zero directions for constant auxiliary responses. Large coefficients are neither
 silently capped nor used as a score/admission rule. Independent high-precision
 arithmetic checks precede new randomizations; the rejected version remains archived.
+
+## November 26 fixed computational budgets
+
+The [frozen computation study](COARSE_WORK_DESIGN.md) compares the same repaired
+endpoint integrator at 1,024, 2,048 and 4,096 coarse points per replicate. These
+are numerical work settings, not alternative player-effect priors or shrinkage
+penalties. Training, proposal fitting and allocation-pilot inputs are identical;
+evaluation randomness is separate. The finite allocation is recomputed at each
+total budget while component probability masses continue to weight their means.
+Every signed correction and negative contribution remains intact.
+
+The lowest-work setting that clears every declared case may proceed only to a
+new frozen confirmation. A collection of per-case winners cannot form a usable
+method. Increased work is explicitly bounded before outcomes; no failed trial is
+topped up automatically. Expected-point targets, first-unit/equal-player/
+opportunity-weighted comparisons, eligibility and all season ledgers are unchanged.
+See [results](COARSE_WORK_RESULTS.md) for the actual decision and limitations.
+
+
+The comparison completes with no global passing budget. Extra coarse points fix
+curved-case precision but do not prevent SVD convergence failures during fitting.
+The separately frozen [solver recovery](SVD_REPAIR_DESIGN.md) adds an explicit
+opt-in, verified GESVD fallback for numerical factorization only. It preserves
+ridge fitting, the probability target, all sample counts and the old primary-only
+success path. It does not change player regularization or attribution. Selected
+consumed controls verify recovery; they do not select a budget or certify a model.
+
+## November 29 repaired-reference confirmation
+
+The [frozen confirmation](REPAIRED_WORK_DESIGN.md) tests one fixed repaired
+procedure, with 2,048 coarse points per replicate and the explicitly verified SVD
+fallback. It retains independent fitting, pilot and evaluation domains, signed
+integrals, probability masses, the original ridge objective and numerical bounds.
+The streamed runner reuses the same numerical trial and semantic validators;
+bounded record blocks preserve the complete logical case and unchanged object cap.
+It is not another statistical model or a new way of assigning team EPA to players.
+
+Fresh randomizations across consumed stress geometries provide new procedural
+evidence, while two frozen new geometries test limited within-family transfer.
+Neither establishes coverage across arbitrary NFL posteriors. The report cannot
+authorize archived NFL computation or admit CAVAA. The current season-level QB
+contrast still allocates its estimated effect over observed opportunities; its
+game ledger is not independently measured game-by-game player performance.
+Numerical reliability, player uncertainty and observational attribution remain
+separate claims.
+
+The [completed confirmation](REPAIRED_WORK_RESULTS.md) passes all eighteen frozen
+case screens, with 2,304 completed trials, 2,295 precision successes and nine
+retained precision failures. Three fresh SVD fallbacks verify successfully.
+Both full semantic traversals and all 54 objects plus the manifest reproduce.
+Minimum marginal coverage remains 114/128; small-screen nonrejection does not
+certify nominal 95% coverage. A separately frozen, powered numerical-validation
+stage, archived comparison and player calibration remain prerequisites. No NFL
+input, player prior, benchmark, qualification or admission decision changes.

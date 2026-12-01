@@ -642,3 +642,71 @@ more tests but makes each individual flag harder to trigger, reducing power. It
 does not strengthen evidence of nominal coverage. Preserve the frozen arithmetic
 and results; interpret every small-screen pass only as absence of a severe flag
 at the declared low-powered threshold, never proof of 95% numerical coverage.
+
+## November 26 work/precision selection contract
+
+Design bc35b36 precedes producer d013d13 and new outcomes. Each of three fixed
+budgets requests 32 trials on sixteen known-answer geometries (1,536 arm-trials;
+512 matched triplets). Cases 0–13 are consumed regressions; 14–15 are fresh
+geometries for this selection study. Common fitting/pilot inputs and separate
+final random domains are validated, including exact target-call accounting.
+Known-answer signed integrals, corrupted budgets/selection receipts and complete
+case-universe checks precede scientific draws.
+
+Precision remains .01 posterior SD/.001 endpoint CDF including numerical error,
+with at least 90% successes and complete confidence construction in every case.
+Family severe-undercoverage alpha .01 is split across all 48 arm/case tests, or
+336 marginal tests. This controls false flags across the larger comparison while
+reducing per-test power; it does not establish 95% coverage. A globally passing
+budget is selected by the frozen ascending work order for fresh confirmation,
+never per-case fallback or immediate numerical/football admission.
+
+The [results](COARSE_WORK_RESULTS.md) retain every failed/unattempted trial and
+adverse comparison. Matched error changes are descriptive comparisons of complete
+allocation/integration procedures, not proof of a theoretical QMC rate. Repeated
+offline builds establish reproducibility, not twice the validation sample size.
+The saved preflight remains inadmissible to the archived NFL runner. Full numerical
+coverage, archived comparison, player calibration and observational attribution
+review remain necessary before any contribution module or ranked publication.
+
+
+All 1,536 arm-trials are attempted; six arm-trials fail on two shared SVD matrices.
+No budget is selected. Both original builds reproduce all 48 objects and the
+manifest. The separately frozen solver recovery uses independent QR/identity
+checks, then only case 6/trial 24 at each budget, repeated exactly. All three
+recoveries pass precision and contain known answers, with fallback evidence
+recorded. Case 11 has an independent matrix diagnosis only. These consumed controls
+cannot revise the parent decision or count as fresh numerical coverage. A new
+fixed candidate and fresh confirmation must be frozen before future outcomes;
+full numerical certification and player calibration remain separate requirements.
+
+## November 29 fresh repaired-reference confirmation
+
+Design `648d49d` and the [frozen plan](../config/repaired-work-preflight-v1.json)
+precede numerical producer `c8bb6c2` and new draws. One candidate requests 128
+randomizations on each of 18 cases (2,304 total). Cases 0–15 reuse geometries,
+not randomizations; cases 16–17 introduce two specified geometries. The .01 SD
+mean and .001 endpoint-CDF tolerances, complete-construction rule, 90% per-case
+precision requirement and severe-undercoverage formulas remain fixed. There are
+18 joint tests at .01/18 and 126 marginal tests at .01/126: two separate families
+with alpha .01 each, not a combined .01 guarantee (union bound .02). No per-case
+method selection or top-up.
+
+Report pointwise exact binomial intervals as finite-sample diagnostics, not a
+new acceptance gate or simultaneous guarantee. Unattempted trials remain in the
+requested denominator; if the global time budget censors trials, the binomial
+interpretation is explicitly inapplicable and these intervals are descriptive.
+Independent offline reconstruction must reproduce the full object set and
+manifest, but does not double the coverage sample size. Tests verify streamed
+records against the existing engine, block corruption and complete-case indexing,
+and rejection of this report before NFL inputs. Football calibration and admission
+cannot be inferred from this numerical confirmation.
+
+The [completed confirmation](REPAIRED_WORK_RESULTS.md) passes all eighteen frozen
+case screens, with 2,304 completed trials, 2,295 precision successes and nine
+retained precision failures. Three fresh SVD fallbacks verify successfully.
+Both full semantic traversals and all 54 objects plus the manifest reproduce.
+Minimum marginal coverage remains 114/128; small-screen nonrejection does not
+certify nominal 95% coverage. A separately frozen, powered numerical-validation
+stage, archived comparison and player calibration remain prerequisites. No NFL
+input, player prior, benchmark, qualification or admission decision changes.

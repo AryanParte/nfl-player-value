@@ -223,3 +223,17 @@ The full coverage studies and five-case archived pilot are deliberately separate
 from ordinary PR CI. Their frozen plans, raw replicate artifacts and independent
 offline rebuilds are scientific/numerical evidence, not assertions that the
 model is valid because unit tests passed. No additional service or secret is used.
+
+November 29 adds small offline regression fixtures for the repaired-reference
+confirmation. They verify frozen plan/seed/solver identity, identical records
+between the existing engine and the streamed runner, bounded object storage,
+complete failure denominators, corrupted or relabeled evidence, independent
+exact-binomial interval answers, and refusal before NFL archive access. The
+two new targets also have separate mixture-moment and reversed-convolution
+endpoint checks: normal CDF integrated against Student-t density, instead of
+the producer's Student-t CDF integrated against normal density. These use the
+same numerical library with a different representation, not an independent
+software implementation or a new coverage gate. The 2,304-trial study and its
+independent reconstruction run outside ordinary CI.
+Neither the new runner nor passing Python/browser checks admit a player module.
+No dependency, workflow, concurrency, coverage threshold or schedule changes.

@@ -1,0 +1,228 @@
+{
+  "run_date": "2026-11-29",
+  "recorded_at_utc": "2026-11-29T22:52:01Z",
+  "main_sha": "616145cc6f877ef2eb3ef0c13bac4da0ed8f6520",
+  "parent_pr": 39,
+  "parent_state": "owner-merged at d013d13, excluding three preserved local commits",
+  "parent_head": "d013d13841c81dd2cbbbb6a50898841487e3671a",
+  "pr": "https://github.com/AryanParte/nfl-player-value/pull/40",
+  "base": "main",
+  "lease_recovery": "Owner authorized continuation after interrupted run; archived exact old lease metadata, preserved work, claimed new lease. No age-based lock stealing.",
+  "design_commit": "648d49d",
+  "producer": "c8bb6c2ed3666d2b68c833df794bd9b0c8ba0ac7",
+  "kernel_sha256": "5b9e52ebad45a3b0bf38ecfbc67bc9370d249ed020c9a9c3c01d7c6eba8039b6",
+  "preserved_repair_head": "120bd87389b652ce44ef587f88996312d91066cc",
+  "preserved_repair_ci": {
+    "run": 46318284229,
+    "jobs": [
+      {
+        "name": "contracts (3.11)",
+        "conclusion": "success"
+      },
+      {
+        "name": "dashboard",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.13)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.12)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "access": {
+    "git_push": "successful normal SSH push with network permission; no configuration or credential changes",
+    "connector_dispatch_or_pages_config_available": false,
+    "browser_authentication_rechecked": true,
+    "prior_browser_observation": "November 26 signed-out observation superseded by November 29 authenticated Chrome session",
+    "browser_signed_in_as_owner": true
+  },
+  "participation_feed": {
+    "url": "https://api.github.com/repos/nflverse/nflverse-data/releases/71636554",
+    "asset_count": 46,
+    "assets_named_2026": [],
+    "updated_at": "2026-02-10T18:54:08Z",
+    "limitation": "One release's metadata only; not all-provider absence or verified game coverage."
+  },
+  "original_model_sha256": "d5179596e957d1a7b2bc1d7c17cdee953f46b4cf2297bfdabe426c9096e89a21",
+  "original_predictions_sha256": "0c8c27b6d1001db0d881635d05989fe551730daadf76ba416be84492824d4a13",
+  "original_artifact_hashes_verified": true,
+  "automation_changed": false,
+  "other_repository_changed": false,
+  "purchases": 0,
+  "dependencies_added": 0,
+  "producer_ci": {
+    "run": 46319935168,
+    "jobs": [
+      {
+        "name": "dashboard",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.11)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.13)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.12)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "pages_activation": {
+    "source": "GitHub Actions",
+    "https": true,
+    "environment": "github-pages",
+    "allowed_branches": [
+      "main"
+    ],
+    "allowed_tags": [],
+    "environment_rule_changed": false,
+    "deployed": false
+  },
+  "bootstrap": {
+    "run": 46320511433,
+    "base_sha": "616145cc6f877ef2eb3ef0c13bac4da0ed8f6520",
+    "input_bootstrap": true,
+    "conclusion": "failure",
+    "failed_step": "Capture sources and build immutable candidate",
+    "reason": "sources not ready: game_coverage unresolved_or_no_completed_games",
+    "diagnostics_artifact": 15333503761,
+    "diagnostics_zip_sha256": "6cf73649871a2d625f68609a4c0e0645c0add12de4a11adb30fcd2dec3510a46",
+    "readiness_cutoff": "2026-11-29T22:58:21.356151+00:00",
+    "matched_completed_games": 174,
+    "unresolved_missing_pbp": [
+      "2026_12_NE_LAC",
+      "2026_12_SEA_SF",
+      "2026_12_WAS_ARI"
+    ],
+    "publication": "skipped; no retained release or deployment",
+    "policy_changed": false,
+    "next_action": "After started games have complete source evidence, dispatch bootstrap=true from main once; preserve readiness gates."
+  },
+  "model_nfl_inputs_changed": false,
+  "model_holdout_evaluated": false,
+  "production_capture_separate": true,
+  "production_evidence_scope": "Readiness diagnostics only; production source capture does not supply model study inputs or evaluate the sealed football holdout.",
+  "has_pages_before_activation": false,
+  "has_pages_after_activation": true,
+  "production_before_manual_bootstrap": {
+    "run": 46085845220,
+    "created_at": "2026-11-28T00:03:39Z",
+    "conclusion": "failure",
+    "known_reason": "no retained Explorer; first manual run requires bootstrap",
+    "job_id": 140795084527,
+    "offline_regressions": "passed",
+    "capture_and_publish": "skipped"
+  },
+  "recorded_at_scope": "Initial operations check; later activation and bootstrap carry their own run/cutoff identifiers.",
+  "production_feed_recheck": {
+    "source": "https://api.github.com/repos/nflverse/nflverse-data/releases/tags/pbp",
+    "asset": "play_by_play_2026.csv.gz",
+    "updated_at": "2026-11-29T22:01:14Z",
+    "digest": "sha256:00631dfe4f017d5c082aab429d330abc57d752fb0ee736c8acb70510cc104629",
+    "changed_since_failed_bootstrap": false,
+    "action": "No duplicate dispatch; unchanged source version.",
+    "recorded_at_utc": "2026-11-30T00:30:09.755764+00:00",
+    "comparison_basis": "The upstream updated_at equals the timestamp in the failed readiness report. Digest records this metadata recheck only; the diagnostic ZIP did not include original asset metadata bytes."
+  },
+  "independent_answer_verification": {
+    "commit": "cd1ad48eb523c0e4000902fae61f186da4c31f03",
+    "local_full_check": "passed: 575 Python tests, 27 frontend contracts, Ruff/adopted format, TypeScript/build, compile/whitespace",
+    "ci_run": 46330807575,
+    "jobs": [
+      {
+        "name": "contracts (3.11)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.12)",
+        "conclusion": "success"
+      },
+      {
+        "name": "contracts (3.13)",
+        "conclusion": "success"
+      },
+      {
+        "name": "dashboard",
+        "conclusion": "success"
+      }
+    ],
+    "source_kernel_changed": false,
+    "scope": "Separate moment algebra and reversed-convolution answers for the two new geometries; no changed study outcomes or rules."
+  },
+  "production_feed_changed": {
+    "source": "https://api.github.com/repos/nflverse/nflverse-data/releases/tags/pbp",
+    "asset": "play_by_play_2026.csv.gz",
+    "updated_at": "2026-11-30T01:01:17Z",
+    "digest": "sha256:28f7838d17d5bbd3b1f2b1579a853c57dbbf5c5081f05f9680252e811191dcc7",
+    "action": "New upstream version justified one second bootstrap; no gate or schedule changed."
+  },
+  "bootstrap_after_source_change": {
+    "run": 46334034273,
+    "base_sha": "616145cc6f877ef2eb3ef0c13bac4da0ed8f6520",
+    "input_bootstrap": true,
+    "conclusion": "failure",
+    "failed_step": "Capture sources and build immutable candidate",
+    "reason": [
+      {
+        "reason": "unresolved_or_no_completed_games",
+        "scope": "game_coverage"
+      }
+    ],
+    "diagnostics_artifact": 15339092265,
+    "diagnostics_zip_sha256": "fd539286cfd04f30d8393a9da68494726fbf67a4c3e64c2b6370f7f42d76c8ab",
+    "diagnostics_bytes": 6973,
+    "readiness_cutoff": "2026-11-30T01:20:05.521272+00:00",
+    "matched_completed_games": 177,
+    "unresolved_games": [
+      {
+        "game_id": "2026_12_LV_CLE",
+        "reason": "missing_pbp"
+      }
+    ],
+    "source_checks": {
+      "depth_charts": {
+        "available": true,
+        "receipt_id": "4643c8b4c0fb684398bcf99c8e9291ba08b1e1c3657c93d4f530f1294e548d8a",
+        "retrieval_age_seconds": 7.037185,
+        "retrieved_at": "2026-11-30T01:19:58.484087+00:00",
+        "updated_at": "2026-11-29T07:01:26Z",
+        "upstream_age_seconds": 65919.521272
+      },
+      "pbp": {
+        "available": true,
+        "receipt_id": "949d0033cded610dfc584a95d0ec9475f6811c1fae9c910f7809a92c3d8ea1a2",
+        "retrieval_age_seconds": 9.837117,
+        "retrieved_at": "2026-11-30T01:19:55.684155+00:00",
+        "updated_at": "2026-11-30T01:01:17Z",
+        "upstream_age_seconds": 1128.521272
+      },
+      "rosters": {
+        "available": true,
+        "receipt_id": "ef9a2e175a668a39cfdab1959917526f7f2e30b4b1acf6df53af90f13d7fcacf",
+        "retrieval_age_seconds": 0.095468,
+        "retrieved_at": "2026-11-30T01:20:05.425804+00:00",
+        "updated_at": "2026-11-29T07:02:15Z",
+        "upstream_age_seconds": 65870.521272
+      },
+      "schedules": {
+        "available": true,
+        "receipt_id": "3bcb364ee1673579280f2ceb7d33f4bc4ce6ae02b835d58ff0dc90057fd9eb36",
+        "retrieval_age_seconds": 7.830573,
+        "retrieved_at": "2026-11-30T01:19:57.690699+00:00",
+        "updated_at": "2026-11-30T01:15:53Z",
+        "upstream_age_seconds": 252.521272
+      }
+    },
+    "publication": "skipped; no retained release or deployment",
+    "policy_changed": false,
+    "next_action": "After all started games have completed PBP and fresh source evidence, dispatch bootstrap=true from main. Do not repeat against unchanged coverage."
+  }
+}

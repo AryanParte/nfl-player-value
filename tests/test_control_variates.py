@@ -333,6 +333,98 @@ class ControlVariateTests(unittest.TestCase):
                 load(store, store.put(json_bytes(manifest), manifest=True))
             self.assertEqual(fit["coefficients_sha256"], sha256(json_bytes(fit["coefficients"])))
 
+    def test_solver_repair_is_explicit_and_does_not_change_legacy_fits(self):
+        sampling = GaussianMixture()
+        f = lambda x, q: np.column_stack([np.ones(len(x)), -3 + x[:, 0]])
+        kwargs = dict(entropy=[20261126, 5], nodes=128, relative_ridge=1e-6)
+        old = fit_control(f, sampling, **kwargs)
+        new = fit_control(f, sampling, **kwargs, svd_policy="gesdd_then_verified_gesvd_v1")
+        record = new.record()
+        record.pop("control_svd")
+        self.assertEqual(json_bytes(record), json_bytes(old.record()))
+        with (
+            patch("numpy.linalg.svd", side_effect=np.linalg.LinAlgError("primary")),
+            patch("nfl_value.stable_svd.linalg.svd") as fallback,
+        ):
+            with self.assertRaisesRegex(np.linalg.LinAlgError, "primary"):
+                fit_control(f, sampling, **kwargs)
+            fallback.assert_not_called()
+        with patch("nfl_value.control_variates.training_points") as draw:
+            with self.assertRaisesRegex(ValueError, "SVD policy"):
+                fit_control(f, sampling, **kwargs, svd_policy="retry_until_success")
+            draw.assert_not_called()
+
+    def test_verified_svd_fallback_matches_independent_augmented_qr(self):
+        from scipy import linalg
+
+        sampling = GaussianMixture(coincident=True)
+        basis = GaussianControls(sampling)
+        entropy, nodes, ridge = [20261126, 2], 512, 1e-6
+        points, weights = training_points(sampling, entropy, nodes)
+        logq = sampling.logpdf(points, "stabilized-mixture")
+
+        def response(x, q):
+            h = basis.features(x, q)
+            return np.column_stack([np.ones(len(x)), -3 + h[:, 1], 2 * h[:, 2] - h[:, 4]])
+
+        h, y = basis.features(points, logq), response(points, logq)
+        centered = h - weights @ h
+        scales = np.sqrt(weights @ (centered * centered))
+        scales = np.where(scales > 0, scales, 1)
+        design = np.sqrt(weights)[:, None] * centered / scales
+        rhs = np.sqrt(weights)[:, None] * (y - weights @ y)
+        singular = linalg.svd(design, full_matrices=False, lapack_driver="gesvd")[1]
+        penalty = ridge * singular[0] ** 2
+        expected = linalg.lstsq(
+            np.vstack([design, np.sqrt(penalty) * np.eye(design.shape[1])]),
+            np.vstack([rhs, np.zeros((design.shape[1], y.shape[1]))]),
+            lapack_driver="gelsy",
+        )[0]
+        with patch("numpy.linalg.svd", side_effect=np.linalg.LinAlgError("forced primary failure")):
+            fitted = fit_control(
+                response,
+                sampling,
+                entropy=entropy,
+                nodes=nodes,
+                relative_ridge=ridge,
+                svd_policy="gesdd_then_verified_gesvd_v1",
+            )
+        np.testing.assert_allclose(
+            fitted.coefficients * scales[:, None], expected, rtol=2e-8, atol=2e-10
+        )
+        self.assertEqual(fitted.diagnostics["control_svd"]["driver"], "scipy_gesvd")
+        self.assertTrue(fitted.diagnostics["control_svd"]["fallback"])
+        self.assertLess(fitted.diagnostics["numerical_rank"], basis.width)
+        repair_plan = {
+            **plan(),
+            "training_nodes": nodes,
+            "relative_ridge": ridge,
+            "control_svd_policy": "gesdd_then_verified_gesvd_v1",
+        }
+        from nfl_value.coarse_control_study import validate_point_fit
+
+        validate_point_fit(fitted.record(), sampling, entropy, repair_plan, 3)
+        for field, value in [("control_svd", None), ("control_svd", {"policy": "primary"})]:
+            bad = {**fitted.record(), field: value}
+            with self.assertRaisesRegex(ValueError, "SVD"):
+                validate_point_fit(bad, sampling, entropy, repair_plan, 3)
+        bad = deepcopy(fitted.record())
+        bad["control_svd"]["tolerance"] *= 2
+        with self.assertRaisesRegex(ValueError, "SVD"):
+            validate_point_fit(bad, sampling, entropy, repair_plan, 3)
+        with self.assertRaisesRegex(ValueError, "SVD"):
+            validate_point_fit(
+                fitted.record(),
+                sampling,
+                entropy,
+                {**repair_plan, "control_svd_policy": "primary"},
+                3,
+            )
+        adjusted, _ = controlled_integrals(
+            response, fitted, sampling, entropy=[20261126, 0], replicates=8, nodes=128
+        )
+        np.testing.assert_allclose(adjusted.mean(axis=0), [1, -3, 0], atol=2e-6)
+
 
 if __name__ == "__main__":
     unittest.main()

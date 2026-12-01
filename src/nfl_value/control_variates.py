@@ -7,6 +7,7 @@ from scipy.special import gammaincinv, ndtri
 from scipy.stats import qmc
 
 from nfl_value.ingestion import json_bytes, sha256
+from nfl_value.stable_svd import control_svd
 from nfl_value.replicated_reference import replicate_integrals
 from nfl_value.two_level_reference import combine, sampling_hash
 
@@ -101,7 +102,18 @@ class FittedControl:
         return dict(coefficients=self.coefficients.tolist(), **self.diagnostics)
 
 
-def fit_control(f, sampling, *, entropy, nodes, relative_ridge, endpoint_settings=None):
+def fit_control(
+    f,
+    sampling,
+    *,
+    entropy,
+    nodes,
+    relative_ridge,
+    endpoint_settings=None,
+    svd_policy="primary",
+):
+    if svd_policy not in ("primary", "gesdd_then_verified_gesvd_v1"):
+        raise ValueError("unknown control SVD policy")
     if not np.isfinite(relative_ridge) or relative_ridge <= 0:
         raise ValueError("positive fixed numerical ridge required")
     points, weights = training_points(sampling, entropy, nodes)
@@ -124,7 +136,11 @@ def fit_control(f, sampling, *, entropy, nodes, relative_ridge, endpoint_setting
     scales = np.sqrt(weights @ (centered * centered))
     scales = np.where(scales > 0, scales, 1)
     design = np.sqrt(weights)[:, None] * centered / scales
-    u, singular, vt = np.linalg.svd(design, full_matrices=False)
+    if svd_policy == "primary":
+        u, singular, vt = np.linalg.svd(design, full_matrices=False)
+    else:
+        u, singular, vt, evidence = control_svd(design)
+        extra["control_svd"] = dict(policy=svd_policy, **evidence)
     penalty = relative_ridge * singular[0] ** 2
     factor = np.divide(
         singular,

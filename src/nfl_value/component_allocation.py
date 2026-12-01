@@ -179,6 +179,7 @@ def integrate_allocated(
         nodes=plan["training_nodes"],
         relative_ridge=plan["relative_ridge"],
         endpoint_settings=endpoint_settings,
+        svd_policy=plan.get("control_svd_policy", "primary"),
     )
     parts = sampling.components(METHOD)
     masses = [part[0] for part in parts]
