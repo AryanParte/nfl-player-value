@@ -1,6 +1,6 @@
 # Project status
 
-Updated November 30, 2026 (America/New_York); powered study in progress.
+Updated November 30, 2026 (America/New_York); powered numerical study complete.
 
 ## Current scoring milestone
 
@@ -13,8 +13,9 @@ The [powered known-answer study](docs/POWERED_REFERENCE_RESULTS.md) completes al
 13,791 trials meet precision, with all 33 failures retained: 25 after remote-mode
 discovery finds one mode, and eight curved-target endpoint-tolerance failures.
 All 25 fresh SVD failures recover through the verified secondary driver; one
-recovered trial misses simultaneous coverage despite meeting precision. The first
-full semantic analysis passes. **Exact read-only reconstruction remains running.**
+recovered trial misses simultaneous coverage despite meeting precision. Both
+full semantic analyses pass and match byte for byte. **Exact read-only reconstruction
+passes for all 216 objects plus the manifest**, with unchanged numerical source.
 
 The lowest simultaneous coverage is 718/768 (one-sided exact lower bound 91.83%).
 The lowest marginal is 714/768, with pointwise exact 95% interval 90.93%–94.67%.
@@ -25,7 +26,7 @@ No gate, interval, prior or randomization was changed after results. The earlier
 rejected budget comparison remains rejected; no favorable retries or top-ups.
 
 The next model-centered milestone is a separately frozen archived reference
-comparison, after full replay, followed by the unfinished 192-fit player
+comparison, followed by the unfinished 192-fit player
 calibration and observational admission. Do not run another small confirmation
 or call this numerical evidence a player-uncertainty validation. The old archive
 consumer deliberately refuses the new report until a reviewed binding exists.
@@ -37,9 +38,9 @@ without adding historical-season points. The archive ends November 7 at 20:41:17
 Eastern; evidence cutoff is 2026-11-08T02:47:32.067979Z. This is not current live
 coverage. All three benchmarks and cumulative nonduplicated accounting persist.
 Season-fitted effects allocated across game opportunities are not separately
-identified causal game effects. The scoring inputs remain archived and the sealed Week 10 score evaluation has
-not run. Operational inspection reads current NFL evidence; that is not model
-validation or complete football-outcome blindness.
+identified causal game effects. The scoring inputs remain archived and the sealed
+Week 10 score evaluation has not run. Operational inspection reads current NFL
+evidence; that is not model validation or complete football-outcome blindness.
 
 ## Other product milestones
 
@@ -89,9 +90,10 @@ A later documentation-head CI job is cancelled near its ten-minute cap after
 all 581 Python 3.12 tests pass; numerical-library threading is now bounded to one
 thread in CI. Hosted run 46546285873 then passes all four jobs; Python 3.12
 tests take 331.210s, down from 570.924s on the earlier runner. The ten-minute
-limit and assertions stay fixed. Its numerical study is in progress; software
+limit and assertions stay fixed. Results-head run 46557166248 also passes all
+four jobs. The numerical study and exact reconstruction are complete; software
 verification is not scientific admission. The design was committed before draws
-and numerical source stays fixed.
+and the numerical source stayed fixed through both executions and analyses.
 
 Raw research stores and required parents remain local; numerical replay is not
 durable remote retention. The deployed Explorer closure is retained separately.
@@ -172,8 +174,7 @@ informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Complete the running exact reconstruction and post-replay semantic analysis.
-Then freeze and execute the source-bound archived reference comparison using the
+Freeze and execute the source-bound archived reference comparison using the
 same player model and all required contrasts, including prior and benchmark
 sensitivities. Proceed to the unfinished 192-fit player calibration only after its
 numerical prerequisites pass. Do not repeat the completed known-answer study

@@ -2,12 +2,12 @@
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
 remain separate. No project completion percentage is justified. Updated November 30;
-exact reconstruction remains in progress.
+the powered known-answer study and its exact reconstruction are complete.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
-| M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Finish exact numerical replay; then archived comparison, player calibration and observational admission |
-| M2: Attribution and uncertainty | Powered 13,824-trial known-answer study; failure-inclusive bounded runner and read-only exact replay | All 18 frozen gates pass; 13,791 precise trials; 25 verified SVD recoveries; full primary semantic analysis passes | 33 retained precision failures; nominal shortfalls remain; exact replay running; archived/player validation unfinished | Complete replay, then freeze a source-bound archived comparison and finish player calibration before admission |
+| M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Archived comparison, player calibration and observational admission |
+| M2: Attribution and uncertainty | Completed powered 13,824-trial known-answer study; failure-inclusive bounded runner and read-only exact replay | All 18 frozen gates pass; 13,791 precise trials; 25 verified SVD recoveries; both full analyses match; all 216 objects plus manifest reproduce exactly | 33 retained precision failures; nominal shortfalls remain; archived/player validation unfinished | Freeze a source-bound archived comparison and finish player calibration before admission |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Hosted real-release browser checks and separate live inspection pass: 178 games / 621 players | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |
@@ -24,4 +24,5 @@ separate hypothesis; fresh draws do not rewrite consumed failures. Small screens
 software checks and exact replay are distinct from player validation. The scoring
 inputs remain archived, and the sealed Week 10 score evaluation has
 not run. Operational inspection has read current NFL evidence; do not claim total
-football-outcome blindness. The separate production readiness capture is not model validation. The model archive ends November 7 evening.
+football-outcome blindness. The separate production readiness capture is not model
+validation. The model archive ends November 7 evening.

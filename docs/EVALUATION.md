@@ -729,9 +729,10 @@ finite-sample .90 floor nor multiplicity-adjusted nonrejection proves nominal
 approximately .984 joint and .948 marginal power against true .90 coverage,
 which addresses the previous screen's low power without changing the estimator.
 
-The first full semantic traversal passes. Track exact reconstruction and the
-post-replay traversal in [the result report](POWERED_REFERENCE_RESULTS.md) before
-claiming completed reproducibility. Repeated computation does not increase the
+Both full semantic traversals pass and produce identical analysis bytes; exact
+read-only reconstruction reproduces every one of 216 objects plus the manifest.
+[The result report](POWERED_REFERENCE_RESULTS.md) binds the producer, hashes and
+measured work. Repeated computation does not increase the
 13,824-trial validation sample. Mode misses, finite precision, SVD recovery,
 nominal coverage and player uncertainty remain different questions. Keep every
 adverse error comparison and failed trial; do not create success-only acceptance.

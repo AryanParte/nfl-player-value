@@ -5,9 +5,9 @@
 All 13,824 requested constructions complete and all 18 cases pass the frozen
 known-answer gates. 13,791 trials meet precision; all 33 precision failures remain
 in the requested denominators. Every trial rejects the deliberately incorrect
-endpoints. The first full semantic traversal and failure analysis pass.
-**Exact read-only reconstruction is still running.** This report must not be
-read as a completed replay or as scoring admission until that evidence is added.
+endpoints. Both complete semantic traversals and failure analyses pass and match
+byte for byte. **Exact read-only reconstruction passes for all 216 objects plus
+the manifest.** This completes the frozen numerical study, not scoring admission.
 
 The decision is `known_answer_validation_passed=true`, not numerical certification
 on arbitrary NFL posteriors or a CAVAA admission. `numerical_certified`,
@@ -102,7 +102,7 @@ margins, wrong-endpoint results and descriptive mode/solver groups are retained.
 The failure analysis finds residual finite-work and mode-discovery limitations,
 not a new demonstrated arithmetic defect requiring a repair. The unchanged
 procedure passes its bounded known-answer decision. That supports the next
-separately frozen archived comparison after replay, not another favorable-seed
+separately frozen archived comparison, not another favorable-seed
 search and not automatic player calibration or admission.
 
 ## Evidence, cost and reproduction
@@ -122,6 +122,11 @@ are additional; four workers run concurrently. The largest batch loop is 173.813
 seconds, below its 1,800-second cap. These are measured work quantities, not a
 promise about wall time under shared load. Replay uses a read-only comparison
 store to avoid a second physical copy and is not another independent sample.
+It completes at `2026-12-01T03:33:18.831850Z` (November 30 Eastern), with the same
+report ID and exact complete object set. Replay records 31,250.517 aggregate
+trial-loop seconds (8.681 worker-hours), with a 171.739-second maximum batch loop.
+No saved object is filled, replaced or repaired. These two executions still
+represent 13,824 independent validation trials, not twice that number.
 
 The [committed audit](audits/2026-11-30-powered-reference.json) retains the complete
 manifest, case decisions, every precision failure/SVD recovery, all error and
@@ -132,6 +137,10 @@ The complete primary semantic analysis has SHA-256
 Its global decision is checked only after exhausting all 216 batches. Verification
 compares fitting evidence, raw records, source/environment, complete indices and
 all declared summaries. Partial traversals cannot establish the global decision.
+The post-replay analysis completes at `2026-12-01T03:51:15.580435Z`; its entire
+458,660 bytes match the primary analysis and the hash above. The numerical source
+hash also remains unchanged. These are two full semantic traversals, additional
+to validation during each batch's construction, not new calibration samples.
 
 Use the recorded producer revision and environment under the common-Git lease.
 Keep all required parent stores and the exact numerical source. The build command
@@ -157,8 +166,8 @@ the saved producer/environment, not a cross-platform bitwise promise.
 
 ## Product continuation
 
-After the replay prerequisite, freeze a source-bound consumer and run the archived
-reference comparison on the existing targets, preserving all contrasts, prior
+Freeze a source-bound consumer and run the archived reference comparison on the
+existing targets, preserving all contrasts, prior
 variants and benchmark covariance. The seven-coordinate controls are not a
 substitute for checking the larger archived functional family. Do not reuse their
 smaller simultaneous critical value in the NFL calculation. Then complete the

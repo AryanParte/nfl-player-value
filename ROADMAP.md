@@ -14,8 +14,8 @@ existing independent timer is unchanged and its next success remains unobserved.
 This completes Explorer deployment, not the original ranking objective. The
 [powered numerical study](docs/POWERED_REFERENCE_RESULTS.md) completes all
 13,824 constructions and passes all 18 frozen known-answer gates, retaining 33
-precision failures and 25 verified SVD recoveries. Full primary semantic analysis
-passes; exact read-only replay remains running. After replay, freeze the archived
+precision failures and 25 verified SVD recoveries. Both complete semantic analyses
+match, and all 216 objects plus the manifest reproduce exactly. Freeze the archived
 comparison, then complete the 192-fit player calibration and observational review.
 Scoring remains the critical path.
 
@@ -379,8 +379,9 @@ authenticated bootstrap remains independent of modeling. No automation change.
   LV–CLE without PBP. Both publish jobs skip. Preserve gates and both schedules.
 - [ ] Full numerical certification, archived comparison, unfinished 192-fit player
   calibration and observational module admission. A small screen cannot admit CAVAA.
-- [ ] After source readiness changes, complete first Explorer retention/replay,
-  deployment and live verification. Pages configuration alone is not deployment.
+- [x] After source readiness changes, complete first Explorer retention/replay,
+  deployment and live verification on November 30. Preserve both earlier blocked
+  candidates; Pages configuration alone was not deployment.
 
 See [frozen design](docs/REPAIRED_WORK_DESIGN.md),
 [complete results and power/cost analysis](docs/REPAIRED_WORK_RESULTS.md),

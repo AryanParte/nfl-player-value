@@ -61,17 +61,22 @@ Both semantic traversals and all 54 objects plus the manifest reproduce exactly.
 Do not rerun this completed screen. The separately frozen
 [powered study](POWERED_REFERENCE_RESULTS.md) completes 13,824 constructions and
 passes all 18 known-answer gates, with 33 precision failures retained and 25
-verified SVD recoveries. Its full primary semantic traversal passes; exact
-read-only replay is still running under the November 30 lease. Do not start a
-duplicate build or touch another owner's work. Finish and verify that replay
-before recording completed reproducibility. Never count replay as fresh trials.
+verified SVD recoveries. Both full semantic traversals pass and match byte for
+byte; exact read-only replay reproduces all 216 objects plus the manifest.
+This frozen study is complete. Do not start a duplicate build or count replay
+as fresh trials.
 
-After that prerequisite, freeze a source-bound archived consumer and the archived
+Freeze a source-bound archived consumer and the archived
 comparison, preserving all functional coordinates, prior variants and benchmark
 covariance. The old archive gate must still reject this report. Complete the
 unfinished 192-fit player calibration and observational review before any module
 admission. Do not create a loop of small confirmations or tune on inspected cases.
 Known-answer gates do not guarantee .95 coverage for arbitrary NFL posteriors.
+The current source hash covers every package module. Preserve the validated
+numerical producer and bind new orchestration separately, or document and test
+the exact source compatibility before adding a consumer. Never override a hash
+or flip a certificate flag to bypass the legacy gate. A metadata-only change is
+not a scientific reason to repeat the entire completed known-answer study.
 The model archive still ends November 7 evening; the sealed scoring evaluation has
 not run. Operational inspection reads current NFL evidence but does not tune this
 numerical study. Defense, qualification and cross-position comparability remain

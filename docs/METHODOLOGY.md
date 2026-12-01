@@ -609,8 +609,8 @@ The [powered study](POWERED_REFERENCE_DESIGN.md) keeps the repaired estimator,
 player model, prior, intervals and tolerances fixed while increasing fresh
 randomizations to 768 per known geometry. Its [results](POWERED_REFERENCE_RESULTS.md)
 pass every frozen case gate, with 13,824 completed constructions and all 33
-precision failures retained. The current results document tracks the remaining
-replay prerequisite separately. No CAVAA or position-admission flag changes.
+precision failures retained. Both full semantic analyses match, and all 216 objects
+plus the manifest reproduce exactly. No CAVAA or position-admission flag changes.
 
 These tests concern numerical uncertainty in specified integrals. They do not
 identify the correct division of QB/team credit, establish causal replacement
