@@ -710,3 +710,29 @@ Minimum marginal coverage remains 114/128; small-screen nonrejection does not
 certify nominal 95% coverage. A separately frozen, powered numerical-validation
 stage, archived comparison and player calibration remain prerequisites. No NFL
 input, player prior, benchmark, qualification or admission decision changes.
+
+## November 30 powered known-answer decision
+
+Design `26bed77` precedes producer `c221224` and 13,824 fresh randomized
+constructions on the 18 already-consumed geometries. The [frozen design](POWERED_REFERENCE_DESIGN.md)
+uses 768 trials/case and the existing full-validation rules: complete construction,
+90% precision, a one-sided exact 95% simultaneous-coverage lower bound of at least
+.90, rejection of all wrong endpoints, and the unchanged two severe-undercoverage
+families (.01/18 joint, .01/126 marginal). No outcomes select the work budget.
+Batches are execution units; all case trials remain in their requested denominator.
+
+All 18 cases pass; 13,791 trials meet precision and 33 do not. The minimum marginal
+is 714/768 with pointwise exact interval 90.93%–94.67%. Its unadjusted p=.008437
+does not cross the frozen family threshold. Report that shortfall; neither the
+finite-sample .90 floor nor multiplicity-adjusted nonrejection proves nominal
+.95 coverage on every target. With these sample sizes the preregistered tests have
+approximately .984 joint and .948 marginal power against true .90 coverage,
+which addresses the previous screen's low power without changing the estimator.
+
+The first full semantic traversal passes. Track exact reconstruction and the
+post-replay traversal in [the result report](POWERED_REFERENCE_RESULTS.md) before
+claiming completed reproducibility. Repeated computation does not increase the
+13,824-trial validation sample. Mode misses, finite precision, SVD recovery,
+nominal coverage and player uncertainty remain different questions. Keep every
+adverse error comparison and failed trial; do not create success-only acceptance.
+No NFL archive or sealed score evaluation is run by this known-answer study.

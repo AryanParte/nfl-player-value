@@ -58,22 +58,30 @@ and complete failure retention. The [completed results](REPAIRED_WORK_RESULTS.md
 pass all 18 case screens: 2,304 constructions, 2,295 precision successes, nine
 retained precision failures and three successfully verified fresh SVD fallbacks.
 Both semantic traversals and all 54 objects plus the manifest reproduce exactly.
-Do not rerun this completed screen. Freeze the full numerical-validation stage
-using the documented power/cost evidence and fresh randomness before new outcomes.
-The lowest marginal coverage is 114/128; nonrejection by a low-powered screen does
-not certify 95% coverage. Never count reconstruction as extra randomized trials.
+Do not rerun this completed screen. The separately frozen
+[powered study](POWERED_REFERENCE_RESULTS.md) completes 13,824 constructions and
+passes all 18 known-answer gates, with 33 precision failures retained and 25
+verified SVD recoveries. Its full primary semantic traversal passes; exact
+read-only replay is still running under the November 30 lease. Do not start a
+duplicate build or touch another owner's work. Finish and verify that replay
+before recording completed reproducibility. Never count replay as fresh trials.
 
-Full numerical certification, archived comparison, unfinished 192-fit player
-calibration and observational admission remain necessary. The archive still ends
-November 7 evening; the sealed Week 10 evaluation and saved model inputs remain
-untouched. Defense, cross-position comparability and qualification remain required.
-The production readiness capture is separate from statistical validation.
+After that prerequisite, freeze a source-bound archived consumer and the archived
+comparison, preserving all functional coordinates, prior variants and benchmark
+covariance. The old archive gate must still reject this report. Complete the
+unfinished 192-fit player calibration and observational review before any module
+admission. Do not create a loop of small confirmations or tune on inspected cases.
+Known-answer gates do not guarantee .95 coverage for arbitrary NFL posteriors.
+The model archive still ends November 7 evening; the sealed scoring evaluation has
+not run. Operational inspection reads current NFL evidence but does not tune this
+numerical study. Defense, qualification and cross-position comparability remain
+required, and successful Explorer publication does not certify scoring.
 
 The owner merged #39 at d013d13; three later local repair/evidence commits were
 preserved and published through [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40),
 based on main 616145c. The owner subsequently merged #40 at `4013bfe` on
-November 30 Eastern; #41 now targets main. Normal SSH push works; both preserved repair and new
-producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
+November 30 Eastern; #41 now targets main. Normal SSH push works; both preserved
+repair and new producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
 and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented
 lease recovery and preserved the old metadata; age alone remains insufficient.

@@ -101,5 +101,33 @@
     "Anonymous shared-runner API throttling is a demonstrated recurring risk; no credential or gate change was made."
   ],
   "initial_observation_at": "2026-11-30T21:07:47Z",
-  "audit_updated_at": "2026-11-30T23:00:40.035033+00:00"
+  "audit_updated_at": "2026-11-30T23:00:40.035033+00:00",
+  "owner_merge": {
+    "pr": 40,
+    "merged_at": "2026-12-01T00:13:19Z",
+    "commit": "4013bfe191c64e99a622960ea9027c65e8f1f814",
+    "agent_merge": false,
+    "pr_41_base": "main"
+  },
+  "ci_resource_fix": {
+    "prior_run": 46532978013,
+    "prior_python_3_12_conclusion": "cancelled",
+    "prior_python_3_12_tests": 581,
+    "prior_python_3_12_test_seconds": 570.924,
+    "change": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "timeout_minutes": 10,
+    "checks_removed": false,
+    "verified_run": 46546285873,
+    "all_four_jobs": "success",
+    "test_seconds": {
+      "3.11": 356.722,
+      "3.12": 331.21,
+      "3.13": 156.349
+    },
+    "coverage_percent_informational": 78.05,
+    "limitation": "Different shared runners; timings are observed, not a controlled speedup estimate."
+  }
 }

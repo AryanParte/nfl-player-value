@@ -2,7 +2,7 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
-## November 30 verified Explorer deployment
+## November 30 powered validation and verified Explorer deployment
 
 The [live Explorer](https://aryanparte.github.io/nfl-player-value/) is verified
 from the existing production workflow: 178 completed games, 21,773 plays and
@@ -12,8 +12,12 @@ pass. One bounded retry resolves an anonymous API rate-limit failure without
 changing code or readiness rules. Future refreshes use `bootstrap=false`; the
 existing independent timer is unchanged and its next success remains unobserved.
 This completes Explorer deployment, not the original ranking objective. The
-[powered numerical study](docs/POWERED_REFERENCE_DESIGN.md) is running on its
-frozen producer; scoring and player calibration remain the critical path.
+[powered numerical study](docs/POWERED_REFERENCE_RESULTS.md) completes all
+13,824 constructions and passes all 18 frozen known-answer gates, retaining 33
+precision failures and 25 verified SVD recoveries. Full primary semantic analysis
+passes; exact read-only replay remains running. After replay, freeze the archived
+comparison, then complete the 192-fit player calibration and observational review.
+Scoring remains the critical path.
 
 ## November 7 execution reset: scoring first
 

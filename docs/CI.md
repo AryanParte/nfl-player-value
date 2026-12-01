@@ -249,3 +249,10 @@ assertions, coverage reporting, read-only permissions and ten-minute timeout sta
 unchanged. Hosted rerun timings, rather than local CPU timing, determine whether
 this resolves the observed runner risk; do not assume the speedup in advance.
 The full powered numerical study remains outside ordinary CI.
+
+Hosted run 46546285873 subsequently passes all three Python jobs and the dashboard.
+Python test runtimes are 356.722s (3.11), 331.210s (3.12) and 156.349s (3.13), with
+all 581 tests unchanged. The 3.12 job finishes in about six minutes, compared with
+the earlier near-ten-minute cancellation. Shared runners are not a controlled
+benchmark, so this is observed operational evidence, not a guaranteed speedup.
+Measured coverage remains informational at 78.05%; no threshold is introduced.
