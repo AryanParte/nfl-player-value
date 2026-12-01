@@ -237,3 +237,15 @@ software implementation or a new coverage gate. The 2,304-trial study and its
 independent reconstruction run outside ordinary CI.
 Neither the new runner nor passing Python/browser checks admit a player module.
 No dependency, workflow, concurrency, coverage threshold or schedule changes.
+
+
+November 30: Python 3.12 in run 46532978013 completes all 581 tests in 570.924
+seconds, uploads coverage and finishes cleanup, but the job is marked cancelled
+at approximately its existing ten-minute cap. Other jobs pass. This is a measured
+time-budget risk, not a failed statistical assertion. Pin `OPENBLAS_NUM_THREADS`
+and `OMP_NUM_THREADS` to 1 in the Python matrix to avoid nested numerical-library
+parallelism around the small matrices and spawned test fixtures. The matrix,
+assertions, coverage reporting, read-only permissions and ten-minute timeout stay
+unchanged. Hosted rerun timings, rather than local CPU timing, determine whether
+this resolves the observed runner risk; do not assume the speedup in advance.
+The full powered numerical study remains outside ordinary CI.

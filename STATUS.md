@@ -78,12 +78,15 @@ Future refreshes use `bootstrap=false`; the next successful Tuesday/Friday
 16:17 UTC scheduled refresh is still unobserved. Preserve the last valid site
 when later readiness checks fail. Shared-runner API throttling is a measured risk.
 
-[PR #40](https://github.com/AryanParte/nfl-player-value/pull/40) preserves the
-prior repair/evidence work and remains the prerequisite for stacked
-[PR #41](https://github.com/AryanParte/nfl-player-value/pull/41). No agent merge,
+The owner merged [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40)
+at `4013bfe` during this run. [PR #41](https://github.com/AryanParte/nfl-player-value/pull/41),
+originally stacked on it, now targets main. No agent merge,
 force-push or discarded work. The new powered-study producer `c221224` passes
 local `make check` and hosted CI: Python 3.11–3.13 plus dashboard/browser checks.
-Its numerical study is in progress; software verification is not scientific
+A later documentation-head CI job is cancelled near its ten-minute cap after
+all 581 Python 3.12 tests pass; numerical-library threading is now bounded to one
+thread in CI, pending hosted verification. Its numerical study is in progress;
+software verification is not scientific
 admission. The design was committed before draws and numerical source stays fixed.
 
 Raw research stores and required parents remain local; numerical replay is not

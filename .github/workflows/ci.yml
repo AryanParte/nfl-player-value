@@ -17,6 +17,10 @@ jobs:
   contracts:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    # Small matrix operations and spawned tests share the runner's limited CPUs.
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
     strategy:
       fail-fast: false
       matrix:

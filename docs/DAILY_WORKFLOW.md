@@ -71,7 +71,8 @@ The production readiness capture is separate from statistical validation.
 
 The owner merged #39 at d013d13; three later local repair/evidence commits were
 preserved and published through [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40),
-based on main 616145c. Normal SSH push works; both preserved repair and new
+based on main 616145c. The owner subsequently merged #40 at `4013bfe` on
+November 30 Eastern; #41 now targets main. Normal SSH push works; both preserved repair and new
 producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
 and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented
