@@ -4,6 +4,13 @@ Target release: **November 7, 2026**. Research and design were approved on Octob
 
 ## December 2 archived comparison and numerical-adapter repairs
 
+Schedule follow-up: active workflow documentation now reflects the owner's
+**5:00 AM America/New_York daily** development schedule and early-start guard.
+See the [daily workflow](docs/DAILY_WORKFLOW.md#scheduled-start-and-schedule-verification).
+The existing automation identity and independent production refresh are preserved;
+historical schedule records remain unchanged. This documentation task does not
+change the scoring milestone or its next modeling action below.
+
 The source-bound [five-case design](docs/ARCHIVED_POWERED_DESIGN.md) is frozen at
 `7f0eb4c`, before archived evaluation. The new orchestration preserves the
 validated numerical package byte for byte and tests all contrasts/prior settings.
