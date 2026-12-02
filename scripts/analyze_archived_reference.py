@@ -36,6 +36,7 @@ def main():
                 "response_sha256",
                 "work",
                 "target_evaluations",
+                "log_target_cache_hits",
             )
         }
         detail.update(error=r.get("error"), budget_exhausted=r.get("budget_exhausted", False))

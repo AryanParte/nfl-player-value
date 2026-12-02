@@ -9,7 +9,14 @@ are unchanged. A successful deployment cannot substitute for attribution evidenc
 
 ## Activation and access
 
-**November 30 current state: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
+**December 2 current state: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
+[Scheduled run 46896576991](https://github.com/AryanParte/nfl-player-value/actions/runs/46896576991)
+succeeds on main `e24b0b3`. Its build restores the previous retained candidate and
+passes real-release Chromium tests; publication passes readiness, immutable remote
+retention, independent download/replay and Pages. This is a subsequent observed
+scheduled refresh, not a new local live-page inspection or an admitted ranking.
+
+**November 30 bootstrap and live inspection:**
 [Run 46502543228, attempt 2](https://github.com/AryanParte/nfl-player-value/actions/runs/46502543228)
 passes build and publication on existing main `616145c`. Its unchanged readiness
 gates reconcile 178 completed games at `2026-11-30T21:13:51.430788+00:00`, with no
@@ -32,9 +39,9 @@ The first public prerelease retains the 51,536,247-byte archive with SHA-256
 The live snapshot is `6c074b7c55ad7347b91119957b457ab9c4f22b2610b06a7159006276c112f176`.
 See the [November 30 operational audit](audits/2026-11-30-operations.json).
 **Future refreshes must use `bootstrap=false`.** The existing Tuesday/Friday
-16:17 UTC production schedule is unchanged and independent of Codex. Its next
-successful scheduled execution has not yet been observed. Keep prior releases;
-a failed future refresh must leave this deployed snapshot available.
+16:17 UTC production schedule is unchanged and independent of Codex. The
+subsequent scheduled success is observed on December 2. Keep prior releases;
+a failed future refresh must leave the last valid deployed snapshot available.
 
 Operational capture and live-page verification read current NFL evidence; those
 data do not enter the synthetic reference study or model tuning. The sealed
@@ -160,7 +167,7 @@ manual runs use the default `false`. Scheduled runs use `false` and fail closed
 until the first retained release exists. The workflow runs Tuesdays and Fridays
 at **16:17 UTC** (11:17 EST / 12:17 EDT), after Monday/Thursday games. GitHub may
 delay scheduled runs; this is not a freshness SLA. It never changes the separate
-7:30 PM America/New_York Codex automation or the other NFL project's workflow.
+10:00 AM America/New_York Codex automation or the other NFL project's workflow.
 
 The GitHub connector available during development cannot upload binary release
 assets, dispatch a new workflow, or configure Pages. The hosted workflow uses

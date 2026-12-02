@@ -14,7 +14,7 @@ from scipy.stats import t
 
 from scripts import archived_reference as archive
 from nfl_value.component_allocation import integrate_allocated
-from nfl_value.continuous_math import normal_logpdf
+from nfl_value.continuous_math import Target, normal_logpdf
 from nfl_value.ingestion import json_bytes, sha256
 from nfl_value.mode_proposal import WorkLimit
 from nfl_value.powered_reference import EvidenceStore
@@ -26,7 +26,7 @@ from test_confirmation_study import fixture
 
 
 def plan():
-    return json.loads(Path("config/archived-powered-reference-v2.json").read_text())
+    return json.loads(Path("config/archived-powered-reference-v3.json").read_text())
 
 
 class AnalyticTarget:
@@ -87,6 +87,25 @@ def toy():
 
 
 class ArchivedReferenceTests(unittest.TestCase):
+    def test_interrupted_attempt_never_becomes_numerical_evidence(self):
+        p = plan()
+        archive.verify_interrupted_predecessor(p)
+        receipt = json.loads(Path(p["interrupted_predecessor"]["receipt"]).read_bytes())
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "receipt.json"
+            for key, value in (("completed_case_records", 5), ("ranking_ready", True)):
+                changed = {**receipt, key: value}
+                path.write_bytes(json_bytes(changed))
+                wrong = deepcopy(p)
+                wrong["interrupted_predecessor"].update(
+                    receipt=str(path), receipt_sha256=sha256(path.read_bytes())
+                )
+                with (
+                    self.subTest(key=key),
+                    self.assertRaisesRegex(ValueError, "completed evidence"),
+                ):
+                    archive.verify_interrupted_predecessor(wrong)
+
     def test_failed_predecessor_closure_requires_exact_replay_and_unchanged_bytes(self):
         p = plan()
         receipt = json.loads(Path(p["predecessor"]["receipt"]).read_bytes())
@@ -300,6 +319,59 @@ class ArchivedReferenceTests(unittest.TestCase):
                 )
                 self.assertFalse(record["ranking_ready"])
 
+    def test_actual_log_target_cache_preserves_results_and_exact_accounting(self):
+        class CachedTarget(AnalyticTarget):
+            log_target = Target.log_target
+
+            def __init__(self, *args, **kwargs):
+                super().__init__(*args, **kwargs)
+                self.cache = {}
+                self.empty = np.zeros((0, 2))
+
+        target = archive.TargetAccounting(CachedTarget())
+        point = np.zeros(4)
+        first = target.log_target(point)
+        self.assertEqual(target.log_target(point), first)
+        self.assertEqual(target.evaluations, 1)
+        self.assertEqual(target.cache_hits, 1)
+        target.conditional(point, np.eye(2))
+        self.assertEqual(target.evaluations, 2)
+        self.assertEqual(target.cache_hits, 1)
+        with patch.object(target.target, "log_target", side_effect=ValueError("failed solve")):
+            with self.assertRaisesRegex(ValueError, "failed solve"):
+                target.log_target(point + 1)
+        self.assertEqual(target.cache_hits, 1)
+        with patch.object(target.target, "log_target", return_value=first):
+            with self.assertRaisesRegex(ValueError, "solve count disagree"):
+                target.log_target(point + 1)
+
+        p, prepared, bundle = toy()
+        with (
+            patch.object(archive, "prepare", return_value=prepared),
+            patch.object(archive, "SquareRootTarget", CachedTarget),
+        ):
+            record, _ = archive.run_case(plan(), bundle, "real_evolving")
+        self.assertEqual(record["status"], "complete", record.get("error"))
+        self.assertTrue(record["numerical_valid"])
+        self.assertGreater(sum(record["log_target_cache_hits"].values()), 0)
+        self.assertEqual(
+            record["work"]["total"],
+            sum(record["target_evaluations"].values())
+            + sum(record["log_target_cache_hits"].values()),
+        )
+        with (
+            patch.object(archive, "prepare", return_value=prepared),
+            patch.object(archive, "SquareRootTarget", AnalyticTarget),
+        ):
+            uncached, _ = archive.run_case(plan(), bundle, "real_evolving")
+        for key in ("coarse", "correction", "plain_coarse", "reference"):
+            self.assertEqual(json_bytes(record[key]), json_bytes(uncached[key]), key)
+        for value in (0, -1, True, record["work"]["total"]):
+            wrong = deepcopy(record)
+            wrong["log_target_cache_hits"]["coarse"] = value
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                archive.validate_record(wrong, prepared[5], prepared[4], p, prepared[-1])
+
     def test_exhaustion_retains_invalid_record_without_primary_repair(self):
         p, prepared, bundle = toy()
         with (
@@ -326,7 +398,7 @@ class ArchivedReferenceTests(unittest.TestCase):
         primary = dict(objects={}, season=2026)
         bundle = (None, parent, None, primary, None, None)
 
-        def run(_plan, _bundle, name):
+        def run(_plan, _bundle, name, **_kwargs):
             return dict(
                 name=name,
                 status="failed" if name == CASES[1] else "complete",

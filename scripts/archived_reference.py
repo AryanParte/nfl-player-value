@@ -6,6 +6,7 @@ import json
 import multiprocessing
 from pathlib import Path
 import re
+import sys
 from time import perf_counter
 
 import numpy as np
@@ -30,7 +31,7 @@ from nfl_value.study_blocks import read_case
 from nfl_value.two_level_reference import combine, restore_proposal, sampling_hash
 from nfl_value.variance_reference import BudgetExceeded
 
-PLAN_HASH = "a32b4cc6b7be76db1d1d20115aadf112a82baec7664253672be3ea52f61d0ebc"
+PLAN_HASH = "13b729efd65fa0cb70dc6b73f0983d656b95507c9ed402a877890ebc7b2f5232"
 ADAPTER_FILES = (
     "scripts/archived_reference.py",
     "scripts/run_archived_reference.py",
@@ -100,6 +101,7 @@ def authorize(plan, progress=lambda _: None):
         raise ValueError("complete known-answer decisions do not reproduce")
     store.verify_inventory(inventory)
     verify_failed_predecessor(plan)
+    verify_interrupted_predecessor(plan)
     return dict(
         known_report=plan["known_report"],
         known_source=plan["known_kernel_sha256"],
@@ -108,7 +110,32 @@ def authorize(plan, progress=lambda _: None):
         prior_full_semantic_analysis_sha256=receipt["full_analysis"]["sha256"],
         independent_trials_added=0,
         failed_predecessor=plan["predecessor"],
+        interrupted_predecessor=plan["interrupted_predecessor"],
     )
+
+
+def verify_interrupted_predecessor(plan):
+    predecessor = plan["interrupted_predecessor"]
+    body = Path(predecessor["receipt"]).read_bytes()
+    if sha256(body) != predecessor["receipt_sha256"]:
+        raise ValueError("interrupted predecessor receipt differs")
+    receipt = json.loads(body)
+    if (
+        receipt["producer"] != predecessor["code_revision"]
+        or receipt["adapter_sha256"] != predecessor["adapter_sha256"]
+        or receipt["kernel_sha256"] != plan["known_kernel_sha256"]
+        or sha256(json_bytes(receipt["plan"])) != predecessor["plan_sha256"]
+        or receipt["plan_sha256"] != predecessor["plan_sha256"]
+        or receipt["completed_case_records"] != 0
+        or receipt["unreported_cases"] != plan["cases"]
+        or receipt["partial_store_inventory"] != []
+        or receipt["stdout_empty"] is not True
+        or receipt["new_scientific_results_observed"] is not False
+        or receipt["ranking_ready"] is not False
+        or receipt["archived_agreement_passed"] is not False
+        or receipt["calibration_completed"] is not False
+    ):
+        raise ValueError("interrupted predecessor cannot become completed evidence")
 
 
 def verify_failed_predecessor(plan):
@@ -280,8 +307,11 @@ def validate_record(record, initial, summaries, p, expected_identity):
         type(n) is not int or n < 0 for n in record["target_evaluations"].values()
     ):
         raise ValueError("invalid actual target evaluation counts")
-    actual = sum(record["target_evaluations"].values())
-    if actual > w["total"] or (record["status"] == "complete" and actual != w["total"]):
+    hits = record["log_target_cache_hits"]
+    if set(hits) != {"fine", "coarse"} or any(type(n) is not int or n < 0 for n in hits.values()):
+        raise ValueError("invalid observed log-target cache hits")
+    accounted = sum(record["target_evaluations"].values()) + sum(hits.values())
+    if accounted > w["total"] or (record["status"] == "complete" and accounted != w["total"]):
         raise ValueError("unaccounted actual target evaluations")
     if "density_scale" in record:
         scale = record["density_scale"]
@@ -367,6 +397,34 @@ def prepare(plan, bundle, name):
     return d, y, contrasts, variant, summaries, initial, p, identity
 
 
+class TargetAccounting:
+    """Observe existing exact-coordinate reuse without changing the target."""
+
+    def __init__(self, target):
+        self.target = target
+        self.cache_hits = 0
+
+    @property
+    def evaluations(self):
+        return self.target.evaluations
+
+    def log_target(self, point):
+        cached = tuple(point) in getattr(self.target, "cache", {})
+        before = self.evaluations
+        value = self.target.log_target(point)
+        delta = self.evaluations - before
+        if delta != (0 if cached else 1):
+            raise ValueError("log-target cache and observed solve count disagree")
+        self.cache_hits += int(cached)
+        return value
+
+    def conditional(self, point, contrasts):
+        return self.target.conditional(point, contrasts)
+
+    def prior(self, point, shift=0.0):
+        return self.target.prior(point, shift)
+
+
 def centered_density(target, initial, work):
     """Remove one fixed log-density constant; never alter relative probability."""
     work.charge("density_scale", 1)
@@ -384,7 +442,7 @@ def centered_density(target, initial, work):
     )
 
 
-def run_case(plan, bundle, name):
+def run_case(plan, bundle, name, progress=lambda _: None):
     start = perf_counter()
     d, y, contrasts, variant, summaries, initial, p, identity = prepare(plan, bundle, name)
     context, parent = bundle[:2]
@@ -398,9 +456,10 @@ def run_case(plan, bundle, name):
             evaluation_limit=p["maximum_target_evaluations"],
             deadline=start + plan["maximum_seconds_per_case"],
         )
-        fine = SquareRootTarget(*args, **limits, original_residual=True)
-        coarse = SquareRootTarget(*args, **limits, original_residual=False)
+        fine = TargetAccounting(SquareRootTarget(*args, **limits, original_residual=True))
+        coarse = TargetAccounting(SquareRootTarget(*args, **limits, original_residual=False))
 
+        progress(f"{name}: fitting the fixed proposal")
         log_density, record["density_scale"] = centered_density(coarse, initial, work)
         sampling = fit_protective_mixture(
             log_density, initial, entropy=identity["entropy"], plan=p, work=work
@@ -415,11 +474,16 @@ def run_case(plan, bundle, name):
 
         def counted(function, group):
             def evaluate(points, logq):
+                before = work.total // 25000
                 work.charge(group, len(points))
-                return function(points, logq)
+                values = function(points, logq)
+                if work.total // 25000 > before:
+                    progress(f"{name}: completed batch at {work.total} reserved calls")
+                return values
 
             return evaluate
 
+        progress(f"{name}: integrating all declared functionals")
         out = integrate_allocated(
             counted(f, "fine_evaluation"),
             counted(g, "coarse_evaluation"),
@@ -451,6 +515,10 @@ def run_case(plan, bundle, name):
             "fine": fine.evaluations if fine else 0,
             "coarse": coarse.evaluations if coarse else 0,
         },
+        log_target_cache_hits={
+            "fine": fine.cache_hits if fine else 0,
+            "coarse": coarse.cache_hits if coarse else 0,
+        },
     )
     seconds = perf_counter() - start
     validate_record(record, initial, summaries, p, identity)
@@ -471,7 +539,7 @@ def initialize(plan, source, adapter):
 
 def worker(name):
     plan, source, adapter, bundle = _STATE
-    result = run_case(plan, bundle, name)
+    result = run_case(plan, bundle, name, progress=lambda s: print(s, file=sys.stderr, flush=True))
     if kernel_hash() != source or adapter_hash() != adapter:
         raise ValueError("archive producer source changed during a case")
     return result
@@ -503,7 +571,7 @@ def build(output, plan, revision, *, workers=None, progress=lambda _: None):
 
     if count == 1:
         for name in plan["cases"]:
-            retain(name, run_case(plan, bundle, name))
+            retain(name, run_case(plan, bundle, name, progress=progress))
     else:
         with ProcessPoolExecutor(
             max_workers=count,
