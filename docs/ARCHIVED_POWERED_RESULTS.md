@@ -89,8 +89,75 @@ the same randomizations, 160,000-call/7,200-second per-case bounds and at most t
 workers. Progress messages distinguish proposal fitting and integration, and
 report completed batches at fixed reservation-count milestones. These messages
 are operational observations, not new estimates or changes to evaluation work.
-The complete v3 study and its exact reconstruction remain pending at this
-producer checkpoint. All attempts remain consumed development evidence.
+All attempts remain consumed development evidence.
+
+## Complete repaired archive: rejected on precision
+
+Producer `42bbe216276b9a6fcde4f3c7a3c63140e3fdd266` completes all five cases.
+Two pass and three fail the unchanged numerical-accuracy rules. There is no
+remaining construction, work-accounting, source-hash or budget failure. All
+primary QMC checks pass. The report is
+`03ab376b32097f651844b59f141353c05ea22e88835e2aba6ab5729eac897bd8`, with five
+objects plus the manifest totaling 182,788,530 bytes. The complete semantic
+analysis and separate variance diagnosis succeed. Exact offline replay reproduces
+all five objects plus the manifest without changing the six-file inventory. The
+[complete v3 receipt](audits/2026-12-02-archived-v3.json) records the original and
+reconstructed decisions, timings, inventory, source bindings and variance analysis.
+The scientific rejection is unchanged; replay adds no independent validation trial.
+
+The limits below are **.01 posterior-SD for means** and **.001 for endpoint CDFs**.
+Each entry includes its simultaneous numerical allowance, across all declared
+coordinates. The real-QB row takes the maximum over all three prior settings.
+
+| Case | Mean bound, SD | Endpoint-CDF bound | Requests | Build seconds | Replay seconds | Decision |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| Real evolving QB | 0.032114 | 0.002454 | 153,143 | 2,187.3 | 2,989.1 | Fail precision |
+| Real team control | 0.002346 | 0.000193 | 152,023 | 845.8 | 932.0 | Pass |
+| Continuous prior, trial 0 | 0.004126 | 0.000927 | 154,041 | 1,809.7 | 2,983.7 | Pass |
+| Continuous hierarchy, trial 0 | 0.044948 | 0.002000 | 152,115 | 1,516.1 | 2,101.4 | Fail precision |
+| Fixed year changes, trial 0 | 0.051877 | 0.002675 | 153,970 | 1,471.5 | 1,631.5 | Fail precision |
+
+Across all cases and prior settings, every point discrepancy is inside its
+tolerance, and no numerical confidence set lies wholly outside the tolerance
+band. This does not establish adequate accuracy: the allowances remain too large
+to exclude unacceptable error. The primary QB bounds are 0.030443 SD and 0.002293
+CDF. Its 171 means include 78 numerical allowances exceeding .01; the lower and
+upper endpoint counts exceeding .001 are 76 and 40. These are contrast coordinates,
+not distinct players or independent validation trials.
+
+All 765,292 requests reconcile to 764,682 actual conditional solves plus 610
+observed cache hits. No cache reuse buys additional samples. Each prior retains
+its own mass and the entire first-unit/equal-player/opportunity-weighted family.
+
+## Failure decomposition and next decision
+
+The separately committed diagnostic `435f684` linearizes each saved ratio at
+its own block's mean mass, preserving the empirical coarse/correction covariance.
+It is a posthoc description of existing replicates, not a replacement confidence
+construction. At the worst checked mean/lower/upper coordinate in every failed
+case and prior block, the coarse integral accounts for essentially all measured
+variance; the fine-correction fraction is below 3e-20. Increasing fine-correction
+work is therefore unsupported by these observed failures.
+
+The current controls produce little gain in these failed cases and sometimes
+increase variance. Retain the paired plain comparison, without substituting it:
+
+| Failed case, primary prior, worst checked mean | Controlled delta-method SE | Paired plain SE |
+| --- | ---: | ---: |
+| Real evolving QB | 0.00574025 | 0.00578080 |
+| Continuous hierarchy | 0.01086348 | 0.01086931 |
+| Fixed year changes | 0.01138335 | 0.01132075 |
+
+This diagnoses the remaining coarse-integration precision problem. It does not
+prove that the four exposure-based endpoint anchors, proposal shape or allocation
+pilot individually caused it. Do not choose a favorable replacement from these
+evaluation replicates. The next bounded modeling unit should preregister one
+control-layout alternative trained independently across the full contrast family,
+compare it with the current layout at fixed work on fresh known-answer draws,
+and reject it if coverage or precision fails. Freeze the precise alternative and
+decision rules before those draws. Do not top up this study, relax its limits,
+rerun unchanged known-answer validation, or reinterpret this rejection as a pass.
+The 192-fit player-calibration campaign remains blocked by this prerequisite.
 
 ## Interpretation and product scope
 

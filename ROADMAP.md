@@ -2,14 +2,23 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
-## December 2 archived comparison (execution pending)
+## December 2 archived comparison and numerical-adapter repairs
 
 The source-bound [five-case design](docs/ARCHIVED_POWERED_DESIGN.md) is frozen at
 `7f0eb4c`, before archived evaluation. The new orchestration preserves the
 validated numerical package byte for byte and tests all contrasts/prior settings.
-Implementation and synthetic regression checks are in progress; no archived
-pass, player calibration or admission is claimed. Resume this unit rather than
-repeat the completed powered known-answer study.
+The [original five failures](docs/ARCHIVED_POWERED_RESULTS.md) reproduce exactly.
+Separate preregistered repairs remove an arbitrary log-density constant and
+account for actual cached target reuse. The intermediate v2 attempt is retained
+as interrupted with five unreported cases. V3 completes under `42bbe21`: two
+cases pass and three fail precision. All point discrepancies are within tolerance,
+but the numerical allowances are too large. Semantic analysis succeeds; all five
+objects and the manifest reproduce exactly. The separately tested diagnostic
+identifies coarse-integral variance and weak current-control benefit in the failed coordinates, retaining
+the adverse paired plain comparison. Local and hosted software checks pass.
+Next, freeze one full-family control-layout alternative and its fixed-work
+fresh known-answer comparison before testing. No top-up, relaxed gate, player
+calibration or admission claim; do not repeat the unchanged powered study.
 
 ## November 30 powered validation and verified Explorer deployment
 
@@ -19,13 +28,15 @@ from the existing production workflow: 178 completed games, 21,773 plays and
 retention, downloaded archive replay, final freshness checks and publication
 pass. One bounded retry resolves an anonymous API rate-limit failure without
 changing code or readiness rules. Future refreshes use `bootstrap=false`; the
-existing independent timer is unchanged and its next success remains unobserved.
+existing independent timer is unchanged. A subsequent scheduled run succeeds on
+December 2, including restored prior evidence, browser checks, remote replay and Pages.
 This completes Explorer deployment, not the original ranking objective. The
 [powered numerical study](docs/POWERED_REFERENCE_RESULTS.md) completes all
 13,824 constructions and passes all 18 frozen known-answer gates, retaining 33
 precision failures and 25 verified SVD recoveries. Both complete semantic analyses
-match, and all 216 objects plus the manifest reproduce exactly. Freeze the archived
-comparison, then complete the 192-fit player calibration and observational review.
+match, and all 216 objects plus the manifest reproduce exactly. The archived
+transfer is now complete with the December 2 rejection described above. The
+192-fit player calibration and observational review remain unfinished.
 Scoring remains the critical path.
 
 ## November 7 execution reset: scoring first

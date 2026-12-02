@@ -1,12 +1,13 @@
 # Project status
 
-Updated December 2, 2026 (America/New_York); archived comparison implementation in progress.
+Updated December 2, 2026 (America/New_York); repaired archive rejected on precision.
 
 The December 2 heartbeat began at 09:58:44 UTC (04:58:44 Eastern), froze design
 `7f0eb4c`, and stopped after context compaction with an incorrect schedule-only
 reply. Three unverified scripts and its own lease were preserved. The manual
-continuation verifies that same ownership and resumes the unit; this interruption
-is not a completed experiment or PR. The saved automation is active at 10:00 AM
+continuation retains that same ownership and completes the five-case study,
+failure diagnosis and exact reconstruction; the initial interruption is not
+counted as a separate successful unit. The saved automation is active at 10:00 AM
 America/New_York; the early dispatch remains unexplained.
 
 ## Current scoring milestone
@@ -32,11 +33,28 @@ on every target. The report's `known_answer_validation_passed` is true, while
 No gate, interval, prior or randomization was changed after results. The earlier
 rejected budget comparison remains rejected; no favorable retries or top-ups.
 
-The next model-centered milestone is a separately frozen archived reference
-comparison, followed by the unfinished 192-fit player
-calibration and observational admission. Do not run another small confirmation
-or call this numerical evidence a player-uncertainty validation. The old archive
-consumer deliberately refuses the new report until a reviewed binding exists.
+The [source-bound archived comparison](docs/ARCHIVED_POWERED_RESULTS.md) now has
+a tested adapter in [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42).
+Its first five cases all fail the mass pilot and reproduce exactly. A separately
+frozen fixed log-density scale repairs that arithmetic defect. The second attempt
+is stopped before any case result after a synthetic reproduction exposes a
+cache-accounting assertion; all five cases remain explicitly unreported.
+Producer `42bbe21` enforces exact requests = actual solves + observed cache hits
+and completes the separately frozen v3 study: two cases pass, while real QB,
+continuous hierarchy and fixed-year-change cases fail numerical precision.
+Every point discrepancy is inside tolerance, but numerical allowances are too
+large; no confidence set is wholly outside its tolerance band. Complete semantic
+analysis passes, and all five objects plus the manifest reproduce exactly.
+A tested saved-replicate diagnostic finds virtually all variance in the failed
+cases' worst checked coordinates in
+the coarse integral, with little benefit from the current controls. The 192-fit
+player calibration and observational admission remain blocked. The validated
+package is unchanged; the old archive consumer still rejects the new known-answer
+report, while the separate adapter verifies its exact pinned evidence.
+The [complete v3 receipt](docs/audits/2026-12-02-archived-v3.json) records the
+182,788,530-byte inventory, decisions, build/replay timings and variance analysis.
+Both scientific rejection and non-admission remain explicit. Local `make check`
+and hosted Python 3.11–3.13/dashboard CI pass for the complete code `435f684`.
 
 Original model/prediction hashes are verified unchanged: 57 QBs / 122 archived
 completed 2026 games / 8,996 dropbacks, 37 first-unit members, 57 sensitivity members
@@ -91,13 +109,16 @@ changes. The retained 51,536,247-byte release archive has SHA-256
 `6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94`.
 See [the runbook](docs/PRODUCTION_REFRESH.md) and
 [operational audit](docs/audits/2026-11-30-operations.json).
-Future refreshes use `bootstrap=false`; the next successful scheduled refresh is now observed on December 2; the
-Tuesday/Friday 16:17 UTC workflow configuration is unchanged. Preserve the last valid site
+Future refreshes use `bootstrap=false`; a subsequent scheduled success is now
+observed on December 2. The Tuesday/Friday 16:17 UTC workflow configuration is
+unchanged. Preserve the last valid site
 when later readiness checks fail. Shared-runner API throttling is a measured risk.
 
-The owner merged [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40)
-at `4013bfe` during this run. [PR #41](https://github.com/AryanParte/nfl-player-value/pull/41),
-originally stacked on it, now targets main. No agent merge,
+During the November 30 unit, the owner merged
+[PR #40](https://github.com/AryanParte/nfl-player-value/pull/40) at `4013bfe`.
+The owner then merged [PR #41](https://github.com/AryanParte/nfl-player-value/pull/41)
+on December 1 at `e24b0b3`. [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42)
+contains the separately source-bound archived consumer. No agent merge,
 force-push or discarded work. The new powered-study producer `c221224` passes
 local `make check` and hosted CI: Python 3.11–3.13 plus dashboard/browser checks.
 A later documentation-head CI job is cancelled near its ten-minute cap after
@@ -188,13 +209,15 @@ informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Freeze and execute the source-bound archived reference comparison using the
-same player model and all required contrasts, including prior and benchmark
-sensitivities. Proceed to the unfinished 192-fit player calibration only after its
-numerical prerequisites pass. Do not repeat the completed known-answer study
-without a documented new arithmetic concern; do not select easier seeds or
-silently change the estimand. Defense remains mandatory, and deployment no longer
-blocks independent scoring work.
+Preserve the completed v3 archive, exact replay and all three precision failures.
+Freeze one independently trained full-family control-layout alternative and a
+fixed-work known-answer comparison with fresh
+randomizations before testing it. Current evidence identifies coarse-integration
+variance; it does not justify more fine-correction work or identify one unique
+cause. Keep the player model, all priors/benchmarks and original limits fixed.
+Do not top up or rerun the unchanged study, select easier seeds, or silently change
+the estimand. The 192-fit player calibration follows only after its numerical
+prerequisites pass. Defense remains mandatory; deployment does not block scoring.
 
 The Explorer bootstrap, remote download/replay and live-site verification now
 pass. The next independent scheduled refresh is now verified with restoration of the previous candidate;

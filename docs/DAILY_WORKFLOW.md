@@ -66,11 +66,20 @@ byte; exact read-only replay reproduces all 216 objects plus the manifest.
 This frozen study is complete. Do not start a duplicate build or count replay
 as fresh trials.
 
-Freeze a source-bound archived consumer and the archived
-comparison, preserving all functional coordinates, prior variants and benchmark
-covariance. The old archive gate must still reject this report. Complete the
-unfinished 192-fit player calibration and observational review before any module
-admission. Do not create a loop of small confirmations or tune on inspected cases.
+The source-bound [archived consumer and comparison](ARCHIVED_POWERED_RESULTS.md)
+now complete all five cases: two pass and three fail precision. Complete semantic
+analysis and exact reconstruction of all five objects plus the manifest succeed.
+All coordinates, prior variants and benchmark covariance remain in the decision.
+The old archive gate still rejects
+the new known-answer report. Preserve this rejection and the separate original
+failed/interrupted attempts. The [v3 receipt](audits/2026-12-02-archived-v3.json)
+records the complete rejection and successful replay. Do not duplicate this
+completed execution. Next, preregister one independently trained
+full-family control-layout alternative and fixed-work fresh known-answer comparison
+to address the measured coarse-integral variance. Do not select controls from the
+saved evaluation replicates, top up this study, relax its limits or repeat the
+unchanged powered study. The 192-fit player calibration and observational review
+remain prerequisites to admission. Do not create a loop of small confirmations.
 Known-answer gates do not guarantee .95 coverage for arbitrary NFL posteriors.
 The current source hash covers every package module. Preserve the validated
 numerical producer and bind new orchestration separately, or document and test
@@ -85,7 +94,8 @@ required, and successful Explorer publication does not certify scoring.
 The owner merged #39 at d013d13; three later local repair/evidence commits were
 preserved and published through [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40),
 based on main 616145c. The owner subsequently merged #40 at `4013bfe` on
-November 30 Eastern; #41 now targets main. Normal SSH push works; both preserved
+November 30 Eastern and #41 at `e24b0b3` on December 1. The archived consumer is
+in [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42). Normal SSH push works; both preserved
 repair and new producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
 and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented
