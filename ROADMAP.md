@@ -2,6 +2,15 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 2 archived comparison (execution pending)
+
+The source-bound [five-case design](docs/ARCHIVED_POWERED_DESIGN.md) is frozen at
+`7f0eb4c`, before archived evaluation. The new orchestration preserves the
+validated numerical package byte for byte and tests all contrasts/prior settings.
+Implementation and synthetic regression checks are in progress; no archived
+pass, player calibration or admission is claimed. Resume this unit rather than
+repeat the completed powered known-answer study.
+
 ## November 30 powered validation and verified Explorer deployment
 
 The [live Explorer](https://aryanparte.github.io/nfl-player-value/) is verified

@@ -1,6 +1,13 @@
 # Project status
 
-Updated November 30, 2026 (America/New_York); powered numerical study complete.
+Updated December 2, 2026 (America/New_York); archived comparison implementation in progress.
+
+The December 2 heartbeat began at 09:58:44 UTC (04:58:44 Eastern), froze design
+`7f0eb4c`, and stopped after context compaction with an incorrect schedule-only
+reply. Three unverified scripts and its own lease were preserved. The manual
+continuation verifies that same ownership and resumes the unit; this interruption
+is not a completed experiment or PR. The saved automation is active at 10:00 AM
+America/New_York; the early dispatch remains unexplained.
 
 ## Current scoring milestone
 
@@ -100,7 +107,7 @@ durable remote retention. The deployed Explorer closure is retained separately.
 Operational capture reads current NFL evidence, but those data do not enter the
 synthetic study or model tuning, and the sealed scoring holdout is not evaluated.
 No new dependency, service cost, purchase, automation change or other-repository
-edit. The 7:30 PM America/New_York development automation is unchanged.
+edit. The owner subsequently changed development to 10:00 AM America/New_York daily.
 
 ## Earlier measured evidence (unchanged archives)
 
@@ -187,7 +194,7 @@ pass. Observe the next independent scheduled refresh with bootstrap disabled;
 Pages setup and PRs #18/#19 are no longer blockers.
 Preserve freshness, completion and last-valid-publication safeguards. Weekly
 production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
-7:30 PM America/New_York development automation. No paid service is required.
+10:00 AM America/New_York development automation. No paid service is required.
 
 ## Unfinished release gates
 

@@ -1,6 +1,6 @@
 # Daily development workflow
 
-The canonical repository is [AryanParte/nfl-player-value](https://github.com/AryanParte/nfl-player-value). Its stable local clone is `/Users/aryanparte/Documents/Codex/projects/nfl-player-value`. The separate Codex development heartbeat runs at **7:30 PM America/New_York daily** when the local execution environment is available. The existing NFL Opponent Intelligence project and its automation are independent and must not be changed.
+The canonical repository is [AryanParte/nfl-player-value](https://github.com/AryanParte/nfl-player-value). Its stable local clone is `/Users/aryanparte/Documents/Codex/projects/nfl-player-value`. The separate Codex development heartbeat runs at **10:00 AM America/New_York daily** when the local execution environment is available. The existing NFL Opponent Intelligence project and its automation are independent and must not be changed.
 
 GitHub is the permanent source of truth. A scheduled run reads current repository state and this roadmap rather than assuming yesterday's task remains unfinished. The November 7, 2026 launch target takes priority over optional features. Recurring costs must remain below $100/month, preferably zero; no purchase or paid service may be enabled without explicit user approval.
 
@@ -101,7 +101,8 @@ Use `bootstrap=false` for future refreshes. The next successful scheduled refres
 remains unobserved; retain this last valid site on any future readiness failure.
 The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
 Explorer deployment is complete; admitted ranking publication is not.
-Keep the existing daily automation identity and 7:30 PM America/New_York schedule.
+The owner changed the existing automation to 10:00 AM America/New_York daily on
+December 1. Preserve its identity and that schedule.
 Use `make check PYTHON=.venv/bin/python`; do not install duplicate dependencies
 because system Python lacks the project's development tools.
 
@@ -145,7 +146,16 @@ claim is not an established estimate. Never fabricate activity.
 
 The deployed weekly ranking refresh must operate independently of this Codex development heartbeat. It consumes completed games, records exact source versions/cutoffs, computes reproducible outputs, and preserves prior weekly snapshots. A delayed development run must not stop publication of already validated production models. The merged Explorer production workflow has separate concurrency, retention and publication controls; its hosted retention/replay and live activation are verified on November 30. A subsequent scheduled refresh remains unobserved. It does not yet publish CAVAA rankings.
 
-The 7:30 PM development schedule is separated from the existing Opponent Intelligence 8:00 AM schedule. Distinct repositories, environments, caches, and ports prevent accidental cross-project changes. The time difference reduces routine contention, but a long run can still overlap: inspect active work and defer expensive local fitting when the machine is busy. Never alter the other project's schedule or workspace as a workaround.
+The 10:00 AM development schedule is separated from the existing Opponent Intelligence 8:00 AM schedule. Distinct repositories, environments, caches, and ports prevent accidental cross-project changes. The time difference reduces routine contention, but a long run can still overlap: inspect active work and defer expensive local fitting when the machine is busy. Never alter the other project's schedule or workspace as a workaround.
+## Preserve the active task across interruptions
+
+A heartbeat continues the saved development task. After context compaction, retain
+the active deliverable, lease token, branch, unfinished edits and outstanding checks.
+Earlier schedule-management messages are historical unless the user sends new
+steering. A status question does not cancel authorized development. Never end a
+development run with only a schedule confirmation, and never report an unfinished
+unit as complete. If a run actually stops, release only its own lease and identify
+what remains unfinished.
 
 ## October 23, 2026 scheduling exception
 

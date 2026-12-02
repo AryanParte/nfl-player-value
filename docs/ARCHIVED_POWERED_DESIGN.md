@@ -70,7 +70,10 @@ at 73,729 evaluations; doubling evaluation work plus density discovery and share
 machine load motivates this prospective operational margin. This is not a new
 sample-size choice after viewing results. Setup counts toward the case deadline.
 Count every actual fine/coarse call, including discovery, training, allocation
-and the fine offset. Retain failures, partial evidence and unattempted cases.
+and the fine offset. Save actual counts separately from batch work reservations;
+a failed vectorized evaluation can reserve more calls than it executes, but no
+actual call may escape the reserved total. Retain failures, partial evidence and
+unattempted cases.
 No case retry, top-up, alternative selected after results or omitted hard case.
 
 All five cases must finish. Every primary QMC check and every new mean/endpoint
