@@ -68,6 +68,13 @@ replace the cross-position objective; unsupported contributions remain unavailab
 
 ## Deployment and execution state
 
+December 2: [scheduled production run 46896576991](https://github.com/AryanParte/nfl-player-value/actions/runs/46896576991)
+succeeds on main `e24b0b3`. Its jobs verify the real release in Chromium, retain
+and independently download/replay the immutable package, recheck readiness and
+publish Pages. This is the first subsequently observed successful scheduled
+refresh, separate from the interrupted local development run. No new direct live
+browser inspection or scoring admission is claimed.
+
 **November 30: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
 The existing production workflow on main `616145c` completes hosted build,
 actual-release browser checks, immutable release retention, remote download/replay,
@@ -84,8 +91,8 @@ changes. The retained 51,536,247-byte release archive has SHA-256
 `6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94`.
 See [the runbook](docs/PRODUCTION_REFRESH.md) and
 [operational audit](docs/audits/2026-11-30-operations.json).
-Future refreshes use `bootstrap=false`; the next successful Tuesday/Friday
-16:17 UTC scheduled refresh is still unobserved. Preserve the last valid site
+Future refreshes use `bootstrap=false`; the next successful scheduled refresh is now observed on December 2; the
+Tuesday/Friday 16:17 UTC workflow configuration is unchanged. Preserve the last valid site
 when later readiness checks fail. Shared-runner API throttling is a measured risk.
 
 The owner merged [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40)
@@ -190,7 +197,7 @@ silently change the estimand. Defense remains mandatory, and deployment no longe
 blocks independent scoring work.
 
 The Explorer bootstrap, remote download/replay and live-site verification now
-pass. Observe the next independent scheduled refresh with bootstrap disabled;
+pass. The next independent scheduled refresh is now verified with restoration of the previous candidate;
 Pages setup and PRs #18/#19 are no longer blockers.
 Preserve freshness, completion and last-valid-publication safeguards. Weekly
 production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
@@ -199,7 +206,7 @@ production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
 ## Unfinished release gates
 
 Hosted Explorer retention, remote replay and live deployment are verified on
-November 30. A later scheduled refresh and ranked publication remain unverified.
+November 30. The subsequent scheduled refresh is verified on December 2; ranked publication remains unverified.
 Preserve all original/corrected release packages; their current/prior Explorer
 closures do not retain every research store. The 128 MiB archive bound
 requires a reviewed growth strategy if exceeded. Administrative deletion and

@@ -65,7 +65,7 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  src/nfl_value/powered_reference.py src/nfl_value/powered_reference_cli.py \
  tests/test_powered_reference.py scripts/analyze_powered_reference.py \
  scripts/archived_reference.py scripts/run_archived_reference.py \
- scripts/analyze_archived_reference.py tests/test_archived_reference.py
+ scripts/analyze_archived_reference.py tests/test_archived_reference.py tests/test_archived_log_scale.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests

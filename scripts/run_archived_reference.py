@@ -18,7 +18,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--store", type=Path, required=True)
     parser.add_argument(
-        "--plan", type=Path, default=Path("config/archived-powered-reference-v1.json")
+        "--plan", type=Path, default=Path("config/archived-powered-reference-v2.json")
     )
     parser.add_argument("--workers", type=int)
     sub = parser.add_subparsers(dest="command", required=True)

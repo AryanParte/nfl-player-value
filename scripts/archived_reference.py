@@ -30,7 +30,7 @@ from nfl_value.study_blocks import read_case
 from nfl_value.two_level_reference import combine, restore_proposal, sampling_hash
 from nfl_value.variance_reference import BudgetExceeded
 
-PLAN_HASH = "3b695aaf4943a6e2b083b1f00ab321273f16c086893a4ea8c3f31d6bdb0bbb35"
+PLAN_HASH = "a32b4cc6b7be76db1d1d20115aadf112a82baec7664253672be3ea52f61d0ebc"
 ADAPTER_FILES = (
     "scripts/archived_reference.py",
     "scripts/run_archived_reference.py",
@@ -99,6 +99,7 @@ def authorize(plan, progress=lambda _: None):
     ):
         raise ValueError("complete known-answer decisions do not reproduce")
     store.verify_inventory(inventory)
+    verify_failed_predecessor(plan)
     return dict(
         known_report=plan["known_report"],
         known_source=plan["known_kernel_sha256"],
@@ -106,6 +107,44 @@ def authorize(plan, progress=lambda _: None):
         verification="exact_pinned_inventory_hashes_and_recomputed_decisions",
         prior_full_semantic_analysis_sha256=receipt["full_analysis"]["sha256"],
         independent_trials_added=0,
+        failed_predecessor=plan["predecessor"],
+    )
+
+
+def verify_failed_predecessor(plan):
+    """Bind the complete failed v1 and its already completed exact replay."""
+    predecessor = plan["predecessor"]
+    before = EvidenceStore(predecessor["store"], compare=True)
+    pm = json.loads(before.read(predecessor["report_id"], manifest=True))
+    receipt_bytes = Path(predecessor["receipt"]).read_bytes()
+    if sha256(receipt_bytes) != predecessor["receipt_sha256"]:
+        raise ValueError("failed predecessor replay receipt differs")
+    replay = json.loads(receipt_bytes)
+    if (
+        pm["code_revision"] != predecessor["code_revision"]
+        or pm["adapter_sha256"] != predecessor["adapter_sha256"]
+        or pm["kernel_sha256"] != plan["known_kernel_sha256"]
+        or pm["archived_agreement_passed"] is not False
+        or pm["ranking_ready"] is not False
+        or pm["calibration_completed"] is not False
+        or set(pm["objects"]) != set(CASES)
+        or json_bytes(replay["manifest"]) != json_bytes(pm)
+        or replay["replay"]["exact_reconstruction"] is not True
+        or replay["replay"]["report_id"] != predecessor["report_id"]
+    ):
+        raise ValueError("failed predecessor identity or exact replay differs")
+    for name, digest in pm["objects"].items():
+        record = json.loads(before.read(digest))
+        if (
+            json_bytes(record) != json_bytes(replay["cases"][name])
+            or record["status"] != "failed"
+            or record["numerical_valid"] is not False
+            or record["error"] != "positive finite mass-pilot integral required"
+        ):
+            raise ValueError("complete predecessor failure evidence differs")
+    before.verify_inventory(
+        {("objects", digest) for digest in pm["objects"].values()}
+        | {("manifests", predecessor["report_id"])}
     )
 
 
@@ -244,6 +283,17 @@ def validate_record(record, initial, summaries, p, expected_identity):
     actual = sum(record["target_evaluations"].values())
     if actual > w["total"] or (record["status"] == "complete" and actual != w["total"]):
         raise ValueError("unaccounted actual target evaluations")
+    if "density_scale" in record:
+        scale = record["density_scale"]
+        if (
+            scale["source"] != "coarse_log_target_at_fixed_initial_mean"
+            or scale["point"] != initial.mean.tolist()
+            or not np.isfinite(scale["log_target"])
+            or w["counts"].get("density_scale") != 1
+        ):
+            raise ValueError("density normalization is not the fixed counted scalar")
+    elif record["status"] == "complete":
+        raise ValueError("complete repaired case lacks density normalization")
     if record["status"] == "failed":
         if not record.get("error") or record["numerical_valid"] is not False:
             raise ValueError("failed archived case must remain explicit and invalid")
@@ -317,6 +367,23 @@ def prepare(plan, bundle, name):
     return d, y, contrasts, variant, summaries, initial, p, identity
 
 
+def centered_density(target, initial, work):
+    """Remove one fixed log-density constant; never alter relative probability."""
+    work.charge("density_scale", 1)
+    value = float(target.log_target(initial.mean))
+    if not np.isfinite(value):
+        raise ValueError("finite initial log-density scale required")
+
+    def evaluate(points):
+        return np.array([target.log_target(x) - value for x in np.atleast_2d(points)])
+
+    return evaluate, dict(
+        source="coarse_log_target_at_fixed_initial_mean",
+        point=initial.mean.tolist(),
+        log_target=value,
+    )
+
+
 def run_case(plan, bundle, name):
     start = perf_counter()
     d, y, contrasts, variant, summaries, initial, p, identity = prepare(plan, bundle, name)
@@ -334,9 +401,7 @@ def run_case(plan, bundle, name):
         fine = SquareRootTarget(*args, **limits, original_residual=True)
         coarse = SquareRootTarget(*args, **limits, original_residual=False)
 
-        def log_density(points):
-            return np.array([coarse.log_target(x) for x in np.atleast_2d(points)])
-
+        log_density, record["density_scale"] = centered_density(coarse, initial, work)
         sampling = fit_protective_mixture(
             log_density, initial, entropy=identity["entropy"], plan=p, work=work
         )

@@ -26,7 +26,7 @@ from test_confirmation_study import fixture
 
 
 def plan():
-    return json.loads(Path("config/archived-powered-reference-v1.json").read_text())
+    return json.loads(Path("config/archived-powered-reference-v2.json").read_text())
 
 
 class AnalyticTarget:
@@ -87,6 +87,33 @@ def toy():
 
 
 class ArchivedReferenceTests(unittest.TestCase):
+    def test_failed_predecessor_closure_requires_exact_replay_and_unchanged_bytes(self):
+        p = plan()
+        receipt = json.loads(Path(p["predecessor"]["receipt"]).read_bytes())
+        with tempfile.TemporaryDirectory() as folder:
+            output = EvidenceStore(Path(folder) / "evidence")
+            for name, record in receipt["cases"].items():
+                self.assertEqual(
+                    output.put(json_bytes(record)), receipt["manifest"]["objects"][name]
+                )
+            self.assertEqual(
+                output.put(json_bytes(receipt["manifest"]), manifest=True), receipt["report_id"]
+            )
+            p["predecessor"]["store"] = str(output.root)
+            archive.verify_failed_predecessor(p)
+            corrupted = deepcopy(receipt)
+            corrupted["replay"]["exact_reconstruction"] = False
+            path = Path(folder) / "receipt.json"
+            path.write_bytes(json_bytes(corrupted))
+            wrong = deepcopy(p)
+            wrong["predecessor"].update(receipt=str(path), receipt_sha256=sha256(path.read_bytes()))
+            with self.assertRaisesRegex(ValueError, "exact replay"):
+                archive.verify_failed_predecessor(wrong)
+            digest = receipt["manifest"]["objects"][CASES[0]]
+            output._path(digest).write_bytes(b"corrupt")
+            with self.assertRaisesRegex(ValueError, "SHA-256"):
+                archive.verify_failed_predecessor(p)
+
     def test_frozen_sources_and_receipt_fail_before_nfl_access(self):
         p = plan()
         archive.require_plan(p)
@@ -221,7 +248,16 @@ class ArchivedReferenceTests(unittest.TestCase):
         for key in ("coarse", "correction", "plain_coarse"):
             np.testing.assert_array_equal(record[key], independent[key])
         self.assertEqual(record["work"]["total"], sum(record["target_evaluations"].values()))
-        for kind in ("masses", "count", "entropy", "width", "decision", "shift_order", "raw"):
+        for kind in (
+            "masses",
+            "count",
+            "entropy",
+            "width",
+            "decision",
+            "shift_order",
+            "scale",
+            "raw",
+        ):
             bad = deepcopy(record)
             if kind == "masses":
                 bad["components"]["mixture_masses"][0] += 0.01
@@ -235,10 +271,34 @@ class ArchivedReferenceTests(unittest.TestCase):
                 bad["numerical_valid"] = False
             elif kind == "shift_order":
                 bad["shifts"].reverse()
+            elif kind == "scale":
+                bad["density_scale"]["point"][0] += 1
             else:
                 bad["components"]["coarse_components"][0][0][1] += 1
             with self.subTest(kind=kind), self.assertRaises((ValueError, TypeError)):
                 archive.validate_record(bad, initial, summaries, p, prepared[-1])
+
+    def test_repaired_full_engine_handles_extreme_log_constants(self):
+        p, prepared, bundle = toy()
+        for constant in (-100000, 100000):
+
+            class ShiftedTarget(AnalyticTarget):
+                def prior(self, point, shift=0.0):
+                    return super().prior(point, shift) + constant
+
+            with (
+                self.subTest(constant=constant),
+                patch.object(archive, "prepare", return_value=prepared),
+                patch.object(archive, "SquareRootTarget", ShiftedTarget),
+            ):
+                record, _ = archive.run_case(plan(), bundle, "real_evolving")
+                self.assertEqual(record["status"], "complete", record.get("error"))
+                self.assertTrue(record["numerical_valid"])
+                self.assertEqual(record["work"]["counts"]["density_scale"], 1)
+                self.assertEqual(
+                    record["work"]["total"], sum(record["target_evaluations"].values())
+                )
+                self.assertFalse(record["ranking_ready"])
 
     def test_exhaustion_retains_invalid_record_without_primary_repair(self):
         p, prepared, bundle = toy()

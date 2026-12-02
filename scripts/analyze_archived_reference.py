@@ -42,6 +42,7 @@ def main():
         if "geometry" in r:
             detail["geometry"] = r["geometry"]
         detail["fit_trace"] = r["fit_trace"]
+        detail["density_scale"] = r.get("density_scale")
         if r["status"] == "complete":
             detail.update(
                 checks=r["reference"]["checks"],

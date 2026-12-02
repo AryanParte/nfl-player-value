@@ -97,8 +97,8 @@ real-release browser checks, immutable remote retention, downloaded replay and
 Pages publication. A separate live inspection verifies the snapshot and missing
 CAVAA scores. Run 46502543228 first fails on anonymous API throttling, then succeeds
 on one bounded retry after cooldown; no gate, credential or schedule changes.
-Use `bootstrap=false` for future refreshes. The next successful scheduled refresh
-remains unobserved; retain this last valid site on any future readiness failure.
+Use `bootstrap=false` for future refreshes. December 2 scheduled run 46896576991 succeeds with restored prior evidence,
+real-release browser checks, remote replay and Pages; retain this last valid site on any future readiness failure.
 The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
 Explorer deployment is complete; admitted ranking publication is not.
 The owner changed the existing automation to 10:00 AM America/New_York daily on
@@ -144,7 +144,7 @@ claim is not an established estimate. Never fabricate activity.
 
 ## Production refresh is independent
 
-The deployed weekly ranking refresh must operate independently of this Codex development heartbeat. It consumes completed games, records exact source versions/cutoffs, computes reproducible outputs, and preserves prior weekly snapshots. A delayed development run must not stop publication of already validated production models. The merged Explorer production workflow has separate concurrency, retention and publication controls; its hosted retention/replay and live activation are verified on November 30. A subsequent scheduled refresh remains unobserved. It does not yet publish CAVAA rankings.
+The deployed weekly ranking refresh must operate independently of this Codex development heartbeat. It consumes completed games, records exact source versions/cutoffs, computes reproducible outputs, and preserves prior weekly snapshots. A delayed development run must not stop publication of already validated production models. The merged Explorer production workflow has separate concurrency, retention and publication controls; its hosted retention/replay and live activation are verified on November 30. A subsequent scheduled refresh succeeds on December 2 (run 46896576991). It does not yet publish CAVAA rankings.
 
 The 10:00 AM development schedule is separated from the existing Opponent Intelligence 8:00 AM schedule. Distinct repositories, environments, caches, and ports prevent accidental cross-project changes. The time difference reduces routine contention, but a long run can still overlap: inspect active work and defer expensive local fitting when the machine is busy. Never alter the other project's schedule or workspace as a workaround.
 ## Preserve the active task across interruptions
