@@ -737,3 +737,34 @@ measured work. Repeated computation does not increase the
 nominal coverage and player uncertainty remain different questions. Keep every
 adverse error comparison and failed trial; do not create success-only acceptance.
 No NFL archive or sealed score evaluation is run by this known-answer study.
+
+## December 2 archived transfer and retained implementation failures
+
+The [five-case transfer](ARCHIVED_POWERED_DESIGN.md) is frozen before execution.
+Its decision includes every declared mean and endpoint under one simultaneous
+confidence family per case: 171 QB benchmark contrasts under each of three prior
+settings, 211 team coefficients, and 57 first-unit contrasts in each stress case.
+Every block uses its own mass. All five cases and the original primary-QMC checks
+must pass; paired plain estimates remain diagnostics, never favorable substitutes.
+The unchanged limits are .01 posterior-SD for means and .001 for endpoint CDFs,
+including numerical allowance, with 160,000 requests and 7,200 seconds per case.
+
+The [result history](ARCHIVED_POWERED_RESULTS.md) retains all five original
+mass-pilot failures and their exact reconstruction. The next attempt is explicitly
+interrupted before any case record is emitted, after a cache-accounting defect
+is reproduced on known synthetic answers. Each repair has a separate design committed before
+its tests and a bound successor plan. Reusing these archived cases after a
+deterministic implementation fix adds no fresh coverage trials. Failed,
+interrupted and completed evidence remain distinct. No player-calibration or
+position-admission requirement is changed by either numerical repair.
+
+`scripts/diagnose_archived_variance.py` verifies the complete saved report before
+describing its worst checked mean/lower/upper coordinate for every prior setting.
+For each ratio it uses that block's own mean mass and decomposes the empirical
+variance of `(N - ratio * D) / mean(D)` into coarse, correction and twice their
+sample covariance. The calculation retains negative covariance and undefined
+fractions when total variance is zero. It reports paired plain results without
+substituting them. Closed-form tests protect the algebra and block ordering.
+This posthoc delta-method description is not a new confidence interval, an
+independence test, fresh calibration, or a replacement for the original ratio
+confidence construction. It cannot change any stored decision or admission flag.

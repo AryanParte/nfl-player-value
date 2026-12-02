@@ -620,3 +620,23 @@ benchmark covariance before the unfinished player calibration proceeds. Never
 substitute the seven-coordinate control's smaller simultaneous critical value
 for the archived NFL calculation. A positive known-answer decision is not
 permission to reuse the incompatible legacy archive consumer.
+
+## December 2 source-bound archived consumer
+
+The [archived comparison](ARCHIVED_POWERED_DESIGN.md) binds the exact passed
+known-answer evidence and leaves the numerical package unchanged. Its larger
+functional family includes all QB benchmark contrasts and prior variants, with
+each variant's own normalizing mass and joint benchmark covariance. The four
+endpoint control directions are selected from exposure-based anchors before
+evaluation; every unselected coordinate still enters the decision. This is a
+transfer convention, not proof of optimal anchors or universal numerical coverage.
+
+Two separately frozen adapter repairs address execution rather than the player
+estimand. Subtracting one fixed log-density value removes an arbitrary constant
+that cancels from normalized posterior expectations. Counting exact-coordinate
+cache hits separately from actual conditional solves reconciles the original
+request budget without purchasing extra samples. The likelihood, priors, primary
+predictions, thresholds and interval widths do not change. The [results and
+retained attempts](ARCHIVED_POWERED_RESULTS.md) distinguish original failures,
+interruption and the repaired study. Numerical agreement is a prerequisite for
+player calibration; it does not establish causal credit or admit a position.
