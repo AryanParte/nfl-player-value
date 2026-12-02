@@ -1,0 +1,3149 @@
+{
+  "build": {
+    "archived_agreement_passed": false,
+    "calibration_completed": false,
+    "decisions": {
+      "continuous_hierarchy_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "continuous_prior_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "fixed_year_changes_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "real_evolving": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "real_team": {
+        "numerical_valid": false,
+        "status": "failed"
+      }
+    },
+    "exact_reconstruction": false,
+    "ranking_ready": false,
+    "report_id": "cdda8d4be7eaaedd69eb83961d90cb2ea771ae727fc1ee98cac2125248b904bf",
+    "timings": {
+      "continuous_hierarchy_0": 84.79638625029474,
+      "continuous_prior_0": 101.60184433404356,
+      "fixed_year_changes_0": 95.32790900021791,
+      "real_evolving": 92.81274679210037,
+      "real_team": 25.10789766581729
+    }
+  },
+  "cases": {
+    "continuous_hierarchy_0": {
+      "anchors": {
+        "identities": [
+          "00-0033119",
+          "00-0033077"
+        ],
+        "indices": [
+          11,
+          9
+        ]
+      },
+      "budget_exhausted": false,
+      "contrast_labels": [
+        "first_unit/00-0023459",
+        "first_unit/00-0026498",
+        "first_unit/00-0027973",
+        "first_unit/00-0028986",
+        "first_unit/00-0029604",
+        "first_unit/00-0030565",
+        "first_unit/00-0031503",
+        "first_unit/00-0032268",
+        "first_unit/00-0032950",
+        "first_unit/00-0033077",
+        "first_unit/00-0033106",
+        "first_unit/00-0033119",
+        "first_unit/00-0033537",
+        "first_unit/00-0033662",
+        "first_unit/00-0033873",
+        "first_unit/00-0034771",
+        "first_unit/00-0034796",
+        "first_unit/00-0034855",
+        "first_unit/00-0034857",
+        "first_unit/00-0034869",
+        "first_unit/00-0035228",
+        "first_unit/00-0035289",
+        "first_unit/00-0035704",
+        "first_unit/00-0035710",
+        "first_unit/00-0035993",
+        "first_unit/00-0036212",
+        "first_unit/00-0036264",
+        "first_unit/00-0036355",
+        "first_unit/00-0036389",
+        "first_unit/00-0036442",
+        "first_unit/00-0036971",
+        "first_unit/00-0037834",
+        "first_unit/00-0038102",
+        "first_unit/00-0038128",
+        "first_unit/00-0038400",
+        "first_unit/00-0038416",
+        "first_unit/00-0038476",
+        "first_unit/00-0039107",
+        "first_unit/00-0039150",
+        "first_unit/00-0039163",
+        "first_unit/00-0039164",
+        "first_unit/00-0039732",
+        "first_unit/00-0039851",
+        "first_unit/00-0039910",
+        "first_unit/00-0039917",
+        "first_unit/00-0039918",
+        "first_unit/00-0039923",
+        "first_unit/00-0040234",
+        "first_unit/00-0040668",
+        "first_unit/00-0040676",
+        "first_unit/00-0040691",
+        "first_unit/00-0040743",
+        "first_unit/00-0040981",
+        "first_unit/00-0041117",
+        "first_unit/00-0041194",
+        "first_unit/00-0041251",
+        "first_unit/00-0041562"
+      ],
+      "contrasts": 57,
+      "entropy": [
+        2026120201,
+        0,
+        3,
+        0
+      ],
+      "error": "positive finite mass-pilot integral required",
+      "execution_plan_sha256": "b0e371d4fc7f809be8ad484781d75ae7f1b74f6da0c1f9780c96fefed7799e84",
+      "fit_trace": {
+        "attempts": [
+          {
+            "calls": 180,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 4,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              4.016762544506024,
+              4.768829711550966,
+              5.52369441880795,
+              4.144590557037612
+            ],
+            "start": [
+              4.016762544506024,
+              4.768829550972321,
+              5.523695968087904,
+              4.144591945738921
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 170,
+            "gradient_max": 0.0,
+            "iterations": 19,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016799118030621,
+              4.7687381717339505,
+              5.523781608166696,
+              4.144612124514683
+            ],
+            "start": [
+              3.6113441252183547,
+              4.96747250386636,
+              12.884828359281723,
+              4.0442353149300025
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 235,
+            "gradient_max": 0.0,
+            "iterations": 25,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016713596744016,
+              4.768395581989312,
+              5.523653947770552,
+              4.144582562926983
+            ],
+            "start": [
+              3.3710752980269474,
+              13.84373196509789,
+              11.150631273326923,
+              3.8132367281180413
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 220,
+            "gradient_max": 0.0,
+            "iterations": 27,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016713026477761,
+              4.769378516665055,
+              5.523718724861593,
+              4.144564063015274
+            ],
+            "start": [
+              4.41525410770336,
+              9.884058552161637,
+              9.135509745804654,
+              4.156816209741923
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 190,
+            "gradient_max": 0.0,
+            "iterations": 23,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016775779641208,
+              4.768768907369552,
+              5.523687026597344,
+              4.144627910679753
+            ],
+            "start": [
+              4.645478127334746,
+              8.928403962521603,
+              4.1712777167433766,
+              4.07512597196329
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 155,
+            "gradient_max": 0.0,
+            "iterations": 20,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016777450964703,
+              4.768028890777841,
+              5.523515020377969,
+              4.144622304784816
+            ],
+            "start": [
+              3.479401071315257,
+              6.729897745557966,
+              6.185870408184497,
+              5.37953373996281
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 150,
+            "gradient_max": 0.0,
+            "iterations": 20,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016700431275894,
+              4.768786174939729,
+              5.523776376223369,
+              4.144563491935991
+            ],
+            "start": [
+              4.041852890695436,
+              8.261541852901571,
+              5.760076869626529,
+              5.528502956705963
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 180,
+            "gradient_max": 0.0,
+            "iterations": 24,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016859557125575,
+              4.768371969090885,
+              5.52381847779785,
+              4.144533554857396
+            ],
+            "start": [
+              3.1860451300491306,
+              10.29071884307911,
+              13.254364875650051,
+              4.609636015187885
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              4.099219135183574,
+              7.48412208187485,
+              7.794841390109982,
+              3.2129898169400266
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 370,
+            "gradient_max": 0.011641532253444557,
+            "iterations": 31,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              4.016755009362973,
+              4.768953468360385,
+              5.52374708109367,
+              4.14458815897065
+            ],
+            "start": [
+              2.3977418211115697,
+              12.267015285456242,
+              6.406119148881569,
+              3.9904513942550803
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 255,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 22,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              4.016567775712967,
+              4.769047246831443,
+              5.523365129735671,
+              4.1445773874849685
+            ],
+            "start": [
+              3.0160067082084616,
+              15.840643628967342,
+              5.538582531531725,
+              3.2694019692073497
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 245,
+            "gradient_max": 0.0,
+            "iterations": 21,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016784452718095,
+              4.768466620451232,
+              5.52360367127043,
+              4.144577087934633
+            ],
+            "start": [
+              3.0019181303643094,
+              5.510246324641286,
+              9.743151184189024,
+              4.646845795783611
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 105,
+            "gradient_max": 0.0,
+            "iterations": 14,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.0167858966365255,
+              4.7683429285301635,
+              5.523647450965754,
+              4.1445602953243
+            ],
+            "start": [
+              2.65804601808761,
+              3.261764663381111,
+              7.352871432776166,
+              3.727214950279154
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              4.388100258377342,
+              1.4261573335813598,
+              5.07923960748016,
+              3.781661766745253
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 145,
+            "gradient_max": 0.0,
+            "iterations": 17,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.01674847685367,
+              4.7690316052946224,
+              5.523659171882028,
+              4.144594112651298
+            ],
+            "start": [
+              5.358494049437258,
+              5.0211300907244425,
+              5.331891373895431,
+              5.05817130015338
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 230,
+            "gradient_max": 0.0,
+            "iterations": 22,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              4.016752226989775,
+              4.769058554738815,
+              5.523697945058108,
+              4.144575221419342
+            ],
+            "start": [
+              2.685256657149565,
+              12.037198747538486,
+              3.4087341327406206,
+              4.087965808824561
+            ],
+            "success": true,
+            "usable": true
+          }
+        ],
+        "curvature": [
+          {
+            "clipped": 0,
+            "eigenvalues": [
+              2.829106780023159,
+              14.0616961023308,
+              41.809356154040636,
+              79.21812046987151
+            ]
+          }
+        ],
+        "discovered_modes": [
+          [
+            4.016799118030621,
+            4.7687381717339505,
+            5.523781608166696,
+            4.144612124514683
+          ]
+        ],
+        "search_entropy": [
+          2026120201,
+          0,
+          3,
+          0,
+          10
+        ],
+        "search_points_sha256": "554a7b16140cffca5e92c6928c9787af953da974b88aa622ed411486bb716ff2",
+        "search_responses_sha256": "d75fd281a9f961d12a1e512cf4c3308fc2132f3f4b90b638e7feb10e2b7cfed3",
+        "selected_indices": [
+          270,
+          785,
+          265,
+          233,
+          913,
+          49,
+          337,
+          841,
+          705,
+          353,
+          670,
+          222,
+          758,
+          934,
+          801
+        ]
+      },
+      "initial_sampling_sha256": "a58b252e19df949a56c7bd1526b795efbf538737a76bae452131ecbc5607cc9c",
+      "name": "continuous_hierarchy_0",
+      "numerical_valid": false,
+      "primary_qmc_valid": true,
+      "ranking_ready": false,
+      "response_sha256": "ca06c973e4ae8b9e92435c2ea021ab7bea54bb833cdf1604a6b795c4517acd0e",
+      "shifts": [
+        0.0
+      ],
+      "status": "failed",
+      "target_evaluations": {
+        "coarse": 8686,
+        "fine": 0
+      },
+      "work": {
+        "counts": {
+          "hessian_0": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 1,
+          "optimizer_0": 180,
+          "optimizer_1": 170,
+          "optimizer_10": 255,
+          "optimizer_11": 245,
+          "optimizer_12": 105,
+          "optimizer_13": 384,
+          "optimizer_14": 145,
+          "optimizer_15": 230,
+          "optimizer_2": 235,
+          "optimizer_3": 220,
+          "optimizer_4": 190,
+          "optimizer_5": 155,
+          "optimizer_6": 150,
+          "optimizer_7": 180,
+          "optimizer_8": 384,
+          "optimizer_9": 370,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 8753
+      }
+    },
+    "continuous_prior_0": {
+      "anchors": {
+        "identities": [
+          "00-0033119",
+          "00-0033077"
+        ],
+        "indices": [
+          11,
+          9
+        ]
+      },
+      "budget_exhausted": false,
+      "contrast_labels": [
+        "first_unit/00-0023459",
+        "first_unit/00-0026498",
+        "first_unit/00-0027973",
+        "first_unit/00-0028986",
+        "first_unit/00-0029604",
+        "first_unit/00-0030565",
+        "first_unit/00-0031503",
+        "first_unit/00-0032268",
+        "first_unit/00-0032950",
+        "first_unit/00-0033077",
+        "first_unit/00-0033106",
+        "first_unit/00-0033119",
+        "first_unit/00-0033537",
+        "first_unit/00-0033662",
+        "first_unit/00-0033873",
+        "first_unit/00-0034771",
+        "first_unit/00-0034796",
+        "first_unit/00-0034855",
+        "first_unit/00-0034857",
+        "first_unit/00-0034869",
+        "first_unit/00-0035228",
+        "first_unit/00-0035289",
+        "first_unit/00-0035704",
+        "first_unit/00-0035710",
+        "first_unit/00-0035993",
+        "first_unit/00-0036212",
+        "first_unit/00-0036264",
+        "first_unit/00-0036355",
+        "first_unit/00-0036389",
+        "first_unit/00-0036442",
+        "first_unit/00-0036971",
+        "first_unit/00-0037834",
+        "first_unit/00-0038102",
+        "first_unit/00-0038128",
+        "first_unit/00-0038400",
+        "first_unit/00-0038416",
+        "first_unit/00-0038476",
+        "first_unit/00-0039107",
+        "first_unit/00-0039150",
+        "first_unit/00-0039163",
+        "first_unit/00-0039164",
+        "first_unit/00-0039732",
+        "first_unit/00-0039851",
+        "first_unit/00-0039910",
+        "first_unit/00-0039917",
+        "first_unit/00-0039918",
+        "first_unit/00-0039923",
+        "first_unit/00-0040234",
+        "first_unit/00-0040668",
+        "first_unit/00-0040676",
+        "first_unit/00-0040691",
+        "first_unit/00-0040743",
+        "first_unit/00-0040981",
+        "first_unit/00-0041117",
+        "first_unit/00-0041194",
+        "first_unit/00-0041251",
+        "first_unit/00-0041562"
+      ],
+      "contrasts": 57,
+      "entropy": [
+        2026120201,
+        0,
+        2,
+        0
+      ],
+      "error": "positive finite mass-pilot integral required",
+      "execution_plan_sha256": "b0e371d4fc7f809be8ad484781d75ae7f1b74f6da0c1f9780c96fefed7799e84",
+      "fit_trace": {
+        "attempts": [
+          {
+            "calls": 5,
+            "gradient_max": 0.0,
+            "iterations": 0,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              0.7442786684202222,
+              6.8946544060970245,
+              9.081612619488219,
+              6.178567955513326
+            ],
+            "start": [
+              0.7442786684202222,
+              6.8946544060970245,
+              9.081612619488219,
+              6.178567955513326
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              0.7018364047603125,
+              13.26648352490357,
+              11.298225099306055,
+              15.156059159350391
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 315,
+            "gradient_max": 0.002910383031049396,
+            "iterations": 26,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              0.7442852552846048,
+              6.892124824460174,
+              9.082331831335663,
+              6.178464689749097
+            ],
+            "start": [
+              0.774499528469037,
+              3.636614738408344,
+              22.73202571856965,
+              8.65076536804217
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 280,
+            "gradient_max": 0.0,
+            "iterations": 38,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              0.7442808138863379,
+              6.894356354571647,
+              9.080518442100614,
+              6.178526046328478
+            ],
+            "start": [
+              0.45490400264383446,
+              9.21591132787078,
+              14.439431946136015,
+              18.008591949172242
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              0.5057543630422039,
+              16.216537238750515,
+              8.228960270588882,
+              12.220453011521435
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              0.6246486395860629,
+              3.0229597633820013,
+              7.277967271447636,
+              7.7605671157469
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              1.0501659065026416,
+              5.139894080595099,
+              12.65255220691905,
+              7.653342905239403
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              1.1601902479766082,
+              10.833709629055859,
+              14.718560338799445,
+              12.888544654106155
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              1.206504130104256,
+              6.617428100368611,
+              8.140320194670963,
+              19.20908505108453
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              0.1975480087619399,
+              4.451859483807663,
+              9.413628850614181,
+              8.764750894344235
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              0.9939098013232162,
+              8.137359371323583,
+              6.067103292820506,
+              10.998798224451065
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              0.2760215943500457,
+              12.650462669168249,
+              6.446817718698373,
+              14.12003535387042
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              -0.05124730028494895,
+              7.7328795027439075,
+              10.742163303331381,
+              10.813818175521948
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 345,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 27,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              0.7442653698991212,
+              6.898526036035711,
+              9.081090547820853,
+              6.1783285307892974
+            ],
+            "start": [
+              0.4180741432891777,
+              1.7856591568605555,
+              6.183986137508129,
+              5.348358419443411
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 355,
+            "gradient_max": 0.002910383063361139,
+            "iterations": 18,
+            "message": "ABNORMAL: ",
+            "point": [
+              0.7442439145669637,
+              6.8936664065987285,
+              9.083551317002637,
+              6.178648231617987
+            ],
+            "start": [
+              1.2693555847838498,
+              0.7893329161334348,
+              7.13210262516034,
+              9.4958907133249
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              1.0891674106249702,
+              8.650171875033863,
+              5.311545604719915,
+              8.039540473124132
+            ],
+            "success": false,
+            "usable": false
+          }
+        ],
+        "curvature": [
+          {
+            "clipped": 0,
+            "eigenvalues": [
+              0.1987173461080174,
+              0.5223830560634715,
+              4.9385069610114,
+              93.98859028400125
+            ]
+          }
+        ],
+        "discovered_modes": [
+          [
+            0.7442786684202222,
+            6.8946544060970245,
+            9.081612619488219,
+            6.178567955513326
+          ]
+        ],
+        "search_entropy": [
+          2026120201,
+          0,
+          2,
+          0,
+          10
+        ],
+        "search_points_sha256": "894423cf88c57cafd75e9d7f33db1c5bd4e2cd86538e113fb0eca779d04169b5",
+        "search_responses_sha256": "d5a523d65fe2e83ed2056324fc4ba685770f41753d18e25330eb2a0d0fe9b95e",
+        "selected_indices": [
+          77,
+          690,
+          861,
+          989,
+          290,
+          242,
+          525,
+          653,
+          866,
+          205,
+          413,
+          285,
+          674,
+          114,
+          781
+        ]
+      },
+      "initial_sampling_sha256": "7ae2d97c74276fb1097e48e5e78342fd5fde6677594c11cd353147bf95be402e",
+      "name": "continuous_prior_0",
+      "numerical_valid": false,
+      "primary_qmc_valid": true,
+      "ranking_ready": false,
+      "response_sha256": "3b20385fd20e93331dde4c78f802b103f5c05477cd7e2a36e7f85c73a55f3b32",
+      "shifts": [
+        0.0
+      ],
+      "status": "failed",
+      "target_evaluations": {
+        "coarse": 10548,
+        "fine": 0
+      },
+      "work": {
+        "counts": {
+          "hessian_0": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 1,
+          "optimizer_0": 5,
+          "optimizer_1": 384,
+          "optimizer_10": 384,
+          "optimizer_11": 384,
+          "optimizer_12": 384,
+          "optimizer_13": 345,
+          "optimizer_14": 355,
+          "optimizer_15": 384,
+          "optimizer_2": 315,
+          "optimizer_3": 280,
+          "optimizer_4": 384,
+          "optimizer_5": 384,
+          "optimizer_6": 384,
+          "optimizer_7": 384,
+          "optimizer_8": 384,
+          "optimizer_9": 384,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 10679
+      }
+    },
+    "fixed_year_changes_0": {
+      "anchors": {
+        "identities": [
+          "00-0033119",
+          "00-0033077"
+        ],
+        "indices": [
+          11,
+          9
+        ]
+      },
+      "budget_exhausted": false,
+      "contrast_labels": [
+        "first_unit/00-0023459",
+        "first_unit/00-0026498",
+        "first_unit/00-0027973",
+        "first_unit/00-0028986",
+        "first_unit/00-0029604",
+        "first_unit/00-0030565",
+        "first_unit/00-0031503",
+        "first_unit/00-0032268",
+        "first_unit/00-0032950",
+        "first_unit/00-0033077",
+        "first_unit/00-0033106",
+        "first_unit/00-0033119",
+        "first_unit/00-0033537",
+        "first_unit/00-0033662",
+        "first_unit/00-0033873",
+        "first_unit/00-0034771",
+        "first_unit/00-0034796",
+        "first_unit/00-0034855",
+        "first_unit/00-0034857",
+        "first_unit/00-0034869",
+        "first_unit/00-0035228",
+        "first_unit/00-0035289",
+        "first_unit/00-0035704",
+        "first_unit/00-0035710",
+        "first_unit/00-0035993",
+        "first_unit/00-0036212",
+        "first_unit/00-0036264",
+        "first_unit/00-0036355",
+        "first_unit/00-0036389",
+        "first_unit/00-0036442",
+        "first_unit/00-0036971",
+        "first_unit/00-0037834",
+        "first_unit/00-0038102",
+        "first_unit/00-0038128",
+        "first_unit/00-0038400",
+        "first_unit/00-0038416",
+        "first_unit/00-0038476",
+        "first_unit/00-0039107",
+        "first_unit/00-0039150",
+        "first_unit/00-0039163",
+        "first_unit/00-0039164",
+        "first_unit/00-0039732",
+        "first_unit/00-0039851",
+        "first_unit/00-0039910",
+        "first_unit/00-0039917",
+        "first_unit/00-0039918",
+        "first_unit/00-0039923",
+        "first_unit/00-0040234",
+        "first_unit/00-0040668",
+        "first_unit/00-0040676",
+        "first_unit/00-0040691",
+        "first_unit/00-0040743",
+        "first_unit/00-0040981",
+        "first_unit/00-0041117",
+        "first_unit/00-0041194",
+        "first_unit/00-0041251",
+        "first_unit/00-0041562"
+      ],
+      "contrasts": 57,
+      "entropy": [
+        2026120201,
+        0,
+        4,
+        0
+      ],
+      "error": "positive finite mass-pilot integral required",
+      "execution_plan_sha256": "b0e371d4fc7f809be8ad484781d75ae7f1b74f6da0c1f9780c96fefed7799e84",
+      "fit_trace": {
+        "attempts": [
+          {
+            "calls": 195,
+            "gradient_max": 0.002910383063361139,
+            "iterations": 1,
+            "message": "ABNORMAL: ",
+            "point": [
+              3.4037388224319542,
+              4.735943793255827,
+              4.9253995644480675,
+              0.025271805618297206
+            ],
+            "start": [
+              3.4037449634012393,
+              4.735943793255827,
+              4.9253995644480675,
+              0.025277946587543967
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 345,
+            "gradient_max": 0.002910383063361139,
+            "iterations": 24,
+            "message": "ABNORMAL: ",
+            "point": [
+              3.4037242765360163,
+              4.736694444532159,
+              4.92424054137084,
+              0.025272350536827987
+            ],
+            "start": [
+              3.7128262374695997,
+              13.4166215552961,
+              11.53396467526408,
+              -0.0048307180643965
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              2.6449376195432146,
+              10.12074333401776,
+              9.802814931080682,
+              0.45516225247663833
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 285,
+            "gradient_max": 0.002910383063361139,
+            "iterations": 31,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              3.4037880867042505,
+              4.7350128670400276,
+              4.92635284010321,
+              0.02526244984741306
+            ],
+            "start": [
+              1.5881339311912894,
+              10.498673358750096,
+              5.675369371938463,
+              0.15279768339823008
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 290,
+            "gradient_max": 0.002910383063361139,
+            "iterations": 30,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              3.4037071034563517,
+              4.736050357787131,
+              4.925395035299172,
+              0.025268047888408654
+            ],
+            "start": [
+              4.6312153326536105,
+              8.085680455921617,
+              1.756638829112056,
+              0.08308604575053469
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              4.234632691915172,
+              7.220919525916852,
+              10.639102913394876,
+              -0.38744119550340006
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              5.405670675926903,
+              3.1592901286837574,
+              2.8405940497736104,
+              -0.025035136078149556
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 370,
+            "gradient_max": 0.0,
+            "iterations": 29,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              3.4036635508306676,
+              4.736635935359383,
+              4.9251572202550005,
+              0.02527283487270247
+            ],
+            "start": [
+              3.5050987426943796,
+              0.8795185454312247,
+              11.058794312145903,
+              0.3529550898979199
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 230,
+            "gradient_max": 0.0,
+            "iterations": 29,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              3.40369611180222,
+              4.737102555829508,
+              4.925041261746878,
+              0.025276981845780814
+            ],
+            "start": [
+              5.694144458853341,
+              6.44313564855914,
+              3.305278927792795,
+              0.36824927857073053
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              3.170000754056078,
+              11.533616549295706,
+              0.015485713122810552,
+              -0.278160697320998
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 365,
+            "gradient_max": 0.0,
+            "iterations": 36,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              3.4038262977851574,
+              4.735400777044871,
+              4.925806257847067,
+              0.025271657838360335
+            ],
+            "start": [
+              0.737498122774956,
+              15.235797101784883,
+              6.004582598900472,
+              -0.161051394536047
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 345,
+            "gradient_max": 0.002910383063361139,
+            "iterations": 30,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              3.4037709367581153,
+              4.7351987547989145,
+              4.926120152426718,
+              0.02526434391404114
+            ],
+            "start": [
+              2.1146306055956794,
+              16.922390567426167,
+              2.4046613390122005,
+              -0.8171496140263184
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              5.8457117275110395,
+              4.5459662036745225,
+              9.33619047050347,
+              -0.35012899733396186
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 340,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 30,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              3.40376661418643,
+              4.735785760522644,
+              4.9248972848969315,
+              0.025271165305175643
+            ],
+            "start": [
+              7.146405691913613,
+              3.6075918885134475,
+              5.433795628007852,
+              -0.12685005743671507
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              4.958055225377607,
+              2.1542498452994012,
+              12.11498904266585,
+              -0.9100028164342593
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              2.9714749691297273,
+              -0.7894734278100817,
+              3.64850048325732,
+              -0.47088347327972624
+            ],
+            "success": false,
+            "usable": false
+          }
+        ],
+        "curvature": [
+          {
+            "clipped": 0,
+            "eigenvalues": [
+              0.714433556048429,
+              2.47871902993087,
+              45.71572919498993,
+              310.9226707058973
+            ]
+          }
+        ],
+        "discovered_modes": [
+          [
+            3.4036635508306676,
+            4.736635935359383,
+            4.9251572202550005,
+            0.02527283487270247
+          ]
+        ],
+        "search_entropy": [
+          2026120201,
+          0,
+          4,
+          0,
+          10
+        ],
+        "search_points_sha256": "bf86cdd0e4ee05267f4f14b7664c096365679c7b6073109d240362ced306e6b0",
+        "search_responses_sha256": "a63d6906a3a89f8584101b5dced2af80d99f35002e2c73783b0c692fa9231c8d",
+        "selected_indices": [
+          780,
+          732,
+          48,
+          292,
+          644,
+          747,
+          275,
+          244,
+          172,
+          912,
+          380,
+          331,
+          213,
+          155,
+          867
+        ]
+      },
+      "initial_sampling_sha256": "f0f89dc98c3e69d0aac1e2be13db34242525c5b67f0e2de193eb29c9e163bc03",
+      "name": "fixed_year_changes_0",
+      "numerical_valid": false,
+      "primary_qmc_valid": true,
+      "ranking_ready": false,
+      "response_sha256": "e27b7e595d5d3aee1ab3326632f3f4f5eb815756f4f054709a3fcfe031ec8ba1",
+      "shifts": [
+        0.0
+      ],
+      "status": "failed",
+      "target_evaluations": {
+        "coarse": 10471,
+        "fine": 0
+      },
+      "work": {
+        "counts": {
+          "hessian_0": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 1,
+          "optimizer_0": 195,
+          "optimizer_1": 345,
+          "optimizer_10": 365,
+          "optimizer_11": 345,
+          "optimizer_12": 384,
+          "optimizer_13": 340,
+          "optimizer_14": 384,
+          "optimizer_15": 384,
+          "optimizer_2": 384,
+          "optimizer_3": 285,
+          "optimizer_4": 290,
+          "optimizer_5": 384,
+          "optimizer_6": 384,
+          "optimizer_7": 370,
+          "optimizer_8": 230,
+          "optimizer_9": 384,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 10608
+      }
+    },
+    "real_evolving": {
+      "anchors": {
+        "identities": [
+          "00-0033119",
+          "00-0033077"
+        ],
+        "indices": [
+          68,
+          66
+        ]
+      },
+      "budget_exhausted": false,
+      "contrast_labels": [
+        "equal_player/00-0023459",
+        "equal_player/00-0026498",
+        "equal_player/00-0027973",
+        "equal_player/00-0028986",
+        "equal_player/00-0029604",
+        "equal_player/00-0030565",
+        "equal_player/00-0031503",
+        "equal_player/00-0032268",
+        "equal_player/00-0032950",
+        "equal_player/00-0033077",
+        "equal_player/00-0033106",
+        "equal_player/00-0033119",
+        "equal_player/00-0033537",
+        "equal_player/00-0033662",
+        "equal_player/00-0033873",
+        "equal_player/00-0034771",
+        "equal_player/00-0034796",
+        "equal_player/00-0034855",
+        "equal_player/00-0034857",
+        "equal_player/00-0034869",
+        "equal_player/00-0035228",
+        "equal_player/00-0035289",
+        "equal_player/00-0035704",
+        "equal_player/00-0035710",
+        "equal_player/00-0035993",
+        "equal_player/00-0036212",
+        "equal_player/00-0036264",
+        "equal_player/00-0036355",
+        "equal_player/00-0036389",
+        "equal_player/00-0036442",
+        "equal_player/00-0036971",
+        "equal_player/00-0037834",
+        "equal_player/00-0038102",
+        "equal_player/00-0038128",
+        "equal_player/00-0038400",
+        "equal_player/00-0038416",
+        "equal_player/00-0038476",
+        "equal_player/00-0039107",
+        "equal_player/00-0039150",
+        "equal_player/00-0039163",
+        "equal_player/00-0039164",
+        "equal_player/00-0039732",
+        "equal_player/00-0039851",
+        "equal_player/00-0039910",
+        "equal_player/00-0039917",
+        "equal_player/00-0039918",
+        "equal_player/00-0039923",
+        "equal_player/00-0040234",
+        "equal_player/00-0040668",
+        "equal_player/00-0040676",
+        "equal_player/00-0040691",
+        "equal_player/00-0040743",
+        "equal_player/00-0040981",
+        "equal_player/00-0041117",
+        "equal_player/00-0041194",
+        "equal_player/00-0041251",
+        "equal_player/00-0041562",
+        "first_unit/00-0023459",
+        "first_unit/00-0026498",
+        "first_unit/00-0027973",
+        "first_unit/00-0028986",
+        "first_unit/00-0029604",
+        "first_unit/00-0030565",
+        "first_unit/00-0031503",
+        "first_unit/00-0032268",
+        "first_unit/00-0032950",
+        "first_unit/00-0033077",
+        "first_unit/00-0033106",
+        "first_unit/00-0033119",
+        "first_unit/00-0033537",
+        "first_unit/00-0033662",
+        "first_unit/00-0033873",
+        "first_unit/00-0034771",
+        "first_unit/00-0034796",
+        "first_unit/00-0034855",
+        "first_unit/00-0034857",
+        "first_unit/00-0034869",
+        "first_unit/00-0035228",
+        "first_unit/00-0035289",
+        "first_unit/00-0035704",
+        "first_unit/00-0035710",
+        "first_unit/00-0035993",
+        "first_unit/00-0036212",
+        "first_unit/00-0036264",
+        "first_unit/00-0036355",
+        "first_unit/00-0036389",
+        "first_unit/00-0036442",
+        "first_unit/00-0036971",
+        "first_unit/00-0037834",
+        "first_unit/00-0038102",
+        "first_unit/00-0038128",
+        "first_unit/00-0038400",
+        "first_unit/00-0038416",
+        "first_unit/00-0038476",
+        "first_unit/00-0039107",
+        "first_unit/00-0039150",
+        "first_unit/00-0039163",
+        "first_unit/00-0039164",
+        "first_unit/00-0039732",
+        "first_unit/00-0039851",
+        "first_unit/00-0039910",
+        "first_unit/00-0039917",
+        "first_unit/00-0039918",
+        "first_unit/00-0039923",
+        "first_unit/00-0040234",
+        "first_unit/00-0040668",
+        "first_unit/00-0040676",
+        "first_unit/00-0040691",
+        "first_unit/00-0040743",
+        "first_unit/00-0040981",
+        "first_unit/00-0041117",
+        "first_unit/00-0041194",
+        "first_unit/00-0041251",
+        "first_unit/00-0041562",
+        "opportunity_weighted/00-0023459",
+        "opportunity_weighted/00-0026498",
+        "opportunity_weighted/00-0027973",
+        "opportunity_weighted/00-0028986",
+        "opportunity_weighted/00-0029604",
+        "opportunity_weighted/00-0030565",
+        "opportunity_weighted/00-0031503",
+        "opportunity_weighted/00-0032268",
+        "opportunity_weighted/00-0032950",
+        "opportunity_weighted/00-0033077",
+        "opportunity_weighted/00-0033106",
+        "opportunity_weighted/00-0033119",
+        "opportunity_weighted/00-0033537",
+        "opportunity_weighted/00-0033662",
+        "opportunity_weighted/00-0033873",
+        "opportunity_weighted/00-0034771",
+        "opportunity_weighted/00-0034796",
+        "opportunity_weighted/00-0034855",
+        "opportunity_weighted/00-0034857",
+        "opportunity_weighted/00-0034869",
+        "opportunity_weighted/00-0035228",
+        "opportunity_weighted/00-0035289",
+        "opportunity_weighted/00-0035704",
+        "opportunity_weighted/00-0035710",
+        "opportunity_weighted/00-0035993",
+        "opportunity_weighted/00-0036212",
+        "opportunity_weighted/00-0036264",
+        "opportunity_weighted/00-0036355",
+        "opportunity_weighted/00-0036389",
+        "opportunity_weighted/00-0036442",
+        "opportunity_weighted/00-0036971",
+        "opportunity_weighted/00-0037834",
+        "opportunity_weighted/00-0038102",
+        "opportunity_weighted/00-0038128",
+        "opportunity_weighted/00-0038400",
+        "opportunity_weighted/00-0038416",
+        "opportunity_weighted/00-0038476",
+        "opportunity_weighted/00-0039107",
+        "opportunity_weighted/00-0039150",
+        "opportunity_weighted/00-0039163",
+        "opportunity_weighted/00-0039164",
+        "opportunity_weighted/00-0039732",
+        "opportunity_weighted/00-0039851",
+        "opportunity_weighted/00-0039910",
+        "opportunity_weighted/00-0039917",
+        "opportunity_weighted/00-0039918",
+        "opportunity_weighted/00-0039923",
+        "opportunity_weighted/00-0040234",
+        "opportunity_weighted/00-0040668",
+        "opportunity_weighted/00-0040676",
+        "opportunity_weighted/00-0040691",
+        "opportunity_weighted/00-0040743",
+        "opportunity_weighted/00-0040981",
+        "opportunity_weighted/00-0041117",
+        "opportunity_weighted/00-0041194",
+        "opportunity_weighted/00-0041251",
+        "opportunity_weighted/00-0041562"
+      ],
+      "contrasts": 171,
+      "entropy": [
+        2026120201,
+        0,
+        0,
+        0
+      ],
+      "error": "positive finite mass-pilot integral required",
+      "execution_plan_sha256": "f3b022df9fe7f7db1d31c2360293eea9f57f8b80dd548d9dd12e32c8772738e5",
+      "fit_trace": {
+        "attempts": [
+          {
+            "calls": 220,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 2,
+            "message": "ABNORMAL: ",
+            "point": [
+              5.95849544874901,
+              6.84074134144327,
+              6.406398873556802,
+              6.625669709369532
+            ],
+            "start": [
+              5.9585050690472645,
+              6.840741333928842,
+              6.406408493855057,
+              6.625679329667787
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 375,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 26,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              5.958115135694612,
+              6.841379072268278,
+              6.406056129953746,
+              6.625340496484869
+            ],
+            "start": [
+              7.483661841022858,
+              6.122354082797492,
+              6.1986836315532585,
+              20.429337773302876
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 180,
+            "gradient_max": 0.0,
+            "iterations": 23,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.958124441031122,
+              6.84183514303174,
+              6.406286047130073,
+              6.626181997270316
+            ],
+            "start": [
+              6.439022343330354,
+              10.718732114448418,
+              6.25529879784812,
+              11.231979433746037
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 165,
+            "gradient_max": 0.0,
+            "iterations": 19,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.9584927855311065,
+              6.839881060680982,
+              6.406457180463324,
+              6.625986307716174
+            ],
+            "start": [
+              5.881400096912618,
+              10.803011665411521,
+              7.197170910410993,
+              9.67925024783078
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 270,
+            "gradient_max": 0.0,
+            "iterations": 25,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.95812573800197,
+              6.84300216314661,
+              6.406492729149741,
+              6.625148608549276
+            ],
+            "start": [
+              5.7117474076776364,
+              5.33983630290828,
+              6.064380520550889,
+              15.151262577456894
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              5.8049038541500995,
+              14.02768001952052,
+              5.294262879109724,
+              11.657854188065492
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 240,
+            "gradient_max": 0.0,
+            "iterations": 24,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.958367977376,
+              6.841104471006796,
+              6.406245002780525,
+              6.625042027814251
+            ],
+            "start": [
+              5.831070529245469,
+              9.289158166738233,
+              10.557755900144228,
+              6.739834550392095
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 375,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 25,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              5.95844095649156,
+              6.841062484914418,
+              6.406832523193613,
+              6.6255159631118286
+            ],
+            "start": [
+              5.684193881695027,
+              13.804396337919979,
+              9.579719860599027,
+              7.734620342650526
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 270,
+            "gradient_max": 0.0,
+            "iterations": 25,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.958470906293071,
+              6.841450114041432,
+              6.406509336209397,
+              6.626311018507427
+            ],
+            "start": [
+              5.46566376896883,
+              9.043355067516313,
+              7.701944451750518,
+              14.3597170662532
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              6.195666264795525,
+              13.679809185404398,
+              8.500873528172344,
+              14.081765875733517
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 350,
+            "gradient_max": 0.011641532253444557,
+            "iterations": 22,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              5.958698078912694,
+              6.8400410861817065,
+              6.406798877457655,
+              6.624573745092317
+            ],
+            "start": [
+              6.858203288771602,
+              8.989992925938765,
+              6.736521225951405,
+              7.8482534382738445
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              6.138714248665969,
+              5.394465159790376,
+              7.002841976571762,
+              7.644145459766888
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 370,
+            "gradient_max": 0.0,
+            "iterations": 25,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.958581082863999,
+              6.840514237477037,
+              6.406401229354909,
+              6.625681415913823
+            ],
+            "start": [
+              5.616903240913276,
+              7.647578025835464,
+              14.365912981704668,
+              8.596938824515135
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              6.599838639388488,
+              7.796908263271975,
+              7.987330191463888,
+              9.558199894963666
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 135,
+            "gradient_max": 0.0,
+            "iterations": 18,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.958133160954503,
+              6.841974096818772,
+              6.406319276475614,
+              6.62524779426709
+            ],
+            "start": [
+              5.279865478668357,
+              7.869243404137891,
+              9.008406625632201,
+              11.086040072572153
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 140,
+            "gradient_max": 0.0,
+            "iterations": 18,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.958425541781621,
+              6.841737973702005,
+              6.4065268457450175,
+              6.625695979144068
+            ],
+            "start": [
+              4.764686795054837,
+              12.264158182963573,
+              5.6994998466383935,
+              9.002082889955414
+            ],
+            "success": true,
+            "usable": true
+          }
+        ],
+        "curvature": [
+          {
+            "clipped": 0,
+            "eigenvalues": [
+              1.0752613346044406,
+              2.2866716190767815,
+              8.336351193616563,
+              13.92437894084508
+            ]
+          }
+        ],
+        "discovered_modes": [
+          [
+            5.958124441031122,
+            6.84183514303174,
+            6.406286047130073,
+            6.626181997270316
+          ]
+        ],
+        "search_entropy": [
+          2026120201,
+          0,
+          0,
+          0,
+          10
+        ],
+        "search_points_sha256": "6ec12eaa8092856775dc23b229d1ec197dbc0e88cf17a324666841007a4b2082",
+        "search_responses_sha256": "e81b80e5888517e2e335ff17bbdfea2fbaf767af8404fd424f0fb6b1eca29aba",
+        "selected_indices": [
+          373,
+          37,
+          883,
+          972,
+          755,
+          1011,
+          307,
+          467,
+          613,
+          645,
+          154,
+          435,
+          197,
+          915,
+          259
+        ]
+      },
+      "initial_sampling_sha256": "3bcd9af00f17f89d5e2ebe2f7e75020899b68e692c12b1a0e30f3202328f4d1c",
+      "name": "real_evolving",
+      "numerical_valid": false,
+      "primary_qmc_valid": true,
+      "ranking_ready": false,
+      "response_sha256": "fa0228572134bf9399f7481c7d23fa1ab2e6680923a726c7413df34e604b050f",
+      "shifts": [
+        0.0,
+        -1.3862943611198906,
+        1.3862943611198906
+      ],
+      "status": "failed",
+      "target_evaluations": {
+        "coarse": 9649,
+        "fine": 0
+      },
+      "work": {
+        "counts": {
+          "hessian_0": 33,
+          "mass_pilot": 4096,
+          "mode_heights": 1,
+          "optimizer_0": 220,
+          "optimizer_1": 375,
+          "optimizer_10": 350,
+          "optimizer_11": 384,
+          "optimizer_12": 370,
+          "optimizer_13": 384,
+          "optimizer_14": 135,
+          "optimizer_15": 140,
+          "optimizer_2": 180,
+          "optimizer_3": 165,
+          "optimizer_4": 270,
+          "optimizer_5": 384,
+          "optimizer_6": 240,
+          "optimizer_7": 375,
+          "optimizer_8": 270,
+          "optimizer_9": 384,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 9781
+      }
+    },
+    "real_team": {
+      "anchors": {
+        "identities": [
+          "offense/2026/ARI",
+          "defense/2026/DEN"
+        ],
+        "indices": [
+          179,
+          92
+        ]
+      },
+      "budget_exhausted": false,
+      "contrast_labels": [
+        "context/distance",
+        "context/down_2",
+        "context/down_2_distance",
+        "context/down_3",
+        "context/down_3_distance",
+        "context/down_4",
+        "context/down_4_distance",
+        "context/field",
+        "context/field_squared",
+        "context/final_two_minutes",
+        "context/intercept",
+        "context/log_distance",
+        "context/overtime",
+        "context/red_zone",
+        "context/score",
+        "context/score_time",
+        "context/season_2024",
+        "context/season_2026",
+        "context/time",
+        "defense/2024/ARI",
+        "defense/2024/ATL",
+        "defense/2024/BAL",
+        "defense/2024/BUF",
+        "defense/2024/CAR",
+        "defense/2024/CHI",
+        "defense/2024/CIN",
+        "defense/2024/CLE",
+        "defense/2024/DAL",
+        "defense/2024/DEN",
+        "defense/2024/DET",
+        "defense/2024/GB",
+        "defense/2024/HOU",
+        "defense/2024/IND",
+        "defense/2024/JAX",
+        "defense/2024/KC",
+        "defense/2024/LA",
+        "defense/2024/LAC",
+        "defense/2024/LV",
+        "defense/2024/MIA",
+        "defense/2024/MIN",
+        "defense/2024/NE",
+        "defense/2024/NO",
+        "defense/2024/NYG",
+        "defense/2024/NYJ",
+        "defense/2024/PHI",
+        "defense/2024/PIT",
+        "defense/2024/SEA",
+        "defense/2024/SF",
+        "defense/2024/TB",
+        "defense/2024/TEN",
+        "defense/2024/WAS",
+        "defense/2025/ARI",
+        "defense/2025/ATL",
+        "defense/2025/BAL",
+        "defense/2025/BUF",
+        "defense/2025/CAR",
+        "defense/2025/CHI",
+        "defense/2025/CIN",
+        "defense/2025/CLE",
+        "defense/2025/DAL",
+        "defense/2025/DEN",
+        "defense/2025/DET",
+        "defense/2025/GB",
+        "defense/2025/HOU",
+        "defense/2025/IND",
+        "defense/2025/JAX",
+        "defense/2025/KC",
+        "defense/2025/LA",
+        "defense/2025/LAC",
+        "defense/2025/LV",
+        "defense/2025/MIA",
+        "defense/2025/MIN",
+        "defense/2025/NE",
+        "defense/2025/NO",
+        "defense/2025/NYG",
+        "defense/2025/NYJ",
+        "defense/2025/PHI",
+        "defense/2025/PIT",
+        "defense/2025/SEA",
+        "defense/2025/SF",
+        "defense/2025/TB",
+        "defense/2025/TEN",
+        "defense/2025/WAS",
+        "defense/2026/ARI",
+        "defense/2026/ATL",
+        "defense/2026/BAL",
+        "defense/2026/BUF",
+        "defense/2026/CAR",
+        "defense/2026/CHI",
+        "defense/2026/CIN",
+        "defense/2026/CLE",
+        "defense/2026/DAL",
+        "defense/2026/DEN",
+        "defense/2026/DET",
+        "defense/2026/GB",
+        "defense/2026/HOU",
+        "defense/2026/IND",
+        "defense/2026/JAX",
+        "defense/2026/KC",
+        "defense/2026/LA",
+        "defense/2026/LAC",
+        "defense/2026/LV",
+        "defense/2026/MIA",
+        "defense/2026/MIN",
+        "defense/2026/NE",
+        "defense/2026/NO",
+        "defense/2026/NYG",
+        "defense/2026/NYJ",
+        "defense/2026/PHI",
+        "defense/2026/PIT",
+        "defense/2026/SEA",
+        "defense/2026/SF",
+        "defense/2026/TB",
+        "defense/2026/TEN",
+        "defense/2026/WAS",
+        "offense/2024/ARI",
+        "offense/2024/ATL",
+        "offense/2024/BAL",
+        "offense/2024/BUF",
+        "offense/2024/CAR",
+        "offense/2024/CHI",
+        "offense/2024/CIN",
+        "offense/2024/CLE",
+        "offense/2024/DAL",
+        "offense/2024/DEN",
+        "offense/2024/DET",
+        "offense/2024/GB",
+        "offense/2024/HOU",
+        "offense/2024/IND",
+        "offense/2024/JAX",
+        "offense/2024/KC",
+        "offense/2024/LA",
+        "offense/2024/LAC",
+        "offense/2024/LV",
+        "offense/2024/MIA",
+        "offense/2024/MIN",
+        "offense/2024/NE",
+        "offense/2024/NO",
+        "offense/2024/NYG",
+        "offense/2024/NYJ",
+        "offense/2024/PHI",
+        "offense/2024/PIT",
+        "offense/2024/SEA",
+        "offense/2024/SF",
+        "offense/2024/TB",
+        "offense/2024/TEN",
+        "offense/2024/WAS",
+        "offense/2025/ARI",
+        "offense/2025/ATL",
+        "offense/2025/BAL",
+        "offense/2025/BUF",
+        "offense/2025/CAR",
+        "offense/2025/CHI",
+        "offense/2025/CIN",
+        "offense/2025/CLE",
+        "offense/2025/DAL",
+        "offense/2025/DEN",
+        "offense/2025/DET",
+        "offense/2025/GB",
+        "offense/2025/HOU",
+        "offense/2025/IND",
+        "offense/2025/JAX",
+        "offense/2025/KC",
+        "offense/2025/LA",
+        "offense/2025/LAC",
+        "offense/2025/LV",
+        "offense/2025/MIA",
+        "offense/2025/MIN",
+        "offense/2025/NE",
+        "offense/2025/NO",
+        "offense/2025/NYG",
+        "offense/2025/NYJ",
+        "offense/2025/PHI",
+        "offense/2025/PIT",
+        "offense/2025/SEA",
+        "offense/2025/SF",
+        "offense/2025/TB",
+        "offense/2025/TEN",
+        "offense/2025/WAS",
+        "offense/2026/ARI",
+        "offense/2026/ATL",
+        "offense/2026/BAL",
+        "offense/2026/BUF",
+        "offense/2026/CAR",
+        "offense/2026/CHI",
+        "offense/2026/CIN",
+        "offense/2026/CLE",
+        "offense/2026/DAL",
+        "offense/2026/DEN",
+        "offense/2026/DET",
+        "offense/2026/GB",
+        "offense/2026/HOU",
+        "offense/2026/IND",
+        "offense/2026/JAX",
+        "offense/2026/KC",
+        "offense/2026/LA",
+        "offense/2026/LAC",
+        "offense/2026/LV",
+        "offense/2026/MIA",
+        "offense/2026/MIN",
+        "offense/2026/NE",
+        "offense/2026/NO",
+        "offense/2026/NYG",
+        "offense/2026/NYJ",
+        "offense/2026/PHI",
+        "offense/2026/PIT",
+        "offense/2026/SEA",
+        "offense/2026/SF",
+        "offense/2026/TB",
+        "offense/2026/TEN",
+        "offense/2026/WAS"
+      ],
+      "contrasts": 211,
+      "entropy": [
+        2026120201,
+        0,
+        1,
+        0
+      ],
+      "error": "positive finite mass-pilot integral required",
+      "execution_plan_sha256": "ff7eee624c688c488a4480c702e5197e44e804a532074978902540e427610222",
+      "fit_trace": {
+        "attempts": [
+          {
+            "calls": 120,
+            "gradient_max": 0.0,
+            "iterations": 3,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507235063698678,
+              6.456292374196726,
+              6.371442349926884
+            ],
+            "start": [
+              5.5072348883063516,
+              6.456295619091447,
+              6.371458574400489
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 300,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 21,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              5.5072820607754105,
+              6.456421129954163,
+              6.370988026518192
+            ],
+            "start": [
+              5.339712349553767,
+              6.110968587330961,
+              17.597724891038784
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 384,
+            "error": "start target-call budget exhausted",
+            "start": [
+              5.978825957139065,
+              6.381379737844719,
+              8.628039593383287
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 72,
+            "gradient_max": 0.0,
+            "iterations": 12,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507494259323136,
+              6.456805452217902,
+              6.371401161418023
+            ],
+            "start": [
+              5.709685907942771,
+              9.351612608446299,
+              6.921747980351515
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 176,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 12,
+            "message": "ABNORMAL: ",
+            "point": [
+              5.507335585407611,
+              6.455898429600815,
+              6.370785769904564
+            ],
+            "start": [
+              5.1160153001076925,
+              7.558102848783287,
+              7.546769567850699
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 376,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 18,
+            "message": "ABNORMAL: ",
+            "point": [
+              5.507267461497704,
+              6.456129148690437,
+              6.371305416504949
+            ],
+            "start": [
+              5.16839701376754,
+              19.03506140196896,
+              6.1127206268943794
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 208,
+            "gradient_max": 0.0,
+            "iterations": 15,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507216280019127,
+              6.456372171772796,
+              6.371179828870936
+            ],
+            "start": [
+              5.639649537472768,
+              7.838874042968373,
+              10.680657238159666
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 124,
+            "gradient_max": 0.0,
+            "iterations": 16,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507612295650776,
+              6.456369149458215,
+              6.371771188687527
+            ],
+            "start": [
+              6.321582708185144,
+              7.163869165395946,
+              13.61105926751975
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 272,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 19,
+            "message": "ABNORMAL: ",
+            "point": [
+              5.507294573017077,
+              6.456414707503247,
+              6.371637177382549
+            ],
+            "start": [
+              5.527116421084807,
+              11.333616416142876,
+              7.413677102276498
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 348,
+            "gradient_max": 0.0,
+            "iterations": 23,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.5072658477158605,
+              6.456324228312533,
+              6.371146674832801
+            ],
+            "start": [
+              4.928710718669466,
+              7.2765333268696155,
+              11.949954921744734
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 224,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 14,
+            "message": "ABNORMAL: ",
+            "point": [
+              5.5073020049365855,
+              6.45620138855446,
+              6.370689032704112
+            ],
+            "start": [
+              5.932631415954613,
+              8.793011165839097,
+              14.640154068016638
+            ],
+            "success": false,
+            "usable": false
+          },
+          {
+            "calls": 184,
+            "gradient_max": 0.0,
+            "iterations": 20,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507261740219534,
+              6.456324771742672,
+              6.371646789438497
+            ],
+            "start": [
+              5.292439031359715,
+              12.189040129462686,
+              5.287067189317488
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 228,
+            "gradient_max": 0.005820766126722278,
+            "iterations": 9,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "point": [
+              5.507084374228574,
+              6.4561043943800405,
+              6.371743078118819
+            ],
+            "start": [
+              5.507072628015711,
+              13.42129108637078,
+              13.013835537927477
+            ],
+            "success": true,
+            "usable": false
+          },
+          {
+            "calls": 200,
+            "gradient_max": 0.0,
+            "iterations": 18,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507340381200001,
+              6.456108166780313,
+              6.370585658894704
+            ],
+            "start": [
+              5.431486366366475,
+              5.198850384328395,
+              12.201079051172474
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 88,
+            "gradient_max": 0.0,
+            "iterations": 16,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507153496884784,
+              6.456548854093023,
+              6.371410459432888
+            ],
+            "start": [
+              6.665652050307024,
+              6.88527702945398,
+              11.721377265151311
+            ],
+            "success": true,
+            "usable": true
+          },
+          {
+            "calls": 216,
+            "gradient_max": 0.0,
+            "iterations": 19,
+            "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+            "point": [
+              5.507314617125083,
+              6.456097637482296,
+              6.371117532701473
+            ],
+            "start": [
+              5.051778734664815,
+              9.123955065131714,
+              12.620201718410634
+            ],
+            "success": true,
+            "usable": true
+          }
+        ],
+        "curvature": [
+          {
+            "clipped": 0,
+            "eigenvalues": [
+              3.625280266183508,
+              8.032078847214446,
+              18.374767119583726
+            ]
+          }
+        ],
+        "discovered_modes": [
+          [
+            5.507235063698678,
+            6.456292374196726,
+            6.371442349926884
+          ]
+        ],
+        "search_entropy": [
+          2026120201,
+          0,
+          1,
+          0,
+          10
+        ],
+        "search_points_sha256": "60bf3c145671a19f4ca9fa5d51811aa6ceeeed4e44b42fca1cfa1d6a46b5f920",
+        "search_responses_sha256": "4f5ea25052a79bcace7360919d43d016f405c9e98ea93cada2a25bd62809ac5a",
+        "selected_indices": [
+          474,
+          1018,
+          442,
+          154,
+          794,
+          698,
+          132,
+          570,
+          106,
+          250,
+          986,
+          602,
+          165,
+          996,
+          922
+        ]
+      },
+      "initial_sampling_sha256": "fb034523263dab889d9076e8f6983343eb963afa3afcc1dfd4f664159011796a",
+      "name": "real_team",
+      "numerical_valid": false,
+      "primary_qmc_valid": true,
+      "ranking_ready": false,
+      "response_sha256": "fa0228572134bf9399f7481c7d23fa1ab2e6680923a726c7413df34e604b050f",
+      "shifts": [
+        0.0
+      ],
+      "status": "failed",
+      "target_evaluations": {
+        "coarse": 8523,
+        "fine": 0
+      },
+      "work": {
+        "counts": {
+          "hessian_0": 19,
+          "mass_pilot": 4096,
+          "mode_heights": 1,
+          "optimizer_0": 120,
+          "optimizer_1": 300,
+          "optimizer_10": 224,
+          "optimizer_11": 184,
+          "optimizer_12": 228,
+          "optimizer_13": 200,
+          "optimizer_14": 88,
+          "optimizer_15": 216,
+          "optimizer_2": 384,
+          "optimizer_3": 72,
+          "optimizer_4": 176,
+          "optimizer_5": 376,
+          "optimizer_6": 208,
+          "optimizer_7": 124,
+          "optimizer_8": 272,
+          "optimizer_9": 348,
+          "search_center": 1,
+          "search_cloud": 1024
+        },
+        "total": 8661
+      }
+    }
+  },
+  "manifest": {
+    "adapter_sha256": "71aa334f1cca8297223f9b321fa94bfd67ef16bebad1298a058fe2d257c66fe9",
+    "archived_agreement_passed": false,
+    "calibration_completed": false,
+    "code_revision": "80d169627fdd19ae016e139b1c91d70e47e2b930",
+    "decisions": {
+      "continuous_hierarchy_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "continuous_prior_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "fixed_year_changes_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "real_evolving": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "real_team": {
+        "numerical_valid": false,
+        "status": "failed"
+      }
+    },
+    "environment": {
+      "linear_algebra_build": {
+        "numpy": {
+          "blas": {
+            "detection method": "system",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          },
+          "lapack": {
+            "detection method": "system",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          }
+        },
+        "scipy": {
+          "blas": {
+            "detection method": "extraframeworks",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "Accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          },
+          "lapack": {
+            "detection method": "extraframeworks",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "Accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          },
+          "pybind11": {
+            "detection method": "config-tool",
+            "include directory": "unknown",
+            "name": "pybind11",
+            "version": "2.13.6"
+          }
+        }
+      },
+      "machine": "arm64",
+      "numpy": "2.2.6",
+      "python": "3.13.2",
+      "scipy": "1.15.3",
+      "system": "Darwin"
+    },
+    "evidence_cutoff": "2026-11-08T02:47:32.067979+00:00",
+    "experiment": "archived-powered-reference-v1",
+    "kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+    "model_plan": {
+      "diagnostic_trial_cap": 8,
+      "failure_policy": "retain_failed_trials_no_calibration_pass",
+      "future_test": {
+        "fitting_update_allowed": false,
+        "season": 2026,
+        "weeks": [
+          10
+        ]
+      },
+      "hessian_step": 0.02,
+      "log_precision_mean": 5.991464547107982,
+      "log_precision_sd": 3.0,
+      "maximum_standardized_endpoint_difference": 0.02,
+      "maximum_standardized_mean_difference": 0.01,
+      "minimum_effective_samples": 128.0,
+      "numerical_proposal": "stratified_student_t5_v1",
+      "optimizer_bound_prior_sds": 8.0,
+      "optimizer_max_iterations": 100,
+      "optimizer_start_offsets": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "parent_report": "2e6708b65c30b2da606859aa14726228238082d887d05d76ed870606ef7180e6",
+      "plan_version": 1,
+      "proposal_covariance_eigen_bounds": [
+        1e-06,
+        36.0
+      ],
+      "proposal_covariance_multiplier": 1.5,
+      "proposal_prior_mass": 0.1,
+      "qb_prior_mean_shifts": [
+        -1.3862943611198906,
+        1.3862943611198906
+      ],
+      "quantile_iterations": 40,
+      "scramble_seeds": [
+        2026110901,
+        2026110902
+      ],
+      "simulation_replicates": 64,
+      "simulation_scenarios": [
+        "continuous_prior",
+        "continuous_hierarchy",
+        "fixed_year_changes"
+      ],
+      "simulation_seed": 20261109,
+      "sobol_powers": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "variants": [
+        "evolving",
+        "team"
+      ]
+    },
+    "nfl_data_used": true,
+    "objects": {
+      "continuous_hierarchy_0": "ae23e1d4a89d0914b57e8a6ca22815c7256bc058a6621e9636f46725a99bed05",
+      "continuous_prior_0": "628165044b791b34b85f2da108d614e6b7ec5f6354314b94fe98b78d36f0cc52",
+      "fixed_year_changes_0": "1c3199fa3038920dfb65d1562608a1884d5fab70f90661304fdd8adfcfd9ed2e",
+      "real_evolving": "dc1e69a27def71a691f7e8ea8389259048d78eb0107b33689b0debcdd3266032",
+      "real_team": "9a4f709bc0fff97cf56fdbf59c6d0f7f2313028111246a9035adbd54b553ae44"
+    },
+    "plan": {
+      "allocation_functionals": "all_primary_prior_means_and_endpoints",
+      "archive_parent_plan": "config/coarse-control-v4.json",
+      "archive_parent_plan_sha256": "f267cfe3b774c42b29270f2861bf9fcaf25152ef1ee49efd06c2041cd31bab8b",
+      "base_seed": 2026120201,
+      "calibration_completed": false,
+      "candidate_plan": "config/repaired-work-preflight-v1.json",
+      "candidate_plan_sha256": "147381d441a9c6ca32746a016b00fc008fab9b07772142327bf4c34b0bd5aac9",
+      "cases": [
+        "real_evolving",
+        "real_team",
+        "continuous_prior_0",
+        "continuous_hierarchy_0",
+        "fixed_year_changes_0"
+      ],
+      "decision_functionals": "all_contrasts_and_prior_settings_in_one_simultaneous_family_per_case",
+      "endpoint_anchors": "two_largest_opportunity_first_unit_qbs_or_largest_2026_offense_and_defense_columns",
+      "experiment": "archived-powered-reference-v1",
+      "failure_policy": "retain_all_five_no_retry_no_topup_no_model_change",
+      "future_test": {
+        "fitting_update_allowed": false,
+        "season": 2026,
+        "weeks": [
+          10
+        ]
+      },
+      "known_kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+      "known_producer": "c221224e48deb71a8fe780c816c8ca0a575f1131",
+      "known_receipt": "docs/audits/2026-11-30-powered-reference.json",
+      "known_receipt_sha256": "b307350cec0c97489a77245b074583e96b4e17b35d2830f90d629e134ce3cce9",
+      "known_report": "e89459aebe613cd1e803a41ba3a7d737d30160a89968d14fb6d18a8d2570b5ed",
+      "known_store": "data/derived/powered-reference-validation",
+      "maximum_aggregate_case_seconds": 36000,
+      "maximum_seconds_per_case": 7200,
+      "maximum_target_evaluations": 160000,
+      "plan_version": 1,
+      "ranking_ready": false,
+      "reference_endpoint_cdf_tolerance": 0.001,
+      "reference_mean_tolerance_sd": 0.01,
+      "scope": "consumed_archived_numerical_comparison_not_player_calibration",
+      "workers": 2
+    },
+    "plan_sha256": "3b695aaf4943a6e2b083b1f00ab321273f16c086893a4ea8c3f31d6bdb0bbb35",
+    "primary_objects": {
+      "models": "d5179596e957d1a7b2bc1d7c17cdee953f46b4cf2297bfdabe426c9096e89a21",
+      "predictions": "0c8c27b6d1001db0d881635d05989fe551730daadf76ba416be84492824d4a13"
+    },
+    "primary_report": "00e774dff2fedec35cb7d3326e0df34c76bf57e892eb31979ad138f88774d761",
+    "proof": {
+      "independent_trials_added": 0,
+      "known_report": "e89459aebe613cd1e803a41ba3a7d737d30160a89968d14fb6d18a8d2570b5ed",
+      "known_source": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+      "prior_full_semantic_analysis_sha256": "af45f556548b3e78bc2b2488232b7dc4abc60b82c0b3c250c8a353d25c2773f6",
+      "receipt_sha256": "b307350cec0c97489a77245b074583e96b4e17b35d2830f90d629e134ce3cce9",
+      "verification": "exact_pinned_inventory_hashes_and_recomputed_decisions"
+    },
+    "ranking_ready": false,
+    "season": {
+      "benchmark_audit": {
+        "benchmark_ready": true,
+        "blocked_reasons": [],
+        "candidate_players": 57,
+        "first_unit_zero_opportunity_players": [],
+        "observed_players": 57
+      },
+      "benchmark_weights": {
+        "equal_player": {
+          "00-0023459": 0.017543859649122806,
+          "00-0026498": 0.017543859649122806,
+          "00-0027973": 0.017543859649122806,
+          "00-0028986": 0.017543859649122806,
+          "00-0029604": 0.017543859649122806,
+          "00-0030565": 0.017543859649122806,
+          "00-0031503": 0.017543859649122806,
+          "00-0032268": 0.017543859649122806,
+          "00-0032950": 0.017543859649122806,
+          "00-0033077": 0.017543859649122806,
+          "00-0033106": 0.017543859649122806,
+          "00-0033119": 0.017543859649122806,
+          "00-0033537": 0.017543859649122806,
+          "00-0033662": 0.017543859649122806,
+          "00-0033873": 0.017543859649122806,
+          "00-0034771": 0.017543859649122806,
+          "00-0034796": 0.017543859649122806,
+          "00-0034855": 0.017543859649122806,
+          "00-0034857": 0.017543859649122806,
+          "00-0034869": 0.017543859649122806,
+          "00-0035228": 0.017543859649122806,
+          "00-0035289": 0.017543859649122806,
+          "00-0035704": 0.017543859649122806,
+          "00-0035710": 0.017543859649122806,
+          "00-0035993": 0.017543859649122806,
+          "00-0036212": 0.017543859649122806,
+          "00-0036264": 0.017543859649122806,
+          "00-0036355": 0.017543859649122806,
+          "00-0036389": 0.017543859649122806,
+          "00-0036442": 0.017543859649122806,
+          "00-0036971": 0.017543859649122806,
+          "00-0037834": 0.017543859649122806,
+          "00-0038102": 0.017543859649122806,
+          "00-0038128": 0.017543859649122806,
+          "00-0038400": 0.017543859649122806,
+          "00-0038416": 0.017543859649122806,
+          "00-0038476": 0.017543859649122806,
+          "00-0039107": 0.017543859649122806,
+          "00-0039150": 0.017543859649122806,
+          "00-0039163": 0.017543859649122806,
+          "00-0039164": 0.017543859649122806,
+          "00-0039732": 0.017543859649122806,
+          "00-0039851": 0.017543859649122806,
+          "00-0039910": 0.017543859649122806,
+          "00-0039917": 0.017543859649122806,
+          "00-0039918": 0.017543859649122806,
+          "00-0039923": 0.017543859649122806,
+          "00-0040234": 0.017543859649122806,
+          "00-0040668": 0.017543859649122806,
+          "00-0040676": 0.017543859649122806,
+          "00-0040691": 0.017543859649122806,
+          "00-0040743": 0.017543859649122806,
+          "00-0040981": 0.017543859649122806,
+          "00-0041117": 0.017543859649122806,
+          "00-0041194": 0.017543859649122806,
+          "00-0041251": 0.017543859649122806,
+          "00-0041562": 0.017543859649122806
+        },
+        "first_unit": {
+          "00-0023459": 0.03125,
+          "00-0026498": 0.03125,
+          "00-0029604": 0.03125,
+          "00-0030565": 0.03125,
+          "00-0031503": 0.017857142857142856,
+          "00-0033077": 0.03125,
+          "00-0033106": 0.03125,
+          "00-0033119": 0.03125,
+          "00-0033537": 0.03125,
+          "00-0033873": 0.03125,
+          "00-0034796": 0.027777777777777776,
+          "00-0034855": 0.03125,
+          "00-0034857": 0.03125,
+          "00-0034869": 0.03125,
+          "00-0035228": 0.03125,
+          "00-0035710": 0.03125,
+          "00-0036212": 0.00390625,
+          "00-0036264": 0.03125,
+          "00-0036355": 0.03125,
+          "00-0036389": 0.01953125,
+          "00-0036442": 0.03125,
+          "00-0036971": 0.03125,
+          "00-0037834": 0.03125,
+          "00-0038128": 0.03125,
+          "00-0038400": 0.01171875,
+          "00-0039150": 0.03125,
+          "00-0039163": 0.03125,
+          "00-0039732": 0.03125,
+          "00-0039851": 0.03125,
+          "00-0039910": 0.03125,
+          "00-0039917": 0.02734375,
+          "00-0039918": 0.03125,
+          "00-0039923": 0.004464285714285714,
+          "00-0040676": 0.03125,
+          "00-0040691": 0.008928571428571428,
+          "00-0040743": 0.03125,
+          "00-0040981": 0.003472222222222222
+        },
+        "opportunity_weighted": {
+          "00-0023459": 0.0345709204090707,
+          "00-0026498": 0.035126722987994664,
+          "00-0027973": 0.00011116051578479324,
+          "00-0028986": 0.0063361493997332145,
+          "00-0029604": 0.0329035126722988,
+          "00-0030565": 0.03023566029346376,
+          "00-0031503": 0.019786571809693197,
+          "00-0032268": 0.0063361493997332145,
+          "00-0032950": 0.005224544241885282,
+          "00-0033077": 0.036571809693196976,
+          "00-0033106": 0.02990217874610938,
+          "00-0033119": 0.03679413072476656,
+          "00-0033537": 0.034015117830146734,
+          "00-0033662": 0.005113383726100489,
+          "00-0033873": 0.028234771009337484,
+          "00-0034771": 0.00022232103156958648,
+          "00-0034796": 0.012449977767896843,
+          "00-0034855": 0.014895509115162294,
+          "00-0034857": 0.026345042240995997,
+          "00-0034869": 0.026122721209426412,
+          "00-0035228": 0.020453534904401955,
+          "00-0035289": 0.002334370831480658,
+          "00-0035704": 0.005669186305024455,
+          "00-0035710": 0.033236994219653176,
+          "00-0035993": 0.014450867052023121,
+          "00-0036212": 0.0003334815473543797,
+          "00-0036264": 0.03634948866162739,
+          "00-0036355": 0.028345931525122277,
+          "00-0036389": 0.01989773232547799,
+          "00-0036442": 0.032125389061805246,
+          "00-0036971": 0.027234326367274343,
+          "00-0037834": 0.02567807914628724,
+          "00-0038102": 0.0007781236104935527,
+          "00-0038128": 0.02501111605157848,
+          "00-0038400": 0.014339706536238329,
+          "00-0038416": 0.007781236104935527,
+          "00-0038476": 0.0006669630947087594,
+          "00-0039107": 0.00044464206313917296,
+          "00-0039150": 0.0329035126722988,
+          "00-0039163": 0.029568697198755003,
+          "00-0039164": 0.00044464206313917296,
+          "00-0039732": 0.029791018230324588,
+          "00-0039851": 0.030569141840818142,
+          "00-0039910": 0.01956425077812361,
+          "00-0039917": 0.020120053357047578,
+          "00-0039918": 0.020675855935971543,
+          "00-0039923": 0.0054468652734548685,
+          "00-0040234": 0.0003334815473543797,
+          "00-0040668": 0.0003334815473543797,
+          "00-0040676": 0.030902623388172522,
+          "00-0040691": 0.004224099599822144,
+          "00-0040743": 0.0329035126722988,
+          "00-0040981": 0.0050022232103156955,
+          "00-0041117": 0.004001778568252557,
+          "00-0041194": 0.002112049799911072,
+          "00-0041251": 0.01367274344152957,
+          "00-0041562": 0.0010004446420631393
+        }
+      },
+      "games": 122,
+      "historical_opportunities_in_scoring_total": 0,
+      "negative_player_estimates": 38,
+      "players": 57,
+      "plays": 8996,
+      "qualification_denominators_complete": 23,
+      "ranking_ready": false,
+      "season": 2026
+    },
+    "source_provenance": {
+      "defense": {
+        "attribution": "FTN Data via nflverse; PBP and schedules via nflverse",
+        "cutoff": "2026-10-22T00:14:02.583978+00:00",
+        "derived_participation_license": "CC-BY-SA-4.0",
+        "historical_availability": "retrospectively_retrieved_postseason_participation",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+        "source_receipts": {
+          "participation": "bf73e29f9d74265943a9baabb25db9e33efe601fb3f36d0be04017cebe72e3dd",
+          "pbp": "916108b2e4268a0b4c30bb9b4276248c975e58272d20a520b2d85604428b96f7",
+          "schedules": "dbd0b44edb05ad2f64496059f9b394a934afc952ffb2cc549473f5325b9f672b"
+        }
+      },
+      "depth_charts": "30dffcecbebac4561482ec51b05b68f929cf343f4757f3110b40871d461ca040",
+      "seasons": {
+        "2024": {
+          "game_cohort_cutoff": "2026-11-08T02:47:26.367479+00:00",
+          "offensive": "ec01a8b923a756585025fbe3f7080eeb61c7a42dd6377e40781bae58afb9201d",
+          "roster_audit": {
+            "actor_issue_counts": {
+              "conflicting_secondary_identity": 9,
+              "primary_position_unreviewed": 26
+            },
+            "actor_role_counts": {
+              "P": 9,
+              "QB": 646,
+              "RB": 1409,
+              "TE": 1088,
+              "WR": 2117
+            },
+            "actor_rows_with_resolved_role": 5269,
+            "all_player_game_issue_counts": {
+              "conflicting_secondary_identity": 64,
+              "primary_position_unreviewed": 29020
+            },
+            "completed_team_games": 544,
+            "observed_offensive_player_games": 5304,
+            "observed_offensive_players": 597,
+            "player_game_rows": 44466,
+            "player_games_without_observed_offensive_participation": 39162,
+            "team_games_with_retrospective_roster_retrieval": 544,
+            "team_games_with_roster_retrieved_before_kickoff": 0,
+            "team_games_without_roster_rows": 0,
+            "weekly_observations": 46579
+          },
+          "roster_integrity_policy": "retrospective-2024-weekly-roster-local-hash-v1",
+          "roster_retrieval": {
+            "after": "2026-11-08T02:43:36.729160+00:00",
+            "before": "2026-11-08T02:43:36.136466+00:00",
+            "data": "2026-11-08T02:43:36.533455+00:00",
+            "license": "2026-11-08T02:43:37.349842+00:00"
+          },
+          "source_attribution": {
+            "pbp": {
+              "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            },
+            "schedules": {
+              "attribution": "Lee Sharpe (nfldata) via nflverse",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            },
+            "weekly_rosters": {
+              "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            }
+          },
+          "source_receipts": {
+            "pbp": "114f88bc9bf7c5990eb2fb1b885a2bbf230b54f66adbe0e509381379dc07b97d",
+            "schedules": "19dfe7aefa63c1b36628fa61b663cf896f930178c04da3b4c92d07e4ce84c492"
+          },
+          "weekly_rosters": "d284c552293c1bc76a89d5ad69b3f7c828026f469f04cae6c481dea461d4f426"
+        },
+        "2025": {
+          "game_cohort_cutoff": "2026-10-22T00:14:02.583978+00:00",
+          "offensive": "97363672ae959a88782a4fd459e5711eabfd1cccdcf9a83dae11047579b5e293",
+          "roster_audit": {
+            "actor_issue_counts": {
+              "primary_position_unreviewed": 24
+            },
+            "actor_role_counts": {
+              "K": 1,
+              "P": 6,
+              "QB": 652,
+              "RB": 1410,
+              "TE": 1123,
+              "WR": 2131
+            },
+            "actor_rows_with_resolved_role": 5323,
+            "all_player_game_issue_counts": {
+              "primary_position_unreviewed": 29102
+            },
+            "completed_team_games": 544,
+            "observed_offensive_player_games": 5347,
+            "observed_offensive_players": 601,
+            "player_game_rows": 44669,
+            "player_games_without_observed_offensive_participation": 39322,
+            "team_games_with_retrospective_roster_retrieval": 544,
+            "team_games_with_roster_retrieved_before_kickoff": 0,
+            "team_games_without_roster_rows": 0,
+            "weekly_observations": 46849
+          },
+          "roster_integrity_policy": "upstream-sha256-source-receipt-v1",
+          "roster_retrieval": {
+            "data": "2026-10-26T20:49:45.882775+00:00",
+            "license": "2026-10-26T20:49:46.970669+00:00",
+            "metadata": "2026-10-26T20:49:45.668629+00:00"
+          },
+          "source_attribution": {
+            "pbp": {
+              "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            },
+            "schedules": {
+              "attribution": "Lee Sharpe (nfldata) via nflverse",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            },
+            "weekly_rosters": {
+              "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            }
+          },
+          "source_receipts": {
+            "pbp": "916108b2e4268a0b4c30bb9b4276248c975e58272d20a520b2d85604428b96f7",
+            "schedules": "dbd0b44edb05ad2f64496059f9b394a934afc952ffb2cc549473f5325b9f672b"
+          },
+          "weekly_rosters": "6d3845dabb7e41a567115c47c2648b2ca4f4145fb970935aa3a35ed0fa9d9835"
+        },
+        "2026": {
+          "game_cohort_cutoff": "2026-11-08T01:41:17.891273+00:00",
+          "offensive": "7deaba0748cafefb7f74aab5e64f72758f1623287e958e4e2d00a764a6bba608",
+          "roster_audit": {
+            "actor_issue_counts": {
+              "primary_position_unreviewed": 5
+            },
+            "actor_role_counts": {
+              "P": 4,
+              "QB": 272,
+              "RB": 622,
+              "TE": 519,
+              "WR": 947
+            },
+            "actor_rows_with_resolved_role": 2364,
+            "all_player_game_issue_counts": {
+              "primary_position_unreviewed": 12968
+            },
+            "completed_team_games": 244,
+            "observed_offensive_player_games": 2369,
+            "observed_offensive_players": 504,
+            "player_game_rows": 20021,
+            "player_games_without_observed_offensive_participation": 17652,
+            "team_games_with_retrospective_roster_retrieval": 244,
+            "team_games_with_roster_retrieved_before_kickoff": 0,
+            "team_games_without_roster_rows": 0,
+            "weekly_observations": 22285
+          },
+          "roster_integrity_policy": "upstream-sha256-source-receipt-v1",
+          "roster_retrieval": {
+            "data": "2026-11-08T02:43:38.393326+00:00",
+            "license": "2026-11-08T02:43:38.669743+00:00",
+            "metadata": "2026-11-08T02:43:38.053864+00:00"
+          },
+          "source_attribution": {
+            "pbp": {
+              "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            },
+            "schedules": {
+              "attribution": "Lee Sharpe (nfldata) via nflverse",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            },
+            "weekly_rosters": {
+              "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+              "license_id": "CC-BY-4.0",
+              "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+            }
+          },
+          "source_receipts": {
+            "pbp": "d44259bc0a7eb99c4a25f8f8585fafca3159292a9330d7ae95733ce569488510",
+            "schedules": "efb6387ff638d527066b0104964b39d754c16419ef812d34aeb215c10b043db5"
+          },
+          "weekly_rosters": "3b4dd39a5fb8d1e9b8b7fd8d33b3e961e3100fa69d6ab0a9d0db93fc3ae6b238"
+        }
+      }
+    }
+  },
+  "ranking_ready": false,
+  "replay": {
+    "archived_agreement_passed": false,
+    "calibration_completed": false,
+    "decisions": {
+      "continuous_hierarchy_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "continuous_prior_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "fixed_year_changes_0": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "real_evolving": {
+        "numerical_valid": false,
+        "status": "failed"
+      },
+      "real_team": {
+        "numerical_valid": false,
+        "status": "failed"
+      }
+    },
+    "exact_reconstruction": true,
+    "ranking_ready": false,
+    "report_id": "cdda8d4be7eaaedd69eb83961d90cb2ea771ae727fc1ee98cac2125248b904bf",
+    "timings": {
+      "continuous_hierarchy_0": 89.21740495832637,
+      "continuous_prior_0": 99.35963379219174,
+      "fixed_year_changes_0": 98.11395420785993,
+      "real_evolving": 95.25585387507454,
+      "real_team": 28.89185629133135
+    }
+  },
+  "report_id": "cdda8d4be7eaaedd69eb83961d90cb2ea771ae727fc1ee98cac2125248b904bf",
+  "scope": "all_five_failed_before_functional_agreement; exact offline replay passed"
+}
