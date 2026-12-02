@@ -1,0 +1,59 @@
+{
+  "plan_version": 3,
+  "experiment": "archived-powered-reference-v3",
+  "known_store": "data/derived/powered-reference-validation",
+  "known_report": "e89459aebe613cd1e803a41ba3a7d737d30160a89968d14fb6d18a8d2570b5ed",
+  "known_kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+  "known_producer": "c221224e48deb71a8fe780c816c8ca0a575f1131",
+  "known_receipt": "docs/audits/2026-11-30-powered-reference.json",
+  "known_receipt_sha256": "b307350cec0c97489a77245b074583e96b4e17b35d2830f90d629e134ce3cce9",
+  "candidate_plan": "config/repaired-work-preflight-v1.json",
+  "candidate_plan_sha256": "147381d441a9c6ca32746a016b00fc008fab9b07772142327bf4c34b0bd5aac9",
+  "archive_parent_plan": "config/coarse-control-v4.json",
+  "archive_parent_plan_sha256": "f267cfe3b774c42b29270f2861bf9fcaf25152ef1ee49efd06c2041cd31bab8b",
+  "cases": [
+    "real_evolving",
+    "real_team",
+    "continuous_prior_0",
+    "continuous_hierarchy_0",
+    "fixed_year_changes_0"
+  ],
+  "base_seed": 2026120201,
+  "workers": 2,
+  "maximum_target_evaluations": 160000,
+  "maximum_seconds_per_case": 7200,
+  "maximum_aggregate_case_seconds": 36000,
+  "endpoint_anchors": "two_largest_opportunity_first_unit_qbs_or_largest_2026_offense_and_defense_columns",
+  "allocation_functionals": "all_primary_prior_means_and_endpoints",
+  "decision_functionals": "all_contrasts_and_prior_settings_in_one_simultaneous_family_per_case",
+  "reference_mean_tolerance_sd": 0.01,
+  "reference_endpoint_cdf_tolerance": 0.001,
+  "failure_policy": "retain_all_five_no_retry_no_topup_no_model_change",
+  "scope": "consumed_archived_numerical_comparison_not_player_calibration",
+  "future_test": {
+    "season": 2026,
+    "weeks": [
+      10
+    ],
+    "fitting_update_allowed": false
+  },
+  "calibration_completed": false,
+  "ranking_ready": false,
+  "density_normalization": "subtract_coarse_log_target_at_fixed_initial_mean",
+  "predecessor": {
+    "store": "data/derived/archived-powered-reference",
+    "report_id": "cdda8d4be7eaaedd69eb83961d90cb2ea771ae727fc1ee98cac2125248b904bf",
+    "code_revision": "80d169627fdd19ae016e139b1c91d70e47e2b930",
+    "adapter_sha256": "71aa334f1cca8297223f9b321fa94bfd67ef16bebad1298a058fe2d257c66fe9",
+    "receipt": "docs/audits/2026-12-02-archived-v1.json",
+    "receipt_sha256": "7aa4eadc9ba57b1d904d0130c401fbb54890582fd0f2c9f4e5a14a1298606dad"
+  },
+  "work_accounting": "actual_conditional_solves_plus_observed_log_target_cache_hits",
+  "interrupted_predecessor": {
+    "receipt": "docs/audits/2026-12-02-archived-v2-interrupted.json",
+    "receipt_sha256": "961040dfac8a80d93348b8d2d161c64a6de51c881ac6b1f20298e428e248b74f",
+    "plan_sha256": "a32b4cc6b7be76db1d1d20115aadf112a82baec7664253672be3ea52f61d0ebc",
+    "code_revision": "fb056a6d0a06fad25894ead51e1f33e79e59978b",
+    "adapter_sha256": "62192cce7a0cad551c01395b8e0c58e07475b61351c2798d7a06c5155e892458"
+  }
+}
