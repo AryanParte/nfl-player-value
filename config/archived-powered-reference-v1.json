@@ -1,0 +1,42 @@
+{
+  "plan_version": 1,
+  "experiment": "archived-powered-reference-v1",
+  "known_store": "data/derived/powered-reference-validation",
+  "known_report": "e89459aebe613cd1e803a41ba3a7d737d30160a89968d14fb6d18a8d2570b5ed",
+  "known_kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+  "known_producer": "c221224e48deb71a8fe780c816c8ca0a575f1131",
+  "known_receipt": "docs/audits/2026-11-30-powered-reference.json",
+  "known_receipt_sha256": "b307350cec0c97489a77245b074583e96b4e17b35d2830f90d629e134ce3cce9",
+  "candidate_plan": "config/repaired-work-preflight-v1.json",
+  "candidate_plan_sha256": "147381d441a9c6ca32746a016b00fc008fab9b07772142327bf4c34b0bd5aac9",
+  "archive_parent_plan": "config/coarse-control-v4.json",
+  "archive_parent_plan_sha256": "f267cfe3b774c42b29270f2861bf9fcaf25152ef1ee49efd06c2041cd31bab8b",
+  "cases": [
+    "real_evolving",
+    "real_team",
+    "continuous_prior_0",
+    "continuous_hierarchy_0",
+    "fixed_year_changes_0"
+  ],
+  "base_seed": 2026120201,
+  "workers": 2,
+  "maximum_target_evaluations": 160000,
+  "maximum_seconds_per_case": 7200,
+  "maximum_aggregate_case_seconds": 36000,
+  "endpoint_anchors": "two_largest_opportunity_first_unit_qbs_or_largest_2026_offense_and_defense_columns",
+  "allocation_functionals": "all_primary_prior_means_and_endpoints",
+  "decision_functionals": "all_contrasts_and_prior_settings_in_one_simultaneous_family_per_case",
+  "reference_mean_tolerance_sd": 0.01,
+  "reference_endpoint_cdf_tolerance": 0.001,
+  "failure_policy": "retain_all_five_no_retry_no_topup_no_model_change",
+  "scope": "consumed_archived_numerical_comparison_not_player_calibration",
+  "future_test": {
+    "season": 2026,
+    "weeks": [
+      10
+    ],
+    "fitting_update_allowed": false
+  },
+  "calibration_completed": false,
+  "ranking_ready": false
+}
