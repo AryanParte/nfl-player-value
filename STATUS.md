@@ -7,8 +7,18 @@ The December 2 heartbeat began at 09:58:44 UTC (04:58:44 Eastern), froze design
 reply. Three unverified scripts and its own lease were preserved. The manual
 continuation retains that same ownership and completes the five-case study,
 failure diagnosis and exact reconstruction; the initial interruption is not
-counted as a separate successful unit. The saved automation is active at 10:00 AM
-America/New_York; the early dispatch remains unexplained.
+counted as a separate successful unit.
+
+The subsequent scheduling repair preserves the existing automation and sets it
+ACTIVE at **5:00 AM America/New_York daily**. The prior anchored recurrence
+calculated a nominal 10:00 UTC start despite the requested 10:00 AM Eastern
+label. The app update replaces it with an unanchored local-time recurrence.
+Readback on December 2 verifies the next nominal start as **December 3 at
+5:00 AM EST** and the app wake as 4:59:23 AM EST. The saved prompt and
+[workflow](docs/DAILY_WORKFLOW.md#scheduled-start-and-schedule-verification)
+require an early heartbeat to wait until 5:00 AM before acquiring the lease or
+starting development. This verifies configuration, not future execution.
+The documentation follow-up changes no automation or other repository.
 
 ## Current scoring milestone
 
@@ -135,7 +145,8 @@ durable remote retention. The deployed Explorer closure is retained separately.
 Operational capture reads current NFL evidence, but those data do not enter the
 synthetic study or model tuning, and the sealed scoring holdout is not evaluated.
 No new dependency, service cost, purchase, automation change or other-repository
-edit. The owner subsequently changed development to 10:00 AM America/New_York daily.
+edit. The owner subsequently changed development to 10:00 AM America/New_York
+daily on December 1, then to the current 5:00 AM schedule on December 2.
 
 ## Earlier measured evidence (unchanged archives)
 
@@ -224,7 +235,7 @@ pass. The next independent scheduled refresh is now verified with restoration of
 Pages setup and PRs #18/#19 are no longer blockers.
 Preserve freshness, completion and last-valid-publication safeguards. Weekly
 production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
-10:00 AM America/New_York development automation. No paid service is required.
+5:00 AM America/New_York development automation. No paid service is required.
 
 ## Unfinished release gates
 

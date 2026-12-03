@@ -32,6 +32,12 @@ labeled; targets are not a complete measure of receiving value.
 
 ## Safe daily workflow
 
+The existing development automation is scheduled for **5:00 AM America/New_York
+daily**. If a scheduled heartbeat arrives early, wait until 5:00 AM local time
+before acquiring the lease or starting development, using waits no longer than
+60 seconds. Follow the schedule safeguards in `docs/DAILY_WORKFLOW.md`; preserve
+the automation's identity and leave NFL Opponent Intelligence untouched.
+
 Follow `docs/DAILY_WORKFLOW.md`. Acquire the common-Git-directory run lock before
 mutating the repository; retain its token until completion. A manual turn and a
 scheduled run follow the same lock. Never remove a lock merely because it is old.

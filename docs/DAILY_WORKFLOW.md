@@ -1,8 +1,32 @@
 # Daily development workflow
 
-The canonical repository is [AryanParte/nfl-player-value](https://github.com/AryanParte/nfl-player-value). Its stable local clone is `/Users/aryanparte/Documents/Codex/projects/nfl-player-value`. The separate Codex development heartbeat runs at **10:00 AM America/New_York daily** when the local execution environment is available. The existing NFL Opponent Intelligence project and its automation are independent and must not be changed.
+The canonical repository is [AryanParte/nfl-player-value](https://github.com/AryanParte/nfl-player-value). Its stable local clone is `/Users/aryanparte/Documents/Codex/projects/nfl-player-value`. The separate Codex development heartbeat is scheduled for **5:00 AM America/New_York daily** when the local execution environment is available. The existing NFL Opponent Intelligence project and its automation are independent and must not be changed.
 
 GitHub is the permanent source of truth. A scheduled run reads current repository state and this roadmap rather than assuming yesterday's task remains unfinished. The November 7, 2026 launch target takes priority over optional features. Recurring costs must remain below $100/month, preferably zero; no purchase or paid service may be enabled without explicit user approval.
+
+## Scheduled start and schedule verification
+
+Preserve the existing automation, `daily-nfl-player-value-engineering`. The owner
+set its current 5:00 AM America/New_York schedule on December 2, 2026. Older times
+in dated learning reports, frozen research designs and historical roadmap entries
+describe past settings; they do not override this active schedule.
+
+For a scheduled heartbeat, check the current time in America/New_York. If the app
+wakes it before 5:00 AM, wait until 5:00 AM local time **before acquiring the
+repository lease or starting development**, using waits no longer than 60 seconds.
+This guard is also in the saved automation prompt. An explicitly requested manual
+run may start immediately under the normal lease protocol. The computer and app
+must be available; the schedule and guard do not guarantee exact dispatch or
+successful execution. Report a missed or blocked run honestly.
+
+For an authorized schedule change, use the app's automation update action and
+retain this automation's identity. For an ordinary local-time recurrence, do not
+add `DTSTART` or convert the requested hour to UTC. Verify the app's timezone,
+saved active rule and prompt, and the scheduler's computed next nominal start and
+dispatch in America/New_York. A matching label alone is insufficient. Dispatch
+may differ slightly from the nominal start; preserve the early-start guard.
+Do not create a duplicate automation or change the other project's settings.
+Production refresh has its own independent schedule.
 
 ## Acquire one lease for the entire run
 
@@ -112,7 +136,8 @@ real-release browser checks, remote replay and Pages; retain this last valid sit
 The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
 Explorer deployment is complete; admitted ranking publication is not.
 The owner changed the existing automation to 10:00 AM America/New_York daily on
-December 1. Preserve its identity and that schedule.
+December 1, then to **5:00 AM America/New_York daily** on December 2. Preserve its
+identity and the current 5:00 AM schedule using the safeguards above.
 Use `make check PYTHON=.venv/bin/python`; do not install duplicate dependencies
 because system Python lacks the project's development tools.
 
@@ -156,7 +181,7 @@ claim is not an established estimate. Never fabricate activity.
 
 The deployed weekly ranking refresh must operate independently of this Codex development heartbeat. It consumes completed games, records exact source versions/cutoffs, computes reproducible outputs, and preserves prior weekly snapshots. A delayed development run must not stop publication of already validated production models. The merged Explorer production workflow has separate concurrency, retention and publication controls; its hosted retention/replay and live activation are verified on November 30. A subsequent scheduled refresh succeeds on December 2 (run 46896576991). It does not yet publish CAVAA rankings.
 
-The 10:00 AM development schedule is separated from the existing Opponent Intelligence 8:00 AM schedule. Distinct repositories, environments, caches, and ports prevent accidental cross-project changes. The time difference reduces routine contention, but a long run can still overlap: inspect active work and defer expensive local fitting when the machine is busy. Never alter the other project's schedule or workspace as a workaround.
+The 5:00 AM America/New_York development schedule is separated from the existing Opponent Intelligence 8:00 AM schedule. Distinct repositories, environments, caches, and ports prevent accidental cross-project changes. The time difference reduces routine contention, but a long run can still overlap: inspect active work and defer expensive local fitting when the machine is busy. Never alter the other project's schedule or workspace as a workaround.
 ## Preserve the active task across interruptions
 
 A heartbeat continues the saved development task. After context compaction, retain

@@ -167,7 +167,7 @@ manual runs use the default `false`. Scheduled runs use `false` and fail closed
 until the first retained release exists. The workflow runs Tuesdays and Fridays
 at **16:17 UTC** (11:17 EST / 12:17 EDT), after Monday/Thursday games. GitHub may
 delay scheduled runs; this is not a freshness SLA. It never changes the separate
-10:00 AM America/New_York Codex automation or the other NFL project's workflow.
+5:00 AM America/New_York Codex automation or the other NFL project's workflow.
 
 The GitHub connector available during development cannot upload binary release
 assets, dispatch a new workflow, or configure Pages. The hosted workflow uses
