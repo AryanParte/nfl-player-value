@@ -28,6 +28,8 @@ For each proposal component, consider all its fitted endpoint feature columns.
 Center them with the training weights and multiply by their square roots.
 Greedily select the column with greatest remaining squared norm, projecting it
 out with two-pass modified Gram–Schmidt. Break ties by frozen column order.
+Subtract one fixed training row before computing the weighted mean so exactly
+constant columns remain exact zero in floating-point arithmetic.
 Stop at eight columns or when the maximum residual norm is at most 1e-12 times
 the initial maximum norm. Pad unused slots with exact zero directions. This
 bounded rank-revealing selection uses no evaluation values or known answers.
@@ -65,8 +67,10 @@ correction points, eight allocation pilots of 32 points/component, minimum 32
 allocated points, 160,000 target calls and 180 seconds per construction. No
 additional target evaluations for selecting the basis. Count all work; each
 arm may choose a different allocation using its own independent pilot residuals.
-This compares complete layouts, not isolated coefficients. At most two workers;
-the whole build is bounded by 10,800 wall seconds. Retain every failed or
+This compares complete layouts, not isolated coefficients.
+As in the archived procedure, allocation uses all primary-prior means/endpoints;
+the fitted control pool and simultaneous decision include every prior block.
+At most two workers; the whole build is bounded by 10,800 wall seconds. Retain every failed or
 unattempted construction; do not retry, top up or choose a favorable seed.
 
 ## Decision fixed before results
