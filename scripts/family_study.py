@@ -479,7 +479,7 @@ def build(output, plan, revision, *, progress=lambda _: None):
         code_revision=revision,
         kernel_sha256=kernel_hash(),
         source_sha256=source,
-        environment=environment(),
+        environment=environment({"plan_version": 2}),
         objects=saved,
         summaries=summaries,
         decision=decide(summaries, plan),
@@ -499,7 +499,7 @@ def read_result(output, digest, progress=lambda _: None):
         m["source_sha256"] != source_hash()
         or m["kernel_sha256"] != kernel_hash()
         or m["plan_sha256"] != PLAN_HASH
-        or m["environment"] != environment()
+        or m["environment"] != environment({"plan_version": 2})
         or m["ranking_ready"] is not False
         or m["numerical_certified"] is not False
     ):
