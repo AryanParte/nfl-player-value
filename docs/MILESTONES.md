@@ -1,13 +1,14 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 2;
-the powered known-answer study and its exact reconstruction are complete.
+remain separate. No project completion percentage is justified. Updated December 3;
+the full-family control alternative is rejected despite lower new-family MSE.
+[The results](FAMILY_CONTROL_RESULTS.md) preserve precision and coverage failures.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Resolve the measured coarse-integration precision prerequisite, then player calibration and observational admission |
-| M2: Attribution and uncertainty | Complete five-case source-bound archive; fixed log scale, exact cache accounting and descriptive variance diagnosis | All 18 known-answer gates/exact replay pass; original archive failure reproduces; v3 semantic validation and exact six-file replay pass; two cases meet precision | Three v3 cases fail numerical precision; 192-fit player calibration unfinished | Preregister one independently trained full-family control alternative and fresh known-answer comparison at fixed work |
+| M2: Attribution and uncertainty | Full-family endpoint selection, fixed-work 512-construction comparison and saved-result diagnosis | Earlier 18 known-answer gates/replay pass; complete Dec 3 constructions; all 65 saved files reproduce; full semantic diagnosis and code CI pass | New curved family precision 38/64 fails; coverage regresses on two consumed targets; three archived cases and 192-fit calibration still unresolved | Freeze training-pool capacity/response-fit diagnosis before choosing at most one justified successor; do not advance the rejected layout |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 hosted checks and separate live inspection pass: 178 games / 621 players | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |

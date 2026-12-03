@@ -98,10 +98,15 @@ The old archive gate still rejects
 the new known-answer report. Preserve this rejection and the separate original
 failed/interrupted attempts. The [v3 receipt](audits/2026-12-02-archived-v3.json)
 records the complete rejection and successful replay. Do not duplicate this
-completed execution. Next, preregister one independently trained
-full-family control-layout alternative and fixed-work fresh known-answer comparison
-to address the measured coarse-integral variance. Do not select controls from the
-saved evaluation replicates, top up this study, relax its limits or repeat the
+completed execution. The separately frozen [full-family comparison](FAMILY_CONTROL_RESULTS.md)
+now completes 512 constructions and is rejected: new-family average error falls,
+but curved-family precision is 38/64 and regression coverage worsens. All original objects and the
+final manifest reproduce exactly offline; both semantic traversals pass.
+Do not rerun or top up that study. Next preregister a bounded training-pool
+capacity/response-fit diagnosis to distinguish eight-direction compression loss
+from affine-feature approximation error before selecting a justified successor.
+Do not select controls from the saved evaluation replicates, top up this study,
+relax its limits or repeat the
 unchanged powered study. The 192-fit player calibration and observational review
 remain prerequisites to admission. Do not create a loop of small confirmations.
 Known-answer gates do not guarantee .95 coverage for arbitrary NFL posteriors.
@@ -119,7 +124,9 @@ The owner merged #39 at d013d13; three later local repair/evidence commits were
 preserved and published through [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40),
 based on main 616145c. The owner subsequently merged #40 at `4013bfe` on
 November 30 Eastern and #41 at `e24b0b3` on December 1. The archived consumer is
-in [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42). Normal SSH push works; both preserved
+in owner-merged [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42).
+The owner also merged the 5 AM documentation in #43; the new comparison is
+[PR #44](https://github.com/AryanParte/nfl-player-value/pull/44). Normal SSH push works; both preserved
 repair and new producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
 and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented

@@ -2,6 +2,25 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 3 full-family comparison — candidate rejected
+
+The [frozen design](docs/FAMILY_CONTROL_DESIGN.md) precedes the 512-construction
+study. All constructions complete; the new-family scaled MSE ratio is 0.813, but
+candidate precision is only 38/64 on the new curved family versus 39/64 for the
+comparator. The 90% rule fails; consumed regression geometries also show worse
+MSE and coverage. No scoring or numerical certification follows. A metadata-only repair preserves every original batch; the complete saved report
+then passes semantic checks and exact read-only replay. Hosted code CI passes.
+See [the complete results](docs/FAMILY_CONTROL_RESULTS.md) and
+[learning report](docs/learning/2026-12-03.md).
+
+Next freeze a bounded training-pool capacity/response-fit diagnosis to distinguish
+compression loss from affine-feature approximation error. Use independent fitting
+data; justify at most one successor before fresh evaluation. Do not top up this
+study, repeat unchanged confirmations or adjust intervals to gain a pass.
+The 192-fit calibration, qualification, defense and cross-position admission stay
+on the product backlog. Owner-merged #43 already documents 5:00 AM Eastern;
+today's scheduled run honored that guard. Production refresh remains independent.
+
 ## December 2 archived comparison and numerical-adapter repairs
 
 Schedule follow-up: active workflow documentation now reflects the owner's
@@ -23,8 +42,8 @@ but the numerical allowances are too large. Semantic analysis succeeds; all five
 objects and the manifest reproduce exactly. The separately tested diagnostic
 identifies coarse-integral variance and weak current-control benefit in the failed coordinates, retaining
 the adverse paired plain comparison. Local and hosted software checks pass.
-Next, freeze one full-family control-layout alternative and its fixed-work
-fresh known-answer comparison before testing. No top-up, relaxed gate, player
+That proposed full-family comparison is now complete and rejected in the
+December 3 entry above; do not execute a duplicate study. No top-up, relaxed gate, player
 calibration or admission claim; do not repeat the unchanged powered study.
 
 ## November 30 powered validation and verified Explorer deployment

@@ -8,26 +8,27 @@ not yet constitute an admitted player-value ranking.
 
 ## Current status
 
-The November 29 [repaired-reference confirmation](docs/REPAIRED_WORK_RESULTS.md)
-completes all 2,304 known-answer trials and passes all 18 frozen case screens.
-Nine precision failures remain recorded; three fresh SVD failures recover through
-the verified fallback. Two offline builds reproduce all 54 objects and the
-manifest. Marginal coverage falls as low as 114/128, so these low-powered screens
-do not certify nominal 95% coverage. The original rejected comparison is preserved.
-**No CAVAA module or MVP ranking is admitted.**
+The [December 3 full-family numerical comparison](docs/FAMILY_CONTROL_RESULTS.md)
+completes 512 constructions. Its candidate lowers average error on two new
+families by 18.7%, but fails the frozen precision requirement and worsens coverage
+on consumed regression geometries. **No CAVAA module or MVP ranking is admitted.**
+The numerical prerequisite, player calibration and observational attribution remain
+unresolved; passing software checks do not establish valid player scores.
 
 First-unit/equal-player/opportunity-weighted benchmarks, negative contributions and
 cumulative accounting remain intact for 57 QBs / 122 archived games ending November 7
-evening. Player calibration, participation, defense/comparability and scored history
-remain unfinished. The sealed Week 10 model evaluation is unchanged.
+evening. Participation, defense/comparability and scored history remain unfinished.
+The sealed Week 10 model evaluation has not run.
 
-The owner merged #39 at its original producer. Preserved local repair/evidence
-commits and this new unit are on [PR #40](https://github.com/AryanParte/nfl-player-value/pull/40);
-normal push and producer CI work. Pages now uses GitHub Actions, but two authorized
-bootstrap attempts fail source readiness and publish nothing. The latest reconciles
-177 games and blocks on one newly due game without PBP. See
-[milestones](docs/MILESTONES.md), [learning](docs/learning/2026-11-29.md) and the
-[production runbook](docs/PRODUCTION_REFRESH.md). No automation schedule changed.
+The [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).
+Its independent production workflow passes bootstrap on November 30 and a
+scheduled refresh on December 2, including browser checks, durable release
+retention, downloaded replay and Pages. Unsupported scores remain unavailable.
+Development runs at **5:00 AM America/New_York daily** under the existing lease
+and early-start guard; no automation change is part of the modeling unit.
+See [milestones](docs/MILESTONES.md), [learning](docs/learning/2026-12-03.md),
+[PR #44](https://github.com/AryanParte/nfl-player-value/pull/44) and the
+[production runbook](docs/PRODUCTION_REFRESH.md).
 The summaries below describe historical snapshots, not current source freshness.
 
 Benchmark/qualification contracts, immutable source capture, pregame first-unit
