@@ -119,7 +119,10 @@ class FamilyControlTests(unittest.TestCase):
 
         def rescaled(x, logq):
             y = integrand(x, logq)
-            y[:, 10:] *= 10
+            # Exact binary scaling isolates normalization from input rounding.
+            # Decimal scaling near probability 1 changes a last bit which the
+            # ill-conditioned inverse CDF can legitimately amplify.
+            y[:, 10:] = np.ldexp(y[:, 10:], 3)
             return y
 
         other = fit_family(
@@ -132,11 +135,9 @@ class FamilyControlTests(unittest.TestCase):
             blocks=2,
             arm="full_family",
         )
-        np.testing.assert_allclose(
+        np.testing.assert_array_equal(
             other.record()["family_basis"]["pool_directions"],
             pool["pool_directions"],
-            atol=2e-12,
-            rtol=2e-12,
         )
         for mutate in ("mapping", "selections", "centers"):
             wrong = deepcopy(record)
@@ -189,6 +190,42 @@ class FamilyControlTests(unittest.TestCase):
         np.testing.assert_allclose(fitted.coefficients, expected, atol=2e-8, rtol=2e-8)
         with self.assertRaises(ValueError):
             fit_coefficients(fitted.basis, points, weights, logq, y * np.nan, 1e-6)
+
+    def test_decimal_mass_scaling_with_well_conditioned_probabilities(self):
+        p, settings = policies()
+        q = AnalyticProposal()
+        p["training_nodes"] = 512
+
+        def interior(x, logq, multiplier):
+            y = integrand(x, logq)
+            for start in (0, 10):
+                # A separate synthetic conditional law, bounded away from the
+                # inverse-probit singular endpoints; no production clipping.
+                y[:, start + 4 : start + 10] = (
+                    0.05 * y[:, start, None] + 0.9 * y[:, start + 4 : start + 10]
+                )
+            y[:, 10:] *= multiplier
+            return y
+
+        records = [
+            fit_family(
+                lambda x, q: interior(x, q, multiplier),
+                q,
+                entropy=[8146],
+                plan=p,
+                settings=settings,
+                contrasts=3,
+                blocks=2,
+                arm="full_family",
+            ).record()
+            for multiplier in (1, 10)
+        ]
+        np.testing.assert_allclose(
+            records[0]["family_basis"]["pool_directions"],
+            records[1]["family_basis"]["pool_directions"],
+            atol=2e-12,
+            rtol=2e-12,
+        )
 
     def test_missing_and_malformed_prior_blocks_fail_instead_of_zero_substitution(self):
         p, settings = policies()
