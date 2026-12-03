@@ -1,0 +1,46 @@
+{
+  "experiment": "full-family-control-preflight-v1",
+  "parent_plan": "config/repaired-work-preflight-v1.json",
+  "parent_plan_sha256": "147381d441a9c6ca32746a016b00fc008fab9b07772142327bf4c34b0bd5aac9",
+  "kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+  "base_seed": 2026120301,
+  "arms": ["anchors", "full_family"],
+  "targets": [16, 17, 18, 19],
+  "trials": 64,
+  "workers": 2,
+  "maximum_seconds_total": 10800,
+  "controls_per_component": 8,
+  "selection_relative_norm": 1e-12,
+  "selection": "weighted_centered_two_pass_greedy_residual_norm",
+  "minimum_precision_fraction": 0.9,
+  "joint_undercoverage_alpha": 0.0025,
+  "marginal_undercoverage_alpha": 0.00006097560975609756,
+  "maximum_combined_mse_ratio": 0.9,
+  "maximum_single_mse_ratio": 1.1,
+  "failure_policy": "retain_all_no_retry_no_nfl_access",
+  "ranking_ready": false,
+  "numerical_certified": false,
+  "new_targets": {
+    "18": {
+      "kind": "curved", "curvature": -1.05,
+      "means": [[0.1, -0.2, 0.3, -0.1]],
+      "covariances": [[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]]],
+      "probabilities": [1.0]
+    },
+    "19": {
+      "kind": "mixture", "curvature": 0.0,
+      "means": [[-0.2,0.3,-0.1,0.2],[5,-4,3,4]],
+      "covariances": [[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]],[[0.64,0.16,-0.08,0.12],[0.16,0.53,0.12,-0.11],[-0.08,0.12,0.86,0.225],[0.12,-0.11,0.225,0.68]]],
+      "probabilities": [0.87,0.13]
+    }
+  },
+  "family": {
+    "contrasts": [[1,-0.5,0.25,0.75],[-0.25,1,0.5,-0.75],[0.5,0.25,-1,0.5],[0.75,-0.25,0.5,1],[-1,0.5,0.25,-0.5],[0.25,0.75,-0.5,1],[0.5,-1,0.75,0.25],[-0.5,0.25,1,0.75]],
+    "noise": [0.25,0.45,0.35,0.6,0.3,0.5,0.4,0.55],
+    "shifts": [0.0,-0.6,0.6],
+    "shift_direction": [0.2,-0.15,0.1,0.05],
+    "masses": [1.0,0.7,1.4],
+    "wrong_endpoint_shift": -0.5,
+    "df": 20
+  }
+}
