@@ -1,6 +1,31 @@
 # Project status
 
-Updated December 2, 2026 (America/New_York); repaired archive rejected on precision.
+Updated December 3, 2026 (America/New_York); full-family control alternative rejected.
+
+The [frozen full-family comparison](docs/FAMILY_CONTROL_RESULTS.md) completes all
+512 constructions. The candidate reduces new-family scaled MSE by 18.7%, but its
+new curved family has only 38/64 precision successes (comparator 39/64). The frozen
+90% requirement fails. Regression-target coverage and error worsen, including
+55/64 simultaneous coverage on target 16. No threshold, interval, prior, sample
+budget or admission flag changes. All 64 original objects reproduce byte for byte after a metadata-only repair;
+a subsequent read-only replay reproduces those objects and the final manifest.
+Complete semantic diagnosis and hosted CI for all numerical/diagnostic code pass.
+
+Next, freeze a bounded training-pool capacity/response-fit diagnostic to separate
+loss from eight-direction compression from affine-feature approximation error.
+Do not repeat this rejected comparison or advance it to a powered/archived gate.
+Player calibration, participation and observational attribution remain required;
+all 17 CAVAA modules stay unavailable. See [M1–M6](docs/MILESTONES.md).
+
+The owner merged #42 and the 5 AM workflow documentation in #43. This unit is
+[PR #44](https://github.com/AryanParte/nfl-player-value/pull/44), based on main
+`9f4660e`. The December 3 heartbeat arrived early and waited until 5:00 AM Eastern
+before acquiring the lease at 5:00:50 AM. Readback verifies the existing automation
+is ACTIVE, with next nominal start **December 4 at 5:00 AM Eastern** and planned
+wake at 4:55:31 AM. The existing early-start guard prevents starting development
+before 5 AM. No automation or other-project setting is changed.
+
+## December 2 execution and scheduling history
 
 The December 2 heartbeat began at 09:58:44 UTC (04:58:44 Eastern), froze design
 `7f0eb4c`, and stopped after context compaction with an incorrect schedule-only
@@ -220,12 +245,13 @@ informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Preserve the completed v3 archive, exact replay and all three precision failures.
-Freeze one independently trained full-family control-layout alternative and a
-fixed-work known-answer comparison with fresh
-randomizations before testing it. Current evidence identifies coarse-integration
-variance; it does not justify more fine-correction work or identify one unique
-cause. Keep the player model, all priors/benchmarks and original limits fixed.
+Preserve the completed v3 archive and the rejected December 3 full-family
+comparison, including their exact evidence and adverse results. Next freeze a
+bounded training-pool capacity/response-fit diagnosis to separate eight-direction
+compression loss from affine-feature approximation error. Use independent fitting
+draws, and justify at most one successor before fresh evaluation. The current
+layout does not advance to a powered or archived gate. Keep the player model,
+all priors/benchmarks and original limits fixed.
 Do not top up or rerun the unchanged study, select easier seeds, or silently change
 the estimand. The 192-fit player calibration follows only after its numerical
 prerequisites pass. Defense remains mandatory; deployment does not block scoring.

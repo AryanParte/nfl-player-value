@@ -640,3 +640,23 @@ predictions, thresholds and interval widths do not change. The [results and
 retained attempts](ARCHIVED_POWERED_RESULTS.md) distinguish original failures,
 interruption and the repaired study. Numerical agreement is a prerequisite for
 player calibration; it does not establish causal credit or admit a position.
+
+## December 3 independently trained full-family controls
+
+The [full-family adapter](FAMILY_CONTROL_DESIGN.md) fits auxiliary endpoint
+directions within each prior block using its own normalizing mass. It selects
+up to eight Gaussian-kernel controls per proposal component from their weighted
+training geometry, then fits the same regularized response regression. The
+controls have analytically zero integral even when the sampling component is
+Student-t. Conditional on independent fitting data, selecting among zero-integral
+functions retains that identity. It does not ensure variance reduction or
+calibrated finite-replicate error estimates.
+
+The historical numerical package, player likelihood, priors, CAVAA estimand and
+benchmark definitions stay unchanged. [The bounded comparison](FAMILY_CONTROL_RESULTS.md)
+rejects the proposed layout: average error improves on the new families but
+precision is insufficient, and some regression-case error and coverage worsen.
+Unsupervised feature spread need not align with variance in the normalized
+response family. Distinguishing compression loss from inadequate basis shape is
+a diagnostic hypothesis for a new frozen unit, not permission to tune on these
+consumed results. No position is admitted by this work.

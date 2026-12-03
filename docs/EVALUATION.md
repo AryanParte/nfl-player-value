@@ -768,3 +768,33 @@ substituting them. Closed-form tests protect the algebra and block ordering.
 This posthoc delta-method description is not a new confidence interval, an
 independence test, fresh calibration, or a replacement for the original ratio
 confidence construction. It cannot change any stored decision or admission flag.
+
+## December 3 complete-family control comparison
+
+The [frozen design](FAMILY_CONTROL_DESIGN.md) compares two layouts at the same
+target-evaluation budget: 64 trials on each of four geometries, including two
+new eight-contrast/three-prior families. The full decision contains each block's
+own mass, means and endpoint CDFs. Independent convolution answers, zero-integral
+identities and regression/normalization tests precede evaluation. Every requested
+construction, precision failure and adverse comparison remains in the report.
+
+The [results](FAMILY_CONTROL_RESULTS.md) reject progression. All 512 constructions
+finish; lower new-family MSE (combined ratio .813) cannot override 38/64 precision
+successes on the curved family. Candidate regression-case joint coverage falls
+to 55/64; its family-adjusted nonrejection is not evidence of nominal .95 coverage.
+Neither the candidate's small screen nor the earlier layout's powered results
+certify this different control procedure. No NFL gate or player-calibration
+requirement is relaxed.
+
+The saved-result diagnosis uses the exact frozen discrepancy rule, including the
+larger one-sided radius for asymmetric Fieller sets. It separates point estimates
+outside tolerance, sets wholly outside the tolerance band, and failures caused
+by the numerical allowance. Signed coarse/correction covariance and adverse
+paired-plain comparisons are preserved. Selected worst coordinates are posthoc
+and common to both arms; they cannot select a new estimator or change acceptance.
+
+A post-computation metadata failure is recorded separately from numerical trial
+failures. Recovery permits only two environment-argument fixes and reconstructs
+every original object before publishing a missing manifest. Exact reconstruction
+and semantic verification establish reproducibility, not additional independent
+trials or scientific admission. See the audit for the actual completion evidence.
