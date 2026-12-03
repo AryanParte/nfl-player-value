@@ -2,10 +2,38 @@
 
 import unittest
 
-from scripts.analyze_family_controls import average_variance, coordinate
+from scripts.analyze_family_controls import average_variance, coordinate, precision_reasons
+from scripts.family_study import expected_family
 
 
 class FamilyDiagnosticTests(unittest.TestCase):
+    def test_precision_diagnosis_separates_error_and_uncertain_failure(self):
+        expected, _, _, _, _ = expected_family(2, [1, 0.7])
+        bounds = {k: expected.copy() for k in ("estimate", "low", "high")}
+        bounds["low"][13] -= 0.0001
+        bounds["high"][13] += 0.0012
+        uncertainty = precision_reasons(dict(bounds=bounds), 2, [1, 0.7])
+        self.assertEqual(uncertainty["failed_coordinates"][0]["coordinate"], 13)
+        self.assertEqual(uncertainty["failed_coordinates"][0]["prior_block"], 1)
+        self.assertFalse(uncertainty["any_point_outside"])
+        self.assertFalse(uncertainty["any_interval_wholly_outside"])
+        # The frozen rule adds point discrepancy to the larger one-sided radius;
+        # inspecting only the two endpoints would weaken asymmetric Fieller checks.
+        bounds["estimate"][13] = expected[13] + 0.0004
+        bounds["low"][13] = expected[13] - 0.0005
+        bounds["high"][13] = expected[13] + 0.0005
+        skew = precision_reasons(dict(bounds=bounds), 2, [1, 0.7])
+        self.assertEqual(len(skew["failed_coordinates"]), 1)
+        bounds["estimate"][8] = 0.02
+        bounds["low"][8], bounds["high"][8] = 0.015, 0.025
+        error = precision_reasons(dict(bounds=bounds), 2, [1, 0.7])
+        self.assertEqual(len(error["failed_coordinates"]), 2)
+        self.assertTrue(error["any_point_outside"])
+        self.assertTrue(error["any_interval_wholly_outside"])
+        bounds["low"][8] = 1
+        with self.assertRaisesRegex(ValueError, "reversed"):
+            precision_reasons(dict(bounds=bounds), 2, [1, 0.7])
+
     def test_later_prior_coordinate_uses_its_own_mass(self):
         self.assertEqual(
             coordinate(2, [1, 0.7, 1.4], 14),

@@ -10,6 +10,7 @@ import numpy as np
 
 from nfl_value.ingestion import json_bytes, sha256
 from nfl_value.powered_reference import EvidenceStore, forbid_network
+from nfl_value.replicated_reference import functional_check
 from scripts.diagnose_archived_variance import ratio_variance_parts
 from scripts.family_study import expected_family, read_result
 
@@ -46,6 +47,29 @@ def average_variance(records):
     )
 
 
+def precision_reasons(assessment, contrasts, masses):
+    """Describe frozen-limit failures without replacing the confidence sets."""
+    expected, _, tolerances, columns, _ = expected_family(contrasts, masses)
+    bounds = {k: np.asarray(assessment["bounds"][k], float) for k in ("estimate", "low", "high")}
+    if any(v.shape != expected.shape or not np.isfinite(v).all() for v in bounds.values()):
+        raise ValueError("complete finite declared bounds required for diagnosis")
+    if np.any(bounds["high"] < bounds["low"]):
+        raise ValueError("reversed numerical confidence bounds")
+    truth = expected[columns]
+    _, discrepancy = functional_check({k: v[columns] for k, v in bounds.items()}, truth, tolerances)
+    failed = np.flatnonzero(discrepancy > tolerances)
+    return dict(
+        failed_coordinates=[coordinate(contrasts, masses, int(i)) for i in failed],
+        any_point_outside=bool(np.any(np.abs(bounds["estimate"][columns] - truth) > tolerances)),
+        any_interval_wholly_outside=bool(
+            np.any(
+                (bounds["low"][columns] > truth + tolerances)
+                | (bounds["high"][columns] < truth - tolerances)
+            )
+        ),
+    )
+
+
 def analyze(store, digest):
     manifest, _ = read_result(store, digest)
     p = manifest["plan"]
@@ -65,6 +89,7 @@ def analyze(store, digest):
         for arm in p["arms"]:
             variance = {key: dict(controlled=[], plain=[]) for key in selected}
             selected_blocks, active_counts, work, failures = Counter(), Counter(), [], Counter()
+            precision_counts, failing_coordinates = Counter(), Counter()
             for batch in range(p["trials"] // 8):
                 obj = json.loads(store.read(manifest["objects"][f"{arm}/{target}/{batch}"]))
                 for row in obj["records"]:
@@ -73,6 +98,14 @@ def analyze(store, digest):
                     if row["status"] != "complete":
                         failures[row.get("error", row["status"])] += 1
                         continue
+                    reasons = precision_reasons(row["assessment"], n, masses)
+                    precision_counts["failed_trials"] += bool(reasons["failed_coordinates"])
+                    for key in ("any_point_outside", "any_interval_wholly_outside"):
+                        precision_counts[key] += reasons[key]
+                    failing_coordinates.update(
+                        f"{pos['prior_block']}/{pos['quantity']}/{pos['contrast']}"
+                        for pos in reasons["failed_coordinates"]
+                    )
                     if arm == "full_family":
                         basis = row["fit"]["family_basis"]
                         for component in basis["selections"]:
@@ -93,6 +126,11 @@ def analyze(store, digest):
             arms[arm] = dict(
                 summary=manifest["summaries"][f"{arm}/{target}"],
                 failed_reasons=dict(failures),
+                precision_failure_diagnosis=dict(
+                    **precision_counts,
+                    coordinate_failure_counts=dict(failing_coordinates),
+                    coordinate_key="zero-based prior block / quantity / contrast",
+                ),
                 requested_work_total=sum(work),
                 requested_work_range=[min(work), max(work)] if work else None,
                 selected_prior_block_counts=dict(selected_blocks),
