@@ -1,0 +1,44 @@
+{
+  "experiment": "paired-control-capacity-v1",
+  "family_plan": "config/family-control-preflight-v1.json",
+  "family_plan_sha256": "db718113b8a9422de9007183682de1c11a3640143272810b73deae8b2f46e59e",
+  "family_source_sha256": "dd0bff53d475c2f374b6b9db12a43905296307c3b2926d2b25e1614620477252",
+  "kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+  "base_seed": 2026120401,
+  "targets": [18, 19, 20, 21],
+  "consumed_geometries": [18, 19],
+  "new_geometries": [20, 21],
+  "variants": ["selected8", "full_pool", "response8"],
+  "candidate": "response8",
+  "trials": 32,
+  "workers": 2,
+  "maximum_seconds_per_shared_trial": 600,
+  "maximum_seconds_total": 10800,
+  "controls_per_component": 8,
+  "selection_relative_norm": 1e-12,
+  "response_selection": "polynomial_residualized_greedy_multivariate_least_squares",
+  "polynomial_rank_rule": "max_shape_times_float64_epsilon",
+  "allocation": "selected8_independent_pilot_shared_by_all_variants",
+  "minimum_precision_fraction": 0.9,
+  "joint_undercoverage_alpha": 0.0025,
+  "marginal_undercoverage_alpha": 0.000033333333333333335,
+  "maximum_candidate_combined_mse_ratio": 0.9,
+  "maximum_candidate_single_mse_ratio": 1.1,
+  "failure_policy": "retain_shared_failures_and_partial_fits_no_retry_no_nfl_access",
+  "ranking_ready": false,
+  "numerical_certified": false,
+  "new_targets": {
+    "20": {
+      "kind": "curved", "curvature": 1.2,
+      "means": [[-0.2,0.1,0.15,-0.25]],
+      "covariances": [[[1,0.2,0,0],[0.2,0.85,0.1,0],[0,0.1,1.2,-0.1],[0,0,-0.1,0.9]]],
+      "probabilities": [1.0]
+    },
+    "21": {
+      "kind": "mixture", "curvature": 0.0,
+      "means": [[-0.3,0.2,0.1,-0.15],[4,3,-5,2]],
+      "covariances": [[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]],[[0.64,0.16,-0.08,0.12],[0.16,0.53,0.12,-0.11],[-0.08,0.12,0.86,0.225],[0.12,-0.11,0.225,0.68]]],
+      "probabilities": [0.84,0.16]
+    }
+  }
+}
