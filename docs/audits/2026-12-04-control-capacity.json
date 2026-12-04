@@ -3968,6 +3968,7 @@
   "paired_outcomes": 384,
   "plan_sha256": "f0488c84ef497337433044f0ec8f8eaf93780159ae1751cf34f1583c1a346a28",
   "producer_commit": "84cc327f3835a7a446cbd24836e31be40b23bcee",
+  "pull_request": "https://github.com/AryanParte/nfl-player-value/pull/45",
   "raw_objects": 128,
   "report_id": "e93a81a6bdf66e5d6b5f430e0b9d8008d1c4e39b4373b146b8419beb11a3942b",
   "run_id": "2026-12-04-control-capacity",
@@ -3982,7 +3983,31 @@
     "replay_preflight": true
   },
   "software_checks": {
-    "hosted_ci": "pending PR creation; local success is not hosted CI",
+    "ci_followup": {
+      "change": "Python job timeout 10 -> 15 minutes; all tests retained",
+      "final_head_results": "https://github.com/AryanParte/nfl-player-value/pull/45/checks",
+      "reason": "3.11 passes close to cap; 3.12 and 3.13 cancelled at cap",
+      "scientific_budgets_changed": false
+    },
+    "final_targeted_capacity_tests": {
+      "passed": true,
+      "tests": 11
+    },
+    "hosted_ci": {
+      "conclusion": "cancelled",
+      "dashboard": "success",
+      "head_sha": "79553f43ea1b06d613829548b2d4111b30cf2164",
+      "python_3_11_test_seconds": 566.454,
+      "python_3_11_tests": 626,
+      "python_matrix": {
+        "3.11": "success",
+        "3.12": "cancelled_at_10_minute_job_cap",
+        "3.13": "cancelled_at_10_minute_job_cap"
+      },
+      "results_url": "https://github.com/AryanParte/nfl-player-value/actions/runs/47344725645",
+      "run_id": 47344725645,
+      "status_at_recording": "completed"
+    },
     "make_check": {
       "frontend_contracts": 27,
       "local_python": "3.13",

@@ -89,6 +89,11 @@ Actual target requests range from 148,934 to 149,795, below the unchanged 160,00
 cap. The 128 objects occupy 1,770,490,810 bytes locally, outside Git. No dependency,
 paid service, deployment or automation change is introduced.
 
+Initial hosted CI passes 626 tests on Python 3.11 in 566.454 seconds and passes
+dashboard/Chromium, but 3.12/3.13 reach the ten-minute job limit before completing.
+The Python CI job cap is increased to 15 minutes, retaining all verification.
+This execution allowance is separate from the frozen scientific work budgets.
+
 Report: `e93a81a6bdf66e5d6b5f430e0b9d8008d1c4e39b4373b146b8419beb11a3942b`.
 Store: `data/derived/control-capacity`. Both the diagnosis and replay preflight
 verify the complete saved semantics. Exact read-only reconstruction reproduces

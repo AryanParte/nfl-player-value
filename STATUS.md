@@ -20,7 +20,8 @@ and unchanged accuracy limits. Do not promote either tested alternative or
 repeat selection/ridge adjustments on these consumed results. All 17 scoring
 modules remain unavailable; [M1–M6](docs/MILESTONES.md) retains the product backlog.
 
-This run starts from owner-merged #44 (`ad35ee2`), with green main CI. The frozen
+This unit is [PR #45](https://github.com/AryanParte/nfl-player-value/pull/45),
+starting from owner-merged #44 (`ad35ee2`), with green main CI. The frozen
 design is `f6dedd5`; numerical producer is `84cc327`. The scheduled heartbeat
 waited until 5:00 AM Eastern and acquired its own lease at 5:00:48 AM. The
 existing 5 AM workflow documentation is already owner-merged in #43; no automation

@@ -16,7 +16,9 @@ concurrency:
 jobs:
   contracts:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # The 626-test covered suite takes 9m26s on 3.11; 3.12/3.13 hit the old
+    # ten-minute job cap. Allow bounded runner/setup variation without dropping tests.
+    timeout-minutes: 15
     # Small matrix operations and spawned tests share the runner's limited CPUs.
     env:
       OPENBLAS_NUM_THREADS: '1'
