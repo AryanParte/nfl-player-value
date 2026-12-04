@@ -19,6 +19,13 @@ Both workflows have timeouts, read-only permissions, concurrency controls and
 SHA-pinned actions. The audit has no cron and creates no new Codex automation.
 GitHub rulesets/required-check settings were not changed or claimed verified.
 
+December 4 hosted run 47344725645 measures 626 tests / 566.454 seconds on
+Python 3.11; 3.12 and 3.13 are cancelled at the ten-minute job cap. The Python
+matrix now has a bounded 15-minute job allowance for setup, coverage reporting
+and runner variation. The dashboard remains at ten minutes. No assertion,
+coverage step, matrix version or scientific experiment budget was removed or
+relaxed. The cancelled run remains recorded separately from the follow-up CI.
+
 ## Local checks and diagnostics
 
 ```sh

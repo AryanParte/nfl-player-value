@@ -1,6 +1,33 @@
 # Project status
 
-Updated December 3, 2026 (America/New_York); full-family control alternative rejected.
+Updated December 4, 2026 (America/New_York); paired capacity study rejects response8.
+
+The [paired control-capacity study](docs/CONTROL_CAPACITY_RESULTS.md) completes
+128 independent shared constructions / 384 paired outcomes. Response-guided
+selection has new-case MSE ratio 1.047944 (required <= .9) and precision 19/32
+and 2/32 on the two curved cases. Full-pool precision is 27/32 and 3/32, so
+removing eight-direction compression alone is insufficient. All point estimates
+meet tolerance; 126 outcomes fail once the original numerical allowance is added.
+The full semantic analysis and replay preflight pass; exact read-only replay
+reproduces all 128 objects and the manifest. Hosted checks are recorded separately
+in the [audit](docs/audits/2026-12-04-control-capacity.json), independently of admission.
+
+At the hardest checked endpoint, the full-pool training projection residual is
+about half the selected8 residual, but remains 88% of the full-pool regularized
+residual. Coarse variance still exceeds 99.9%. Next preregister one bounded
+nonlinear basis hypothesis with analytic zero-integral checks, fresh validation
+and unchanged accuracy limits. Do not promote either tested alternative or
+repeat selection/ridge adjustments on these consumed results. All 17 scoring
+modules remain unavailable; [M1–M6](docs/MILESTONES.md) retains the product backlog.
+
+This unit is [PR #45](https://github.com/AryanParte/nfl-player-value/pull/45),
+starting from owner-merged #44 (`ad35ee2`), with green main CI. The frozen
+design is `f6dedd5`; numerical producer is `84cc327`. The scheduled heartbeat
+waited until 5:00 AM Eastern and acquired its own lease at 5:00:48 AM. The
+existing 5 AM workflow documentation is already owner-merged in #43; no automation
+or other-project setting changes. Scientific failure is not scoring admission.
+
+## December 3 full-family comparison (completed history)
 
 The [frozen full-family comparison](docs/FAMILY_CONTROL_RESULTS.md) completes all
 512 constructions. The candidate reduces new-family scaled MSE by 18.7%, but its
@@ -245,13 +272,13 @@ informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Preserve the completed v3 archive and the rejected December 3 full-family
-comparison, including their exact evidence and adverse results. Next freeze a
-bounded training-pool capacity/response-fit diagnosis to separate eight-direction
-compression loss from affine-feature approximation error. Use independent fitting
-draws, and justify at most one successor before fresh evaluation. The current
-layout does not advance to a powered or archived gate. Keep the player model,
-all priors/benchmarks and original limits fixed.
+Preserve the completed v3 archive, December 3 full-family comparison and December 4
+paired capacity study, including adverse precision and coverage results. The
+capacity diagnosis is complete; do not repeat it. Next preregister one bounded
+nonlinear control-basis hypothesis, first checking analytic zero-integral and
+polynomial answers, then fresh geometries/draws under fixed accuracy limits and
+declared work costs. Neither response8 nor full_pool advances to a powered or
+archived gate. Keep the player model and all priors/benchmarks unchanged.
 Do not top up or rerun the unchanged study, select easier seeds, or silently change
 the estimand. The 192-fit player calibration follows only after its numerical
 prerequisites pass. Defense remains mandatory; deployment does not block scoring.

@@ -2,6 +2,23 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 4 paired control capacity — response8 rejected
+
+The [preregistered design](docs/CONTROL_CAPACITY_DESIGN.md) and implemented paired
+study complete 128 independent constructions, retaining all 384 variant outcomes.
+Response8 fails precision and new-case efficiency (MSE ratio 1.047944). The full
+pool lowers average error, but precision is only 3/32 on the new correlated
+curved case. Training projection floors and signed variance diagnosis show that
+compression and response alignment are not sufficient fixes. See the
+[results](docs/CONTROL_CAPACITY_RESULTS.md) and [learning report](docs/learning/2026-12-04.md).
+
+Next preregister one bounded nonlinear basis candidate with analytic zero-integral
+and known polynomial checks, fresh evaluation cases and unchanged numerical
+accuracy limits. Do not tune this rejected selection or promote the full-pool
+diagnostic. All 17 modules remain unadmitted; archived transfer, player calibration,
+qualification, defense/comparability and ranked publication stay on the backlog.
+The 5 AM schedule and owner-merged workflow documentation remain unchanged.
+
 ## December 3 full-family comparison — candidate rejected
 
 The [frozen design](docs/FAMILY_CONTROL_DESIGN.md) precedes the 512-construction
