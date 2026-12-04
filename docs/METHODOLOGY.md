@@ -660,3 +660,21 @@ Unsupervised feature spread need not align with variance in the normalized
 response family. Distinguishing compression loss from inadequate basis shape is
 a diagnostic hypothesis for a new frozen unit, not permission to tune on these
 consumed results. No position is admitted by this work.
+
+## December 4 paired control capacity
+
+The [paired design](CONTROL_CAPACITY_DESIGN.md) shares fitted proposals, training
+responses, an independent allocation pilot and evaluation draws across selected8,
+full_pool and the sole candidate response8. Response8 greedily selects actual
+zero-integral functions using training-only, own-mass normalized mean/CDF ratio
+residuals, after removing the polynomial span. No validation outcome selects a
+direction. Conditional zero integral survives selection; finite-sample variance
+reduction and coverage do not follow automatically.
+
+[The complete results](CONTROL_CAPACITY_RESULTS.md) reject response8. Even the
+full fitted pool fails precision on both curved cases. Training projection
+floors expose information lost by compression, but shared proposal/training
+geometry and relative ridge scale prevent a unique explanation of integration
+error. A nonlinear basis hypothesis needs a new frozen design and fresh evidence;
+it is not a selected model. The player estimand, first-unit comparison, both
+sensitivities, cumulative signed ledger and eligibility separation stay fixed.

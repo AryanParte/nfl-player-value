@@ -26,6 +26,7 @@ from scripts.control_capacity import (
     weighted_center,
 )
 from scripts.family_controls import select_columns
+from scripts.family_study import assess, expected_family
 from scripts.family_targets import FamilyTarget, fixture as family_fixture
 from test_confirmation_study import fixture as small_policy
 from test_endpoint_controls import AnalyticProposal
@@ -69,6 +70,84 @@ class ExhaustedPool:
 
 
 class CapacityTests(unittest.TestCase):
+    def test_full_pool_cannot_replace_failed_candidate_or_incomplete_evidence(self):
+        p = plan()
+        summaries = {
+            f"{v}/{i}": dict(
+                complete=32,
+                screen_passed=True,
+                mean_scaled_mse={"selected8": 1.0, "full_pool": 0.1, "response8": 0.8}[v],
+            )
+            for v in p["variants"]
+            for i in p["targets"]
+        }
+        self.assertTrue(study.decide(summaries, p)["progress_to_further_validation"])
+        summaries["response8/18"]["screen_passed"] = False
+        decision = study.decide(summaries, p)
+        self.assertTrue(decision["efficiency_passed"])
+        self.assertFalse(decision["progress_to_further_validation"])
+        summaries["response8/18"]["screen_passed"] = True
+        summaries["response8/20"]["complete"] = 31
+        decision = study.decide(summaries, p)
+        self.assertFalse(decision["progress_to_further_validation"])
+        self.assertIsNone(decision["new_case_combined_mse_ratio"])
+
+    def test_diagnosis_uses_same_late_prior_coordinate_and_keeps_shared_failure(self):
+        from scripts.analyze_control_capacity import analyze
+
+        p = {**plan(), "targets": [20], "trials": 2}
+        expected, den, _, _, upper = expected_family(8, [1, 0.7, 1.4])
+        raw = np.tile(expected, (64, 1))
+        for j, k in enumerate(den):
+            if k >= 0:
+                raw[:, j] *= raw[:, k]
+        values = np.column_stack([raw, raw[:, upper] - 0.05])
+        assessment = assess(values, 8, [1, 0.7, 1.4])
+        mse = [1.0] * 72
+        mse[71] = 3.0
+        row = dict(
+            status="complete",
+            work={"total": 500},
+            assessments={v: assessment for v in p["variants"]},
+            coarse={v: values.tolist() for v in p["variants"]},
+            correction=np.zeros_like(values).tolist(),
+            diagnostics={
+                v: {
+                    key: list(range(72))
+                    for key in (
+                        "response_energy",
+                        "projection_residual_energy",
+                        "regularized_response_residual_energy",
+                    )
+                }
+                for v in p["variants"]
+            },
+        )
+        failed = dict(status="failed", failed_stage="shared_fits", work={"total": 100})
+        manifest = dict(
+            plan=p,
+            decision={"progress_to_further_validation": False},
+            objects={"20/0": "first", "20/1": "second"},
+            summaries={f"{v}/20": {"mse_per_coordinate": mse} for v in p["variants"]},
+        )
+        from unittest.mock import Mock
+
+        store = Mock()
+        store.read.side_effect = lambda key: json_bytes(
+            {"record": row if key == "first" else failed}
+        )
+        with patch("scripts.analyze_control_capacity.read_result", return_value=(manifest, {})):
+            result = analyze(store, "synthetic")
+        finding = result["findings"]["20"]
+        self.assertEqual(finding["shared_construction_failures"], {"shared_fits": 1})
+        self.assertEqual(finding["shared_work_range"], [100, 500])
+        for variant in finding["variants"].values():
+            cdf = variant["diagnostics"]["cdf"]
+            self.assertEqual(cdf["coordinate"]["prior_block"], 2)
+            self.assertEqual(cdf["coordinate"]["contrast"], 7)
+            self.assertEqual(cdf["training_energy_means"]["projection_residual_energy"], 71)
+        self.assertEqual(result["decision_unchanged"], manifest["decision"])
+
     def test_frozen_policy_preserves_scoring_and_numerical_contract(self):
         p = plan()
         family, parent = study.require_plan(p)

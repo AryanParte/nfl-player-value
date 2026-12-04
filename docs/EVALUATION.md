@@ -798,3 +798,22 @@ failures. Recovery permits only two environment-argument fixes and reconstructs
 every original object before publishing a missing manifest. Exact reconstruction
 and semantic verification establish reproducibility, not additional independent
 trials or scientific admission. See the audit for the actual completion evidence.
+
+## December 4 paired capacity and response-selection study
+
+[Design f6dedd5](CONTROL_CAPACITY_DESIGN.md) precedes new fitting/evaluation.
+There are 128 independent constructions with 384 paired outcomes, not 384
+independent trials. Each variant retains all 32 requested trials in each case;
+operational failures would count against all three, not disappear from an
+error-only average. The new response8 candidate fails both its precision and
+new-case MSE rules. Full_pool is a diagnostic and cannot replace it after results.
+See [the complete rejection and limits](CONTROL_CAPACITY_RESULTS.md).
+
+The diagnostic compares unregularized projection floors with regularized residual
+energy using the same tolerance-scaled own-mass ratio transformation. It retains
+numerator/normalizer covariance. Selected worst coordinates are posthoc, identical
+across variants and descriptive only. Training energy is not a causal attribution
+test or a guarantee of numerical variance reduction. Semantic traversal and exact
+129-file replay pass; they add no fresh coverage evidence. The small adjusted
+undercoverage tests have limited power and do not establish nominal .95 coverage
+for every coordinate, arbitrary NFL posteriors or player uncertainty.
