@@ -817,3 +817,21 @@ test or a guarantee of numerical variance reduction. Semantic traversal and exac
 129-file replay pass; they add no fresh coverage evidence. The small adjusted
 undercoverage tests have limited power and do not establish nominal .95 coverage
 for every coordinate, arbitrary NFL posteriors or player uncertainty.
+
+## December 5 fixed cubic comparison
+
+[Design e9516c5](CUBIC_CONTROL_DESIGN.md) freezes one nonlinear candidate before
+new fitting or evaluation. The complete study requests 256 independent shared
+constructions and 512 paired outcomes; arms sharing draws are not independent
+replications. Targets 20/21 are consumed geometries with new draws, while 22/23
+are new geometries fixed before results. Reversed normal/Student-t convolution
+checks the known means and quantiles. Hermite quadrature, orthogonality, a known
+negative integral and independent augmented least squares check implementation.
+
+Keep all requested failures and all 75 checked mass/mean/CDF coordinates per
+case. Precision requires 58/64 successes with the original discrepancy-plus-
+allowance rule. Small adjusted undercoverage tests cannot certify nominal .95;
+report their exact intervals and adverse coordinates. Worst-coordinate diagnosis
+is posthoc and common across arms, not a new gate or an estimator-selection rule.
+The [complete result](CUBIC_CONTROL_RESULTS.md) and source-bound replay remain
+separate from the outstanding player calibration and observational review.

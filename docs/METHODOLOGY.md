@@ -678,3 +678,22 @@ geometry and relative ridge scale prevent a unique explanation of integration
 error. A nonlinear basis hypothesis needs a new frozen design and fresh evidence;
 it is not a selected model. The player estimand, first-unit comparison, both
 sensitivities, cumulative signed ledger and eligibility separation stay fixed.
+
+## December 5 fixed cubic integration controls
+
+The [frozen cubic design](CUBIC_CONTROL_DESIGN.md) appends a complete total-degree-
+three Hermite basis to the existing selected endpoint controls. For each Gaussian
+kernel g and full proposal q, the new feature is `g(x) H_3(z) / q(x)` or its
+mixed-coordinate Hermite product. Its integral against q is exactly zero; the
+Gaussian kernel, not a Student-t sampling stratum, defines that identity. The
+fixed 20 terms per four-dimensional component add no target-model parameter.
+
+Independent fitting may change the coefficients without changing these zero
+integrals. This does not remove finite-sample ratio bias, establish confidence
+coverage, or guarantee variance reduction. Training residual energy is not the
+same objective as error of a randomized integral. Relative ridge can also have
+a different absolute penalty after adding columns. The complete comparison
+retains prior-specific normalizers, benchmark covariance and paired evaluation
+points; [results](CUBIC_CONTROL_RESULTS.md) determine progression, not algebra alone.
+The scientific player estimand, negative ledger, eligibility and admission remain
+separate from this auxiliary integration procedure.

@@ -45,6 +45,39 @@ class CorrelatedStudentProposal(SamplingProposal):
 
 
 class CubicTests(unittest.TestCase):
+    def test_component_variance_keeps_weights_and_negative_cross_covariance(self):
+        from scripts.analyze_cubic_controls import component_variance, average_components
+
+        z = np.arange(-3.5, 4.5)
+        raw = np.ones((len(z), 2, 2))
+        raw[:, 0, 1], raw[:, 1, 1] = z, -2 * z
+        weights = np.array([0.75, 0.25])
+        a = np.sum(weights[None, :, None] * raw, axis=1)
+        r = dict(
+            coarse={"cubic": a},
+            correction=np.zeros_like(a),
+            components=dict(
+                coarse_components=raw, mixture_masses=weights, allocation={"counts": [16, 48]}
+            ),
+        )
+        position = {"denominator": 0, "coordinate": 1}
+        result = component_variance(r, "cubic", ["cubic"], position)
+        scale = np.var(z, ddof=1) / len(z)
+        np.testing.assert_allclose(result["diagonal"], [0.5625 * scale, 0.25 * scale])
+        self.assertAlmostEqual(result["cross_covariance"], -0.75 * scale)
+        self.assertAlmostEqual(result["total"], 0.0625 * scale)
+        average = average_components([result, result])
+        self.assertAlmostEqual(
+            sum(average["diagonal_fractions"]) + average["cross_covariance_fraction"], 1
+        )
+        r["components"]["allocation"]["counts"] = [48, 16]
+        self.assertEqual(
+            component_variance(r, "cubic", ["cubic"], position)["total"], result["total"]
+        )
+        r["components"]["coarse_components"][0, 0, 1] += 0.1
+        with self.assertRaisesRegex(ValueError, "conserve"):
+            component_variance(r, "cubic", ["cubic"], position)
+
     def test_frozen_policy_binds_historical_sources_and_unchanged_limits(self):
         p = plan()
         family, parent = study.require_plan(p)
@@ -298,6 +331,11 @@ class CubicTests(unittest.TestCase):
             assessments={v: assessment for v in p["variants"]},
             coarse={v: values.tolist() for v in p["variants"]},
             correction=np.zeros_like(values).tolist(),
+            components=dict(
+                coarse_components=np.tile(values, (1, len(p["variants"])))[:, None, :].tolist(),
+                mixture_masses=[1.0],
+                allocation={"counts": [2048]},
+            ),
             diagnostics={
                 v: {
                     key: list(range(72))

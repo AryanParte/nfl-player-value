@@ -15,6 +15,66 @@ from scripts.cubic_study import read_result
 from scripts.diagnose_archived_variance import ratio_variance_parts
 
 
+def component_variance(record, variant, variants, position):
+    """Delta variance by saved proposal slot, preserving signed cross-covariance."""
+    a, b = np.asarray(record["coarse"][variant]), np.asarray(record["correction"])
+    e = record["components"]
+    raw, weights = np.asarray(e["coarse_components"]), np.asarray(e["mixture_masses"])
+    if (
+        a.ndim != 2
+        or len(a) < 2
+        or b.shape != a.shape
+        or raw.shape != (len(a), len(weights), a.shape[1] * len(variants))
+        or not np.isfinite(a).all()
+        or not np.isfinite(b).all()
+        or not np.isfinite(raw).all()
+        or not np.isfinite(weights).all()
+        or np.any(weights <= 0)
+        or not np.isclose(weights.sum(), 1, atol=1e-14, rtol=0)
+    ):
+        raise ValueError("complete finite paired component evidence required")
+    den, num = position["denominator"], position["coordinate"]
+    mass = float((a + b).mean(axis=0)[den])
+    if mass <= 0 or not np.isfinite(mass):
+        raise ValueError("positive own mean mass required")
+    ratio = float((a + b).mean(axis=0)[num] / mass)
+    start = variants.index(variant) * a.shape[1]
+    residual = weights * (raw[:, :, start + num] - ratio * raw[:, :, start + den]) / mass
+    if not np.allclose(
+        residual.sum(axis=1), (a[:, num] - ratio * a[:, den]) / mass, rtol=1e-10, atol=1e-12
+    ):
+        raise ValueError("proposal component ratio residuals do not conserve")
+    centered = residual - residual.mean(axis=0)
+    covariance = centered.T @ centered / (len(a) * (len(a) - 1))
+    diagonal = np.diag(covariance)
+    total = float(np.var(residual.sum(axis=1), ddof=1) / len(a))
+    if not np.isclose(covariance.sum(), total, rtol=1e-10, atol=1e-15):
+        raise ValueError("proposal component covariance does not conserve")
+    return dict(
+        diagonal=diagonal.tolist(),
+        cross_covariance=float(covariance.sum() - diagonal.sum()),
+        total=total,
+        counts=e["allocation"]["counts"],
+        weights=weights.tolist(),
+    )
+
+
+def average_components(records):
+    total = float(np.mean([r["total"] for r in records]))
+    diagonal = np.mean([r["diagonal"] for r in records], axis=0)
+    cross = float(np.mean([r["cross_covariance"] for r in records]))
+    return dict(
+        mean_diagonal_variance=diagonal.tolist(),
+        mean_cross_covariance=cross,
+        mean_total_variance=total,
+        diagonal_fractions=(diagonal / total).tolist() if total > 0 else None,
+        cross_covariance_fraction=cross / total if total > 0 else None,
+        mean_allocation_counts=np.mean([r["counts"] for r in records], axis=0).tolist(),
+        mean_mixture_weights=np.mean([r["weights"] for r in records], axis=0).tolist(),
+        scope="saved_proposal_slot_order_not_identified_modes_or_a_new_allocation_rule",
+    )
+
+
 def analyze(store, digest):
     manifest, _ = read_result(store, digest)
     plan, findings = manifest["plan"], {}
@@ -54,6 +114,9 @@ def analyze(store, digest):
                 diagnostics[label] = dict(
                     coordinate=pos,
                     variance=average_variance(variance),
+                    proposal_components=average_components(
+                        [component_variance(r, variant, plan["variants"], pos) for r in complete]
+                    ),
                     training_energy_means={
                         key: float(np.mean([r["diagnostics"][variant][key][j] for r in complete]))
                         for key in (
