@@ -1,5 +1,40 @@
 # Project status
 
+Updated December 5, 2026 (America/New_York); fixed cubic controls are rejected.
+
+The [frozen cubic comparison](docs/CUBIC_CONTROL_RESULTS.md) completes all 256
+independent shared constructions / 512 paired outcomes. New-case scaled MSE
+improves 14.33%, but curved precision is only 6/64 and 53/64 against the required
+58/64. Every point estimate meets tolerance; 144 outcomes fail with the original
+numerical allowance. All failures and adverse marginal coverage remain visible.
+Complete semantic analysis passes; exact read-only reconstruction of all 257 files passes.
+No scoring module or current MVP ranking is admitted.
+
+The added component diagnosis shows diffuse curved-case variance, not one bad
+proposal slot. Training-fit gains do not translate proportionally to integration
+accuracy; cubic's worst checked mixture-case errors can worsen. Source inspection
+also confirms that the allocation pilot targets only primary-prior columns while
+validation checks the complete three-prior family. Next freeze a bounded
+full-family allocation comparison with own-block masses and an explicit
+sum-versus-worst-coordinate objective at unchanged work. This is a hypothesis,
+not a proven cause or permission to promote cubic or increase polynomial degree.
+See [M1–M6](docs/MILESTONES.md) for the unchanged scoring/product requirements.
+
+The owner merged #45 at `d68cb55`, with green main CI and no open PR at startup.
+[PR #46](https://github.com/AryanParte/nfl-player-value/pull/46) contains the unit.
+Design `e9516c5` and producer `bd7cafe` precede the new study. The heartbeat waited
+until 5 AM Eastern, then acquired its own lease at 5:01 AM. Existing 5 AM workflow
+docs are already owner-merged in #43. No automation or other-project change.
+
+A concrete release failure is repaired separately: December 4 scheduled Explorer
+run 47445316598 passes retention/remote replay but times out at the publisher's
+20-minute limit during final verification. Deployment is skipped. The cap is now
+30 minutes with all gates intact; production regressions pass, while an owner-
+merged hosted run must still prove deployment. The last verified live publication
+is December 2. Retention is not deployment, and Explorer is not a ranked product.
+
+## December 4 paired capacity study (completed history)
+
 Updated December 4, 2026 (America/New_York); paired capacity study rejects response8.
 
 The [paired control-capacity study](docs/CONTROL_CAPACITY_RESULTS.md) completes
@@ -272,20 +307,23 @@ informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Preserve the completed v3 archive, December 3 full-family comparison and December 4
-paired capacity study, including adverse precision and coverage results. The
-capacity diagnosis is complete; do not repeat it. Next preregister one bounded
-nonlinear control-basis hypothesis, first checking analytic zero-integral and
-polynomial answers, then fresh geometries/draws under fixed accuracy limits and
-declared work costs. Neither response8 nor full_pool advances to a powered or
-archived gate. Keep the player model and all priors/benchmarks unchanged.
-Do not top up or rerun the unchanged study, select easier seeds, or silently change
-the estimand. The 192-fit player calibration follows only after its numerical
-prerequisites pass. Defense remains mandatory; deployment does not block scoring.
+Preserve all completed rejected comparisons and their exact evidence. The fixed
+cubic comparison is complete: lower average error does not overcome curved-case
+precision failures or establish marginal coverage. Next preregister a bounded
+full-family allocation comparison using each prior's own pilot mass and explicit
+sum-versus-worst-coordinate objectives at the same total target work. Check
+exact conservation and fresh known-answer coverage before any progression.
+The current pilot sees only primary-prior columns; this is a verified scope
+limitation, not proof that an allocation change will solve diffuse curved error.
+Do not select counts from the saved evaluation draws, rerun/top up this study,
+inflate intervals, promote cubic or add another polynomial degree automatically.
+The 192-fit player calibration, qualification, defense and observational admission
+remain required. The sealed Week 10 scoring evaluation has not run.
 
 The Explorer bootstrap, remote download/replay and live-site verification now
-pass. The next independent scheduled refresh is now verified with restoration of the previous candidate;
-Pages setup and PRs #18/#19 are no longer blockers.
+pass. The December 2 scheduled refresh verifies restoration of the previous candidate.
+The December 4 publisher timeout is a later operational failure; its bounded cap
+repair awaits a main run. Pages setup and PRs #18/#19 are no longer blockers.
 Preserve freshness, completion and last-valid-publication safeguards. Weekly
 production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
 5:00 AM America/New_York development automation. No paid service is required.
@@ -293,7 +331,9 @@ production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
 ## Unfinished release gates
 
 Hosted Explorer retention, remote replay and live deployment are verified on
-November 30. The subsequent scheduled refresh is verified on December 2; ranked publication remains unverified.
+November 30. The December 2 scheduled refresh is verified. December 4 retention/replay succeeds,
+but publisher timeout skips deployment; the bounded cap repair awaits an owner-merged
+hosted run. Ranked publication remains unverified.
 Preserve all original/corrected release packages; their current/prior Explorer
 closures do not retain every research store. The 128 MiB archive bound
 requires a reviewed growth strategy if exceeded. Administrative deletion and

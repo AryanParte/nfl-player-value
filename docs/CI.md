@@ -263,3 +263,22 @@ all 581 tests unchanged. The 3.12 job finishes in about six minutes, compared wi
 the earlier near-ten-minute cancellation. Shared runners are not a controlled
 benchmark, so this is observed operational evidence, not a guaranteed speedup.
 Measured coverage remains informational at 78.05%; no threshold is introduced.
+
+
+December 5 adds nine cubic-control regression tests. They verify all 20
+four-dimensional degree-three products against independent Hermite recurrences
+and quadrature, correlated-kernel orthogonality, zero integrals under a Student-t
+mixture, preservation of a known negative integral, and an independent augmented
+least-squares fit. They also protect shared target accounting, independent random
+domains, partial-fit failures, source/basis corruption, immutable replay and common
+late-prior diagnostic coordinates. A component-variance regression independently
+checks mixture weights, signed negative cross-covariance and algebraic conservation.
+Ordinary CI uses bounded synthetic fixtures;
+the complete 256-construction comparison remains an explicit offline experiment.
+No package, Python matrix, coverage policy or browser assertion changes.
+
+The Explorer publisher's bounded runtime increases from 20 to 30 minutes after
+GitHub explicitly reports a 20-minute timeout on run 47445316598. Production
+regressions still protect freshness and last-valid-site behavior. This is distinct
+from scientific work budgets and does not prove that a main deployment completed;
+see the [runbook](PRODUCTION_REFRESH.md#december-5-inspection-of-the-december-4-timeout).

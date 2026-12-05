@@ -237,7 +237,7 @@ release packages must remain retained. The current archive bound is 128 MiB;
 growth must fail explicitly before adopting a reviewed larger/chunked format.
 
 No new Python/npm dependency is required. The hosted run adds one Python 3.13
-validation/build job and a stdlib-only publishing job with 30/20-minute limits.
+validation/build job and a stdlib-only publishing job with 30/30-minute limits.
 There is no purchase, paid upgrade or deployment credential. Public-repository
 standard runners and Pages target zero recurring cost; monitor retention growth
 and account limits, and never opt into paid capacity automatically.
@@ -251,3 +251,21 @@ preservation before those operational capabilities are claimed complete.
 Official references: [custom Pages workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages),
 [release creation](https://cli.github.com/manual/gh_release_create),
 [workflow concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency).
+
+## December 5 inspection of the December 4 timeout
+
+Scheduled [run 47445316598](https://github.com/AryanParte/nfl-player-value/actions/runs/47445316598)
+passes source capture, real-release browser checks, restoration, immutable release
+retention and independent remote replay. Its publish job then exceeds the old
+20-minute limit during the final current-time verification. GitHub's annotation
+explicitly reports: "The job has exceeded the maximum execution time of 20m0s".
+The deploy step is skipped; retained is not deployed. The last verified published
+Explorer remains the December 2 release. This is not a new successful publication.
+
+The bounded publisher allowance increases to 30 minutes, matching the build job.
+Every final freshness, replay, archive hash, main-only permission and deployment
+ordering gate remains unchanged. No schedule or credential changes. This is a
+concrete operational repair alongside model work, not a scoring-policy change.
+Offline production regressions protect the existing ordering; success under the
+new cap still requires an owner-merged main run and its hosted deployment result.
+Do not bypass freshness or claim the retained candidate is the live site.
