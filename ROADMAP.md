@@ -2,6 +2,28 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 5 fixed cubic comparison — precision still fails
+
+The [preregistered comparison](docs/CUBIC_CONTROL_DESIGN.md) completes 256
+independent constructions and retains 512 paired outcomes. Cubic's new-case MSE
+ratio is .8567, but curved precision is 6/64 and 53/64, below 58/64. Complete
+semantic failure analysis passes; exact read-only reconstruction of all 257 files passes.
+The [results](docs/CUBIC_CONTROL_RESULTS.md) retain adverse coverage, component
+covariance and mixture-coordinate deterioration. No module is admitted.
+
+Next freeze a bounded full-family allocation comparison at unchanged target work:
+the current pilot optimizes primary-prior columns while validation checks all
+three priors and every coordinate. Use each block's own mass and examine the
+sum-versus-worst-coordinate objective explicitly. Diffuse curved variance means
+this scope repair is not a demonstrated solution. No evaluation-driven counts,
+cubic promotion, automatic polynomial-degree increase or relaxed accuracy rule.
+Player calibration, participation, defense and ranked publication stay required.
+
+The owner merged #45; the existing 5 AM schedule stays unchanged. A separate
+concrete Explorer publisher timeout is addressed with a bounded 30-minute cap,
+retaining all freshness and replay gates. Main deployment under that cap remains
+unverified; never equate a retained candidate with the live site.
+
 ## December 4 paired control capacity — response8 rejected
 
 The [preregistered design](docs/CONTROL_CAPACITY_DESIGN.md) and implemented paired

@@ -106,10 +106,16 @@ Do not rerun or top up that study. The [paired capacity diagnosis](CONTROL_CAPAC
 now completes all 128 shared constructions / 384 paired outcomes. Response8 is
 rejected: new-case MSE ratio 1.047944 and curved precision 19/32 and 2/32. Full-pool
 precision also fails, so compression/selection alone is insufficient. Retain
-the complete evidence. Next preregister one bounded nonlinear control-basis
-hypothesis with analytic zero-integral checks, known polynomial answers and fresh
-geometries/draws under declared work and unchanged accuracy limits. Do not promote
-the rejected candidate or convert full_pool from diagnostic into a selected model.
+the complete evidence. The [fixed cubic comparison](CUBIC_CONTROL_RESULTS.md)
+now completes 256 independent constructions / 512 paired outcomes and is rejected:
+new-case MSE improves 14.33%, but curved precision is 6/64 and 53/64, below 58/64.
+Complete semantic diagnosis passes; exact 257-file reconstruction passes. Do not
+repeat or top up that study. Component variance is diffuse on the curved cases;
+the shared pilot also considers only primary-prior columns despite all-prior
+validation. Next freeze a bounded full-family allocation comparison with own-
+block masses and explicit sum-versus-worst-coordinate objectives, unchanged work
+and fresh evidence. This is a hypothesis, not a proven repair. Do not promote
+cubic or automatically add another polynomial degree.
 Do not select controls from the saved evaluation replicates, top up this study,
 relax its limits or repeat the
 unchanged powered study. The 192-fit player calibration and observational review
@@ -130,8 +136,8 @@ preserved and published through [PR #40](https://github.com/AryanParte/nfl-playe
 based on main 616145c. The owner subsequently merged #40 at `4013bfe` on
 November 30 Eastern and #41 at `e24b0b3` on December 1. The archived consumer is
 in owner-merged [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42).
-The owner also merged the 5 AM documentation in #43; the new comparison is
-[PR #44](https://github.com/AryanParte/nfl-player-value/pull/44). Normal SSH push works; both preserved
+The owner also merged the 5 AM documentation in #43, the comparison in #44,
+and the paired capacity study in #45 at `d68cb55`. Normal SSH push works; both preserved
 repair and new producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
 and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented
@@ -144,7 +150,10 @@ Pages publication. A separate live inspection verifies the snapshot and missing
 CAVAA scores. Run 46502543228 first fails on anonymous API throttling, then succeeds
 on one bounded retry after cooldown; no gate, credential or schedule changes.
 Use `bootstrap=false` for future refreshes. December 2 scheduled run 46896576991 succeeds with restored prior evidence,
-real-release browser checks, remote replay and Pages; retain this last valid site on any future readiness failure.
+real-release browser checks, remote replay and Pages. December 4 run 47445316598
+retains/replays its candidate but times out during final verification; deployment
+is skipped. The publisher cap repair needs an owner-merged hosted run. Preserve
+the last valid site and every freshness/replay gate.
 The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
 Explorer deployment is complete; admitted ranking publication is not.
 The owner changed the existing automation to 10:00 AM America/New_York daily on
