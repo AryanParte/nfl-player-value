@@ -162,5 +162,6 @@
         0.18
       ]
     }
-  }
+  },
+  "selection_relative_norm": 1e-12
 }

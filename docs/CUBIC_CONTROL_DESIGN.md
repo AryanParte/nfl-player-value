@@ -89,3 +89,14 @@ during this study. Preserve cumulative 2026 expected-point CAVAA, first-unit and
 both sensitivity benchmarks, negative contributions, independent eligibility,
 nonduplicated accounting, required defense and Explorer. No automation, service,
 deployment, dependency or other-repository change.
+
+## Implementation binding before evaluation
+
+Design commit `e9516c5` precedes every new experiment. Before evaluation, the
+JSON explicitly records the existing comparator selection norm `1e-12`, omitted
+from its first serialization but already fixed by the bound historical policy
+and the unchanged-comparator specification above. No numerical setting changes.
+The separate producer reuses the historical summary, decision, allocation and
+fit primitives. Its fitting/record orchestration is separately source-bound so
+previous producer hashes and exact replays remain valid. No generic framework
+or additional dependency is introduced.
