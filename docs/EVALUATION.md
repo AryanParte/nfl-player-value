@@ -835,3 +835,29 @@ report their exact intervals and adverse coordinates. Worst-coordinate diagnosis
 is posthoc and common across arms, not a new gate or an estimator-selection rule.
 The [complete result](CUBIC_CONTROL_RESULTS.md) and source-bound replay remain
 separate from the outstanding player calibration and observational review.
+
+## December 6 full-family allocation comparison
+
+[Design 17a86ec](FAMILY_ALLOCATION_DESIGN.md) fixes all three rules, two new
+geometries, fresh seed domains and decision limits before new evaluations.
+Producer `64e7573` follows independent scalar covariance, block-scale invariance,
+brute-force discrete optimization, nested-net/known-negative-integral checks,
+reversed conditioning and retained-failure/corruption tests. The historical
+numerical kernel and prior adapters remain byte-identical.
+
+The 256 independent constructions yield 768 paired outcomes. Each method keeps
+the 160,000 target-request cap; a separate 480,000 union cap accommodates different
+allocations without increasing any method's budget. The primary candidate must
+pass every full-family precision and coverage screen and the fixed new-case MSE
+rule. Preserve failed/unattempted constructions in the requested denominator.
+Do not top up, promote the diagnostic arm, narrow the coordinate family, or
+reinterpret nonrejection of undercoverage as nominal .95 calibration.
+
+The [results](FAMILY_ALLOCATION_RESULTS.md) and audit retain all 75 coordinate
+coverage counts and pointwise exact intervals, signed component covariance,
+per-prior precision failures, count agreement and pilot-versus-evaluation loss.
+The worst candidate mean/CDF coordinates are selected only for descriptive
+comparisons and are shared across arms. A 1/n pilot surrogate can disagree with
+randomized-net variance and actual squared error; neither its exact optimization
+nor a software test establishes scientific adequacy. Exact read-only replay
+checks reproducibility and adds zero independent trials.
