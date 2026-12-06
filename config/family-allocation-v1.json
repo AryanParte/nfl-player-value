@@ -1,0 +1,43 @@
+{
+  "experiment": "paired-full-family-allocation-v1",
+  "cubic_plan": "config/cubic-control-v1.json",
+  "cubic_plan_sha256": "f412eb44eea26bb07d8c48a1225b75641b840f7cb03356a8aa3d1bf60a431874",
+  "cubic_source_sha256": "6176152d549fef60805a60559818b3dac8f04736ab0a68f9168f3e10b9b27e64",
+  "kernel_sha256": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+  "base_seed": 2026120601,
+  "targets": [20, 23, 24, 25],
+  "consumed_geometries": [20, 23],
+  "new_geometries": [24, 25],
+  "variants": ["selected8", "family_sum", "family_max"],
+  "candidate": "family_max",
+  "trials": 64,
+  "workers": 2,
+  "maximum_seconds_per_shared_trial": 600,
+  "maximum_seconds_total": 10800,
+  "maximum_shared_target_evaluations": 480000,
+  "controls_per_component": 8,
+  "selection_relative_norm": 1e-12,
+  "minimum_precision_fraction": 0.9,
+  "joint_undercoverage_alpha": 0.0025,
+  "marginal_undercoverage_alpha": 0.000033333333333333335,
+  "maximum_candidate_combined_mse_ratio": 0.9,
+  "maximum_candidate_single_mse_ratio": 1.1,
+  "allocation": "independent_full_family_own_mass_inverse_count_sum_or_exact_max",
+  "failure_policy": "retain_shared_failures_no_retry_no_nfl_access",
+  "ranking_ready": false,
+  "numerical_certified": false,
+  "new_targets": {
+    "24": {
+      "kind": "curved", "curvature": -1.15,
+      "means": [[-0.25,0.2,0.15,-0.3]],
+      "covariances": [[[1.1,0.2,-0.1,0],[0.2,0.85,0.12,-0.1],[-0.1,0.12,1.05,0.18],[0,-0.1,0.18,0.9]]],
+      "probabilities": [1.0]
+    },
+    "25": {
+      "kind": "mixture", "curvature": 0.0,
+      "means": [[-0.2,0.15,0.25,-0.1],[4,-3.5,-3,4.5]],
+      "covariances": [[[0.95,-0.15,0.1,0],[-0.15,1.1,0.12,0.05],[0.1,0.12,0.9,-0.1],[0,0.05,-0.1,1.05]],[[0.7,0.12,-0.08,0.05],[0.12,0.85,0.1,-0.1],[-0.08,0.1,0.65,0.12],[0.05,-0.1,0.12,0.8]]],
+      "probabilities": [0.78,0.22]
+    }
+  }
+}
