@@ -861,3 +861,34 @@ comparisons and are shared across arms. A 1/n pilot surrogate can disagree with
 randomized-net variance and actual squared error; neither its exact optimization
 nor a software test establishes scientific adequacy. Exact read-only replay
 checks reproducibility and adds zero independent trials.
+
+## December 7 conditional-integration feasibility
+
+[Design 8c58728](CONDITIONAL_AXIS_DESIGN.md) predates the numerical producer
+`e628e9b` and all new profiles. Axis, consumed cases, proposal fitting seed
+domains, two inner orders, all profiles, tolerances and work limits are fixed.
+The old package kernel and parent producer hashes remain unchanged. This is a
+bounded diagnostic on consumed geometries, not fresh posterior coverage evidence.
+
+Normal and Student-t conditioning are checked against joint/marginal densities
+and separately integrated moments. Known conditional normal CDF answers, unequal
+mixture weights, negative integrals and globally zero but conditionally nonzero
+controls provide independent software checks. Failure retention, corrupt bytes,
+forged decisions and exact deterministic reconstruction test the evidence path.
+
+For the real experiment, two adaptive reference coordinate systems must agree
+and meet the frozen error criterion. They share SciPy and are not a rigorous
+error certificate. Distinguish a failed reference from measured rule error.
+The diagnosis reports rule errors against verified references only and retains
+every unchecked profile separately. Never delete an inconvenient tail profile.
+Local conditional masses normalize all prior blocks without using a signed
+controlled mass as a probability. Error allowances are included in the gate.
+
+All-profile accuracy is a conservative local feasibility requirement; failure
+does not by itself quantify global bias or establish that all preintegration
+methods fail. Passing a finite profile set would likewise not bound untested
+outer regions. The [results](CONDITIONAL_AXIS_RESULTS.md) retain both alternatives,
+every profile, complete verification cost and the fixed-work projection. No
+coverage statement follows from a deterministic profile check or exact replay.
+No broad study, interval inflation, automatic order increase or player admission
+is authorized by this pilot.

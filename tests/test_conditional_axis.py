@@ -28,6 +28,7 @@ from scripts.conditional_axis_study import (
     require_plan,
     summarize,
 )
+from scripts.analyze_conditional_axis import coordinate, diagnose
 
 
 class TwoNormals:
@@ -106,7 +107,8 @@ class ConditionalAxisTests(unittest.TestCase):
             )
 
     def test_component_weights_negative_integral_and_replay(self):
-        function = lambda x, q: np.column_stack([np.ones(len(x)), x[:, 0] - 3])
+        # A zero mixture integral can have nonzero conditional/component terms.
+        function = lambda x, q: np.column_stack([np.ones(len(x)), x[:, 0] - 3, x[:, 0] - 0.25])
         kwargs = dict(
             axis=0,
             order=16,
@@ -116,7 +118,10 @@ class ConditionalAxisTests(unittest.TestCase):
             maximum_evaluations=2560,
         )
         result = replicate_integrals(function, TwoNormals(), **kwargs)
-        np.testing.assert_allclose(result["values"], np.tile([1.0, -2.75], (8, 1)), atol=1e-14)
+        np.testing.assert_allclose(result["values"], np.tile([1.0, -2.75, 0.0], (8, 1)), atol=1e-14)
+        np.testing.assert_allclose(
+            result["components"][:, :, 2], np.tile([-2.25, 0.75], (8, 1)), atol=1e-14
+        )
         np.testing.assert_array_equal(
             result["values"], weighted_total(result["components"], [0.25, 0.75])
         )
@@ -248,6 +253,41 @@ class ConditionalAxisTests(unittest.TestCase):
             path.write_bytes(b"{}")
             with self.assertRaises(ValueError):
                 read_result(store, digest, self.plan)
+
+    def test_diagnosis_separates_verified_error_from_bad_reference(self):
+        self.assertEqual(
+            coordinate(150), dict(channel="controlled", prior=2, functional="mean", contrast=0)
+        )
+        self.assertEqual(
+            coordinate(197),
+            dict(channel="controlled", prior=2, functional="wrong_endpoint", contrast=7),
+        )
+        rows = []
+        for verified, magnitude in ((True, 2.0), (False, 1e6)):
+            ratio = [0.0] * 198
+            ratio[150] = magnitude
+            rule = dict(
+                passed=False,
+                tolerance_ratio=ratio,
+                normalized_absolute_error=ratio,
+                failing_coordinates=[150],
+            )
+            rows.append(
+                dict(
+                    status="complete",
+                    target=20,
+                    component=0,
+                    profile=len(rows),
+                    assessment=dict(reference_verified=verified, rules={"16": rule, "32": rule}),
+                )
+            )
+        manifest = dict(
+            summary={}, work={}, cases=[dict(target=20, work_projection={}, setup_work={})]
+        )
+        result = diagnose(manifest, rows, self.plan)["cases"][0]
+        self.assertEqual(len(result["unverified_references"]), 1)
+        self.assertEqual(len(result["rules"]["32"]["worst_profiles"]), 1)
+        self.assertEqual(result["rules"]["32"]["worst_profiles"][0]["tolerance_ratio"], 2.0)
 
 
 if __name__ == "__main__":

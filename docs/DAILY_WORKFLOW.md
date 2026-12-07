@@ -118,11 +118,15 @@ fresh-case MSE worsens 7.30%, curved precision is 0/64 and 5/64, and pilot-loss
 improvements reverse on observed coarse variance. Full semantic diagnosis passes;
 exact replay reproduces all 257 files byte for byte. Do not repeat or top up the study, promote the
 sum diagnostic, tune these objectives further, or automatically add another
-polynomial degree. Next freeze a bounded conditional-integration feasibility
-pilot for one variance hyperparameter. Verify the conditional-expectation identity,
-inner quadrature error and complete fixed-work budget on analytic controls before
-any broad fresh comparison; this is not another full tensor or coefficient-solver
-rerun. Preserve the unchanged precision and coverage rules.
+polynomial degree. The [conditional integration pilot](CONDITIONAL_AXIS_RESULTS.md)
+now executes all 144 profiles. The two fixed rules pass 0 and 25 profiles; only
+92 references meet their own verification requirement. Both rules also fail
+within the verified set. Do not launch the larger campaign or increase order.
+Next freeze one unbiased inner-residual feasibility alternative with a proven
+expectation identity, complete fixed-work budget and fresh known-answer coverage
+rules. Neither algebra nor local profile accuracy certifies a player score.
+This is distinct from a full tensor or coefficient-solver rerun. Preserve the
+unchanged precision/coverage rules, failed references and complete evidence.
 Do not select controls from the saved evaluation replicates, top up this study,
 relax its limits or repeat the
 unchanged powered study. The 192-fit player calibration and observational review
