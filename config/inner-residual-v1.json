@@ -1,0 +1,48 @@
+{
+  "experiment": "unbiased-inner-residual-v1",
+  "parent_plan": "config/conditional-axis-v1.json",
+  "parent_sha256": "30c3530804c451db95454932e7c12ad6f13e1813607e41d0e8e3307fd90683a1",
+  "parent_source_sha256": "7096d50f238431d4833af54ae71e4686d18dca3c207804b4418f7ea3ebf1678f",
+  "base_seed": 2026120801,
+  "targets": [20, 25, 26, 27],
+  "consumed_geometries": [20, 25],
+  "new_geometries": [26, 27],
+  "variants": ["selected8", "inner_residual"],
+  "candidate": "inner_residual",
+  "axis": 1,
+  "anchors": 7,
+  "approximation": "linear_midpoint_interpolation_constant_tails",
+  "trials": 64,
+  "workers": 2,
+  "controls_per_component": 8,
+  "selection_relative_norm": 1e-12,
+  "maximum_seconds_per_shared_trial": 600,
+  "maximum_seconds_total": 10800,
+  "maximum_shared_target_evaluations": 320000,
+  "maximum_standalone_target_evaluations": 160000,
+  "maximum_stored_bytes": 200000000,
+  "minimum_free_bytes": 200000000,
+  "truth_check_tolerance": 1e-8,
+  "minimum_precision_fraction": 0.9,
+  "joint_undercoverage_alpha": 0.0025,
+  "marginal_undercoverage_alpha": 0.000033333333333333335,
+  "maximum_candidate_combined_mse_ratio": 0.9,
+  "maximum_candidate_single_mse_ratio": 1.1,
+  "failure_policy": "retain_all_no_retry_no_nfl_access",
+  "numerical_certified": false,
+  "ranking_ready": false,
+  "new_targets": {
+    "26": {
+      "kind": "curved", "curvature": 1.25,
+      "means": [[0.15,-0.3,0.25,0.05]],
+      "covariances": [[[1.05,0.2,-0.15,0.05],[0.2,1.15,-0.1,0.15],[-0.15,-0.1,0.95,0.2],[0.05,0.15,0.2,1.0]]],
+      "probabilities": [1.0]
+    },
+    "27": {
+      "kind": "mixture", "curvature": 0.0,
+      "means": [[-0.15,0.25,-0.2,0.1],[-4.5,3.5,4,-3.5]],
+      "covariances": [[[1.1,0.12,0.05,-0.1],[0.12,0.95,-0.15,0.08],[0.05,-0.15,1.05,0.1],[-0.1,0.08,0.1,0.9]],[[0.8,-0.12,0.08,0],[-0.12,0.65,0.1,0.05],[0.08,0.1,0.9,-0.15],[0,0.05,-0.15,0.75]]],
+      "probabilities": [0.8,0.2]
+    }
+  }
+}
