@@ -1,15 +1,15 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 7;
-neither inner integration rule meets the bounded profile requirement.
-[The results](CONDITIONAL_AXIS_RESULTS.md) retain verified errors and unverified
-references separately; all 17 scoring modules remain unavailable.
+remain separate. No project completion percentage is justified. Updated December 8;
+the unbiased inner-residual alternative is rejected at fixed work. Its
+[results](INNER_RESIDUAL_RESULTS.md) retain 227 completed shared trials and 29
+unattempted identities; all 17 scoring modules remain unavailable.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Resolve the measured coarse-integration precision prerequisite, then player calibration and observational admission |
-| M2: Attribution and uncertainty | One-axis normal/t conditioning, all-prior plain/controlled profiles, explicit inner-error/work accounting | Independent density/moment/signed-mixture checks pass; 144 profiles execute; semantic reconstruction and exact 145-file replay pass | Orders 16/32 pass 0/144 and 25/144; 52 references unverified; numerical and 192-fit player calibration unresolved | Freeze one unbiased inner-residual alternative with analytical identity, fixed cost and fresh known-answer coverage; no larger fixed-rule campaign |
+| M2: Attribution and uncertainty | Unbiased conditional residual, fixed-work paired comparison and signed variance diagnosis | Independent integral/variance/t-law tests, semantic reconstruction and exact 257-file replay pass; 227 constructions retained | Curved precision 0/64 in both complete cases; MSE 4.94–5.80× baseline on three complete cases; fourth case incomplete; numerical and 192-fit player calibration unresolved | Freeze a training-only amortized conditional-control feasibility check with proven integral and one target call per evaluation; no knot/axis tuning or topping up |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |

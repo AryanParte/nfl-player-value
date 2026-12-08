@@ -88,6 +88,10 @@ def analyze(store, digest):
         for variant in plan["variants"]:
             counts, failures, priors, assessments = Counter(), Counter(), Counter(), Counter()
             for row in rows:
+                if row["status"] == "failed" and row.get("failed_stage") == variant:
+                    counts["assessed_but_operationally_failed"] += bool(
+                        row.get("assessments", {}).get(variant)
+                    )
                 assessment = row.get("assessments", {}).get(variant)
                 if not assessment:
                     assessments[row.get("error", row["status"])] += 1
@@ -133,6 +137,7 @@ def analyze(store, digest):
         work = [r["work"]["total"] for r in rows if "work" in r]
         standalone = [r["standalone_target_calls"] for r in rows if "standalone_target_calls" in r]
         findings[str(target)] = dict(
+            numerical_coverage_interpretable=all(r["status"] != "unattempted" for r in rows),
             shared_statuses=dict(Counter(r["status"] for r in rows)),
             shared_failures=dict(Counter(r["error"] for r in rows if "error" in r)),
             shared_target_calls=sum(work),
@@ -157,6 +162,7 @@ def analyze(store, digest):
             "Worst coordinates and covariance decompositions are descriptive, not new selection rules.",
             "Delta-method decomposition is not a replacement for the frozen Fieller/Student bounds.",
             "Numerical known answers do not establish NFL attribution or player-level calibration.",
+            "With unattempted trials, requested-denominator coverage is operational accounting; its nominal binomial interval is not a calibration claim.",
         ],
     )
 

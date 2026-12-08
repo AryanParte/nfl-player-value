@@ -1,5 +1,35 @@
 # Project status
 
+## December 8 randomized inner residual — rejected
+
+The [frozen comparison](docs/INNER_RESIDUAL_RESULTS.md) implements an unbiased
+conditional correction and retains 227 completed shared constructions plus 29
+explicit storage stops. The candidate has zero precision successes in both
+complete curved cases; their baseline counts are 3/64 and 13/64. Scaled MSE is
+4.94–5.80 times baseline on the three complete cases. The final new case is
+incomplete; its combined efficiency result remains unavailable. All 17 scoring
+modules remain unadmitted.
+
+Semantic analysis and replay preflight pass. Exact read-only replay reproduces
+all 257 files, preserving all 29 unattempted identities. The storage stop follows a conservative
+maximum-record reservation at 163,720,245 stored bytes, not exhaustion of the
+separate 200 MB free-space reserve. All original records and skipped identities
+remain; no topping up, favorable rerun or relaxed gate is permitted.
+
+Variance diagnosis shows substantial anchor noise after reducing outer samples
+by eight. Next freeze a training-only feasibility check for an amortized,
+known-expectation conditional control with one target call per evaluation point;
+prove the expectation identity and full cost before another fresh campaign.
+Do not add inner knots or change axes on these outcomes. Player calibration and
+observational review remain required after numerical validation.
+
+This is [PR #49](https://github.com/AryanParte/nfl-player-value/pull/49), stacked
+on open #48 / #47. The local Week 13 Explorer pointers and stopped development
+servers are preserved. The daily 5 AM automation and other project are unchanged.
+No later successful production refresh was observed in the December 8 API check.
+See the [milestones](docs/MILESTONES.md) and [learning report](docs/learning/2026-12-08.md).
+
+
 Updated December 7, 2026 (America/New_York); conditional integration is not
 profile-feasible. **All 17 modules remain unadmitted; no usable MVP ranking.**
 
