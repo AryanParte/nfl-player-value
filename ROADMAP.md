@@ -2,6 +2,15 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 8 schedule confirmation
+
+The same development automation is ACTIVE at **5:00 AM America/New_York daily**,
+with the next nominal run verified for **December 9, 2026 at 5:00 AM EST**.
+The saved prompt and workflow enforce the December 9 start and the existing
+early-wake wait. This manual documentation update does not rerun a model study,
+change production refresh or alter NFL Opponent Intelligence. Continue model
+recovery from the current open research PRs, including #49, after inspecting GitHub.
+
 ## December 5 fixed cubic comparison — precision still fails
 
 The [preregistered comparison](docs/CUBIC_CONTROL_DESIGN.md) completes 256

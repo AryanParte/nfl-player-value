@@ -7,13 +7,16 @@ GitHub is the permanent source of truth. A scheduled run reads current repositor
 ## Scheduled start and schedule verification
 
 Preserve the existing automation, `daily-nfl-player-value-engineering`. The owner
-set its current 5:00 AM America/New_York schedule on December 2, 2026. Older times
-in dated learning reports, frozen research designs and historical roadmap entries
+reconfirmed **5:00 AM America/New_York daily, starting December 9, 2026**, on
+December 8. This continues the local-time recurrence established on December 2.
+Older times in dated learning reports, frozen research designs and historical roadmap entries
 describe past settings; they do not override this active schedule.
 
-For a scheduled heartbeat, check the current time in America/New_York. If the app
-wakes it before 5:00 AM, wait until 5:00 AM local time **before acquiring the
-repository lease or starting development**, using waits no longer than 60 seconds.
+For a scheduled heartbeat, check the current date and time in America/New_York.
+If the local date is before December 9, 2026, report an unexpected early dispatch
+without acquiring the lease or starting development. On December 9 or later,
+if the app wakes it before 5:00 AM, wait until 5:00 AM local time **before acquiring
+the repository lease or starting development**, using waits no longer than 60 seconds.
 This guard is also in the saved automation prompt. An explicitly requested manual
 run may start immediately under the normal lease protocol. The computer and app
 must be available; the schedule and guard do not guarantee exact dispatch or
@@ -27,6 +30,23 @@ dispatch in America/New_York. A matching label alone is insufficient. Dispatch
 may differ slightly from the nominal start; preserve the early-start guard.
 Do not create a duplicate automation or change the other project's settings.
 Production refresh has its own independent schedule.
+
+### December 8 readback
+
+The existing heartbeat was re-saved through the app and remains **ACTIVE**, with
+the same ID, thread, development instructions and notification policy. The active
+scheduler's saved next nominal run is **December 9, 2026 at 5:00:00 AM EST**.
+Its planned preparatory wake is **4:57:39 AM EST** that morning; the safeguard
+above must wait until 5 AM before development. These are a dated verification
+snapshot, not fixed timestamps for subsequent days. The recurrence continues
+every day in America/New_York.
+
+The previous recorded dispatch was December 8 at 5:05:32 AM EST. The active rule
+was already 5 AM when inspected, so this readback does not establish a new
+scheduler defect or guarantee exact future execution. The explicit December 9
+start guard prevents an additional scheduled development run on December 8.
+No second automation, system scheduling service or production refresh was added.
+NFL Opponent Intelligence's automation and repository were left untouched.
 
 ## Acquire one lease for the entire run
 

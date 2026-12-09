@@ -1,5 +1,23 @@
 # Project status
 
+## December 8 schedule verification
+
+The existing development heartbeat remains ACTIVE at **5:00 AM America/New_York
+daily, starting December 9, 2026**. App readback verifies the next nominal run
+as December 9 at 5:00 AM EST, with a preparatory wake at 4:57:39 AM and the
+required wait until 5 AM. The identity, target thread and scientific instructions
+are preserved; NFL Opponent Intelligence and production refresh are unchanged.
+See the [workflow readback](docs/DAILY_WORKFLOW.md#december-8-readback) and
+[schedule learning note](docs/learning/2026-12-08-schedule.md).
+
+This manual scheduling request performs no new modeling. Ongoing research is
+preserved in open PRs #47–#49; inspect their actual state before choosing the
+next development unit. [PR #49](https://github.com/AryanParte/nfl-player-value/pull/49)
+contains the latest completed research report. The older main-branch modeling
+history below is not an instruction to repeat those completed studies.
+
+## December 5 modeling history
+
 Updated December 5, 2026 (America/New_York); fixed cubic controls are rejected.
 
 The [frozen cubic comparison](docs/CUBIC_CONTROL_RESULTS.md) completes all 256

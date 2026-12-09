@@ -33,7 +33,10 @@ labeled; targets are not a complete measure of receiving value.
 ## Safe daily workflow
 
 The existing development automation is scheduled for **5:00 AM America/New_York
-daily**. If a scheduled heartbeat arrives early, wait until 5:00 AM local time
+daily**, with scheduled development resuming **December 9, 2026** as requested
+on December 8. A scheduled heartbeat dated before December 9 must not acquire
+the lease or start development. If a scheduled heartbeat arrives early on
+December 9 or later, wait until 5:00 AM local time
 before acquiring the lease or starting development, using waits no longer than
 60 seconds. Follow the schedule safeguards in `docs/DAILY_WORKFLOW.md`; preserve
 the automation's identity and leave NFL Opponent Intelligence untouched.
