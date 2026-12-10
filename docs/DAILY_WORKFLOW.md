@@ -112,10 +112,17 @@ new-case MSE improves 14.33%, but curved precision is 6/64 and 53/64, below 58/6
 Complete semantic diagnosis passes; exact 257-file reconstruction passes. Do not
 repeat or top up that study. Component variance is diffuse on the curved cases;
 the shared pilot also considers only primary-prior columns despite all-prior
-validation. Next freeze a bounded full-family allocation comparison with own-
-block masses and explicit sum-versus-worst-coordinate objectives, unchanged work
-and fresh evidence. This is a hypothesis, not a proven repair. Do not promote
-cubic or automatically add another polynomial degree.
+validation. The [frozen allocation comparison](FAMILY_ALLOCATION_RESULTS.md) now completes
+256 independent constructions / 768 paired outcomes. It rejects family_max:
+fresh-case MSE worsens 7.30%, curved precision is 0/64 and 5/64, and pilot-loss
+improvements reverse on observed coarse variance. Full semantic diagnosis passes;
+exact replay reproduces all 257 files byte for byte. Do not repeat or top up the study, promote the
+sum diagnostic, tune these objectives further, or automatically add another
+polynomial degree. Next freeze a bounded conditional-integration feasibility
+pilot for one variance hyperparameter. Verify the conditional-expectation identity,
+inner quadrature error and complete fixed-work budget on analytic controls before
+any broad fresh comparison; this is not another full tensor or coefficient-solver
+rerun. Preserve the unchanged precision and coverage rules.
 Do not select controls from the saved evaluation replicates, top up this study,
 relax its limits or repeat the
 unchanged powered study. The 192-fit player calibration and observational review
@@ -137,7 +144,8 @@ based on main 616145c. The owner subsequently merged #40 at `4013bfe` on
 November 30 Eastern and #41 at `e24b0b3` on December 1. The archived consumer is
 in owner-merged [PR #42](https://github.com/AryanParte/nfl-player-value/pull/42).
 The owner also merged the 5 AM documentation in #43, the comparison in #44,
-and the paired capacity study in #45 at `d68cb55`. Normal SSH push works; both preserved
+the paired capacity study in #45 at `d68cb55`, and the cubic/timeout unit in #46
+at `e30fd85`. Main CI passes; no PR was open at December 6 startup. Normal SSH push works; both preserved
 repair and new producer CI pass Python 3.11–3.13 and dashboard/Chromium. Inspect actual PR, review
 and CI state each run rather than assuming old push or merge blockers remain.
 Never merge or rewrite history yourself. The resumed run followed the documented
@@ -152,7 +160,8 @@ on one bounded retry after cooldown; no gate, credential or schedule changes.
 Use `bootstrap=false` for future refreshes. December 2 scheduled run 46896576991 succeeds with restored prior evidence,
 real-release browser checks, remote replay and Pages. December 4 run 47445316598
 retains/replays its candidate but times out during final verification; deployment
-is skipped. The publisher cap repair needs an owner-merged hosted run. Preserve
+is skipped. The owner merged the publisher cap repair in #46; a subsequent successful
+production run remains unverified. Preserve
 the last valid site and every freshness/replay gate.
 The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
 Explorer deployment is complete; admitted ranking publication is not.

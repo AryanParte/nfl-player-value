@@ -2,6 +2,30 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 6 full-family allocation — rejected
+
+The [fixed-work comparison](docs/FAMILY_ALLOCATION_RESULTS.md) completes 256
+independent constructions / 768 paired outcomes. The candidate worsens fresh-
+case MSE by 7.30%, with curved precision 0/64 and 5/64. Full semantic diagnosis
+passes; exact replay reproduces all 257 files byte for byte. Neither full-family objective repairs the
+precision blocker, and no scoring module is admitted.
+
+The full-family sum usually keeps baseline counts on curved cases. The max
+objective lowers its independent 1/n pilot surrogate but worsens observed coarse
+variance there. Stop this allocation-tuning branch. Next freeze a bounded pilot
+that conditionally integrates one variance hyperparameter, with independently
+verified conditional expectations, inner quadrature bias, fresh known answers
+and complete fixed-work accounting. This is distinct from the already-integrated
+Gaussian player coefficients and the rejected full tensor reference. Do not
+launch a broad campaign if analytic or budget checks fail; no automatic degree,
+interval, prior or gate changes. Player calibration, qualification and defense
+remain required before any score enters the unified leaderboard.
+
+The owner merged #46 and its concrete publisher timeout repair. Main CI passes;
+a later production deployment under the new cap is still unverified. The local
+Week 13 Explorer refresh remains separate from model admission and deployment.
+The 5 AM schedule, existing automation and other project are unchanged.
+
 ## December 5 fixed cubic comparison — precision still fails
 
 The [preregistered comparison](docs/CUBIC_CONTROL_DESIGN.md) completes 256

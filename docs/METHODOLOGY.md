@@ -697,3 +697,31 @@ retains prior-specific normalizers, benchmark covariance and paired evaluation
 points; [results](CUBIC_CONTROL_RESULTS.md) determine progression, not algebra alone.
 The scientific player estimand, negative ledger, eligibility and admission remain
 separate from this auxiliary integration procedure.
+
+## December 6 full-family numerical allocation
+
+The [frozen allocation design](FAMILY_ALLOCATION_DESIGN.md) retains the selected8
+basis and all model parameters. It compares the existing primary-prior sum rule
+with full-family sum and worst-coordinate rules. The latter is the only
+progression candidate; the sum alternative is diagnostic, never an outcome-
+selected fallback. These prior-sensitivity blocks are not the three positional
+benchmarks. The first-unit, equal-player and opportunity-weighted contrasts are
+unchanged and still require player-level validation.
+
+Each block's independent plain pilot supplies its own normalizer and ratio
+anchor. Controlled numerator-minus-anchor-times-denominator residuals preserve
+covariance and negative ratios. Mixture masses, squared tolerances and own mass
+normalize component variances. Multiplying a complete block by any positive
+constant leaves the intended rule unchanged. Incorrect endpoint controls are
+excluded from allocation. A finite exhaustive optimizer finds the exact worst-
+coordinate optimum of this inverse-count surrogate, not an optimal QMC design:
+randomized net variance need not decay as 1/n.
+
+Every method receives 2,048 coarse points and 32 correction points per replicate.
+Common nested net prefixes reduce comparison cost while preserving each method's
+specified counts. Complete proposal-density ratios and mixture masses determine
+integration weights; unequal sample fractions never replace those weights.
+The evidence records both union and standalone target requests. Sharing points
+makes outcomes paired, not independent. Numerical precision, coverage and replay
+are separate from observational attribution and CAVAA admission; see the
+[complete comparison and decision](FAMILY_ALLOCATION_RESULTS.md).
