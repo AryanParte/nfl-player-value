@@ -61,6 +61,20 @@ def diagnose_rows(rows):
     )
     t, d = combined["training"], combined["diagnostic"]
     worst = int(np.argmax(d["residual"]))
+    groups = {}
+    for k in range(len(floor)):
+        label = coordinate(k)
+        key = f"{label['prior']}/{label['quantity']}"
+        groups.setdefault(key, []).append(k)
+    grouped = {
+        key: dict(
+            coordinates=indices,
+            training_ratio=divide(t["residual"][indices].sum(), t["baseline"][indices].sum()),
+            training_floor_ratio=divide(floor[indices].sum(), t["baseline"][indices].sum()),
+            diagnostic_ratio=divide(d["residual"][indices].sum(), d["baseline"][indices].sum()),
+        )
+        for key, indices in groups.items()
+    }
     return {
         **result,
         "complete_denominator_analysis_available": True,
@@ -76,6 +90,7 @@ def diagnose_rows(rows):
             variance_ratio=divide(d["residual"][worst], d["baseline"][worst]),
         ),
         "signed_total_terms": {k: float(v.sum()) for k, v in d.items()},
+        "prior_functional_groups": grouped,
         "coordinate_diagnostics": [
             dict(
                 index=k,

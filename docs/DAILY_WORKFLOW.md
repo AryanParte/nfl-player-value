@@ -129,9 +129,13 @@ MSE is 4.94–5.80 times baseline. The incomplete fourth case is not a coverage 
 efficiency pass. Do not fill missing trials or repeat this closed comparison.
 Its conservative maximum-record reservation stops scheduling at 163.7 MB under
 the frozen 200 MB cap; do not misreport that as exhausting the free-space reserve.
-Next freeze a training-only feasibility diagnostic for an amortized conditional
-control with a proven integral and one target call per evaluation point. Verify
-its full training cost and derive storage bounds before any new coverage campaign.
+The [amortized feasibility screen](AMORTIZED_CONTROL_RESULTS.md) now completes
+all 32 constructions and exact 33-file replay. It is rejected: curved independent
+energy ratios are .990591/1.002494 and every geometry fails its worst-coordinate
+rule. Do not repeat it or launch its coverage campaign. Next justify one compact
+full-interaction known-integral approximation with a prospectively fixed capacity/
+work screen and fresh development seeds. The current finite training-space floor
+and independent deterioration do not support a ridge-only retry.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed
 gate. Neither algebra nor numerical diagnostics certify a player score.
 This is distinct from a full tensor or coefficient-solver rerun. Preserve the

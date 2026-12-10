@@ -222,6 +222,7 @@ class AmortizedControlsTests(unittest.TestCase):
         self.assertAlmostEqual(result["training_projection_floor_ratio"], 0.0)
         self.assertAlmostEqual(result["diagnostic_residual_ratio"], 4.0)
         self.assertGreater(result["signed_total_terms"]["minus_twice_covariance"], 0.0)
+        self.assertEqual(result["prior_functional_groups"]["0/mass"]["diagnostic_ratio"], 4.0)
         incomplete = diagnose_rows([row, dict(status="unattempted", error="storage limit")])
         self.assertFalse(incomplete["complete_denominator_analysis_available"])
         self.assertNotIn("diagnostic_residual_ratio", incomplete)
