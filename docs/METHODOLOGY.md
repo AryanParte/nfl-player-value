@@ -753,3 +753,26 @@ negative functionals and wrong-endpoint controls remain present. They do not
 constitute player calibration or a completed football contribution module.
 The [profile results](CONDITIONAL_AXIS_RESULTS.md) determine only whether another
 fresh numerical study is warranted; every scoring admission requirement remains.
+
+## Randomized conditional residual — December 8
+
+The [frozen residual design](INNER_RESIDUAL_DESIGN.md) addresses the unmeasured
+bias of finite conditional quadrature. At each retained outer point, form a
+seven-knot linear approximation h(u), with constant tails. Its integral H is the
+mean of the knot values. Evaluate one additional uniform conditional point U
+and return H + g(U) - h(U). Conditional expectation recovers the integral of g;
+no assumption that a fitted control has zero conditional expectation is made.
+The full mixture denominator and original component probabilities remain.
+
+This uses eight target calls per outer point and reduces outer sample counts by
+eight at fixed total work. Unbiased integral estimation does not imply lower
+variance, unbiased ratios, accurate interval calibration, or correct NFL player
+attribution. The paired comparison preserves the same controls, fitting/pilot
+isolation, independent fine-minus-coarse correction, signed masses, own-prior
+normalizers and all precision/coverage limits. Negative residuals and covariance
+are retained. Failure in one arm cannot erase a valid earlier comparator.
+
+All 17 scoring modules remain unavailable pending their existing admission
+requirements. First-unit CAVAA and both positional sensitivities, cumulative
+season accounting, qualification independent of benchmark membership and the
+required defense/comparability workstream are unchanged.

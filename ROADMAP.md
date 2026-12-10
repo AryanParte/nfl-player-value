@@ -2,6 +2,30 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 8 unbiased inner residual — close the fixed-work alternative
+
+The [comparison](docs/INNER_RESIDUAL_RESULTS.md) completes 227 shared trials and
+retains 29 unattempted identities under its conservative storage reservation.
+Correcting quadrature bias does not repair fixed-work accuracy: curved precision
+is 0/64 in both complete cases and scaled MSE worsens 4.94–5.80 times on the
+three complete cases. The partial fourth case cannot certify efficiency.
+No scoring module is admitted and no validation rule is weakened.
+
+The next bounded prerequisite is an independently trained, analytically integrated
+conditional control with a single target call per evaluated point. Freeze its
+identity, training-only feasibility diagnostic and full work before a fresh
+coverage campaign. No further knot/axis search, automatic higher sample budget,
+topping up or repeat of this rejected study. Derive an appropriate record-size
+bound before another bounded run; the current 163.7 MB stop reflects conservative
+reservation rather than full use of the 200 MB cap.
+
+Player calibration, first-unit and both sensitivity contrasts, qualification,
+defensive comparability and admitted leaderboard/history remain the product
+milestones. [PR #49](https://github.com/AryanParte/nfl-player-value/pull/49) is
+stacked on #48 and #47; independent modeling does not await their merges.
+The Week 13 local Explorer, stopped servers, 5 AM development schedule and
+independent production refresh are preserved.
+
 ## December 7 conditional integration — feasibility not established
 
 The [frozen pilot](docs/CONDITIONAL_AXIS_RESULTS.md) implements normal/Student-t

@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+December 8 numerical prerequisite: the [inner-residual design](INNER_RESIDUAL_DESIGN.md)
+freezes one approximation and complete eight-call cost before new evaluation.
+Independent polynomial antiderivatives verify both its expectation and residual
+variance; conditional normal/t and signed-covariance tests do not substitute for
+known-answer coverage. The comparison retains all 256 requested shared trials,
+including operational stops and independent arm-assessment failures. Exact
+replay may reconstruct attempted outcomes but cannot fill previously unattempted
+trials. A numerical screen remains separate from the unfinished 192-fit player
+calibration, observational attribution review and scoring admission.
+
 The model must pass separate checks for data integrity, outcome prediction, individual attribution, and honest product labeling. A good team prediction is not proof of correct player allocation. Official MVP voting is descriptive comparison material, not the training target or ground truth.
 
 ## Baselines and splits
