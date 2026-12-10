@@ -1,5 +1,34 @@
 # Project status
 
+Updated December 7, 2026 (America/New_York); conditional integration is not
+profile-feasible. **All 17 modules remain unadmitted; no usable MVP ranking.**
+
+The [bounded pilot](docs/CONDITIONAL_AXIS_RESULTS.md) implements one-coordinate
+normal/Student-t conditioning and completes all 144 requested profiles. The
+16-point rule passes none; the 32-point rule passes 25. Only 92 references meet
+their own verification limit, and both rules fail within that verified set.
+Known density/moment/mixture identities and full semantic reconstruction pass.
+Exact replay reproduces all 145 files byte for byte. Software verification is not scoring admission.
+
+Do not launch the broad comparison or increase order. Next freeze one bounded
+unbiased inner-residual alternative with analytical accounting, complete fixed
+work and fresh known-answer coverage. The observed inner error cannot be hidden
+inside an outer Monte Carlo interval. Keep the original precision, priors and
+scientific player estimand. [M1–M6](docs/MILESTONES.md) retains the full backlog.
+
+Branch `codex/conditional-axis-study` is stacked on still-open #47 at `a9428d9`;
+its exact-head CI passes and it has no reviews. Main is still `e30fd85`. Design
+`8c58728` and producer `e628e9b` precede the pilot. The existing 5 AM automation
+is unchanged. The owner requested closing ports during this run: no project
+server was listening, and none was started. OS Control Center/MEGAsync listeners
+were left untouched. Public and built local Week 13 pointers remain intact.
+
+The model archive still ends November 7 evening. The last observed production
+run remains December 4's cancelled publisher; a successful run under the merged
+30-minute cap is unverified. The deployed Explorer is not a CAVAA leaderboard.
+
+## December 6 full-family allocation (completed history)
+
 Updated December 6, 2026 (America/New_York); full-family allocation is rejected.
 
 The [frozen allocation comparison](docs/FAMILY_ALLOCATION_RESULTS.md) completes

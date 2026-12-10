@@ -725,3 +725,31 @@ The evidence records both union and standalone target requests. Sharing points
 makes outcomes paired, not independent. Numerical precision, coverage and replay
 are separate from observational attribution and CAVAA admission; see the
 [complete comparison and decision](FAMILY_ALLOCATION_RESULTS.md).
+
+## December 7 one-coordinate numerical conditioning
+
+The [frozen feasibility design](CONDITIONAL_AXIS_DESIGN.md) integrates one
+variance hyperparameter within each original proposal component. The retained
+coordinate marginal and the conditional distribution together reproduce the
+component joint density. Its integral is still weighted by the original mixture
+mass and uses the complete mixture importance denominator. Subtract a fitted
+zero-integral control *inside* the conditional expectation: its conditional or
+component expectation generally is not zero. Independent normal/Student-t joint
+density factorization, marginal moments and signed mixture identities test this.
+
+The Student-t conditional degrees of freedom increase by the number of retained
+coordinates; its conditional scale depends on their Mahalanobis distance. Scale
+is not covariance. The normal case instead has constant Schur-complement
+variance. Both finite inner rules retain full distribution support through an
+open quantile transform; they can still have deterministic integration error.
+No confidence interval from outer randomizations measures that bias automatically.
+Equal-work accounting charges every inner target call, reducing outer nodes
+when inner order increases. This changes an integration algorithm, not the model,
+prior, first-unit player benchmark or causal interpretation.
+
+Three own-prior sensitivity blocks in this numerical experiment are distinct
+from the three positional benchmark definitions. All eight synthetic contrasts,
+negative functionals and wrong-endpoint controls remain present. They do not
+constitute player calibration or a completed football contribution module.
+The [profile results](CONDITIONAL_AXIS_RESULTS.md) determine only whether another
+fresh numerical study is warranted; every scoring admission requirement remains.

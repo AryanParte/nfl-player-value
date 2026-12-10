@@ -2,6 +2,29 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 7 conditional integration — feasibility not established
+
+The [frozen pilot](docs/CONDITIONAL_AXIS_RESULTS.md) implements normal/Student-t
+conditioning, independent reference checks, full-family error diagnosis and
+complete target-work accounting. All 144 profiles execute. Order 16 passes 0;
+order 32 passes 25. Only 92 references verify, and the rules also fail within
+that set. Full semantic reconstruction and exact 145-file replay pass.
+
+Close these fixed-rule alternatives without a larger study, order increase or
+weaker limit. The next bounded hypothesis is an unbiased inner-residual
+correction: first freeze its algebra, one approximation, fixed work and fresh
+known-answer coverage rules. Include every cost and failure. It removes the
+specific deterministic-bias mechanism only if implemented correctly; a fixed-
+cost precision improvement is still unproven. Do not silently convert the current
+prototype into a scoring estimator. Player calibration and observational
+admission remain next requirements after numerical validation.
+
+All 17 scoring modules remain unavailable. Participation, defense/comparability,
+ranked player explanations/history and independent publication remain on the
+milestone backlog. This is stacked on open #47, not blocked on its merge. The
+existing 5 AM schedule and other project stay untouched; local servers remain
+stopped and the separate Week 13 Explorer snapshot is preserved.
+
 ## December 6 full-family allocation — rejected
 
 The [fixed-work comparison](docs/FAMILY_ALLOCATION_RESULTS.md) completes 256
