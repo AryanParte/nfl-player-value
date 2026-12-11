@@ -8,10 +8,10 @@ not yet constitute an admitted player-value ranking.
 
 ## Current status
 
-The [December 3 full-family numerical comparison](docs/FAMILY_CONTROL_RESULTS.md)
-completes 512 constructions. Its candidate lowers average error on two new
-families by 18.7%, but fails the frozen precision requirement and worsens coverage
-on consumed regression geometries. **No CAVAA module or MVP ranking is admitted.**
+The [December 10 amortized-control screen](docs/AMORTIZED_CONTROL_RESULTS.md)
+completes all 32 constructions and exact offline replay. The approximation improves
+training fit but fails independent feasibility on every checked geometry.
+**No CAVAA module or MVP ranking is admitted.**
 The numerical prerequisite, player calibration and observational attribution remain
 unresolved; passing software checks do not establish valid player scores.
 
@@ -22,12 +22,12 @@ The sealed Week 10 model evaluation has not run.
 
 The [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).
 Its independent production workflow passes bootstrap on November 30 and a
-scheduled refresh on December 2, including browser checks, durable release
+scheduled refresh on December 8, including browser checks, durable release
 retention, downloaded replay and Pages. Unsupported scores remain unavailable.
 Development runs at **5:00 AM America/New_York daily** under the existing lease
 and early-start guard; no automation change is part of the modeling unit.
-See [milestones](docs/MILESTONES.md), [learning](docs/learning/2026-12-03.md),
-[PR #44](https://github.com/AryanParte/nfl-player-value/pull/44) and the
+See [milestones](docs/MILESTONES.md), [learning](docs/learning/2026-12-10.md),
+[PR #51](https://github.com/AryanParte/nfl-player-value/pull/51) and the
 [production runbook](docs/PRODUCTION_REFRESH.md).
 The summaries below describe historical snapshots, not current source freshness.
 

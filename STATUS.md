@@ -1,5 +1,33 @@
 # Project status
 
+## December 10 amortized control — independent feasibility fails
+
+The [frozen study](docs/AMORTIZED_CONTROL_RESULTS.md) completes all 32 constructions
+and rejects the fixed component-quantile approximation. Training energy falls
+44%–47%, but independent curved-case ratios are .990591 and 1.002494; every
+geometry also exceeds the 1.1 worst-coordinate limit. All prospective work fits
+under 160,000 calls. Independent numerical tests, semantic checks and exact
+33-file replay pass, separately from the failed scientific feasibility screen.
+**All 17 CAVAA modules remain unavailable; no usable MVP ranking is admitted.**
+
+Empirical unregularized training floors remain 51.77%–54.78%, close to regularized
+residuals. No ridge/knot/axis retry or coverage campaign is justified for this
+candidate. Next prospectively assess whether a compact full-interaction control
+has a known integral and a useful independent approximation within the work cap.
+That is a hypothesis, not a validated fix or permission to expand degree until
+something passes. Player calibration, qualification and defense remain required.
+
+This is [PR #51](https://github.com/AryanParte/nfl-player-value/pull/51), stacked on
+#49 and its #48/#47 prerequisites. The [milestones](docs/MILESTONES.md) and
+[learning report](docs/learning/2026-12-10.md) distinguish software, diagnostic
+evidence and unfinished scoring. No new NFL validation window is consumed.
+
+The independent [December 8 scheduled Explorer refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/48208329471)
+now verifies both build and publish success on main under the existing timeout
+repair. This closes the previously unverified deployment step, but publishes no
+CAVAA scores. The 5 AM America/New_York development schedule, local Explorer
+pointers, stopped development servers and other project remain unchanged.
+
 ## December 8 randomized inner residual — rejected
 
 The [frozen comparison](docs/INNER_RESIDUAL_RESULTS.md) implements an unbiased

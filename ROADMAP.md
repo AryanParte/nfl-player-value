@@ -2,6 +2,30 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 10 amortized feasibility — close the fixed approximation
+
+The [complete study](docs/AMORTIZED_CONTROL_RESULTS.md) implements one reusable
+known-expectation control and retains all 32 constructions. Its independent
+development split fails every geometry's worst-coordinate rule, and neither
+curved geometry approaches the required 50% energy reduction. The work budget,
+independent arithmetic tests, semantic checks and exact 33-file replay pass.
+These are separate facts; no numerical certificate or player score follows.
+
+Do not launch this candidate's coverage campaign or tune its knots, ridge or
+axis. Next justify one compact full-interaction known-integral approximation
+with a frozen capacity/work screen and fresh development seeds. The observed
+training projection floor and weak independent transfer do not support a
+ridge-only retry. Preserve every original decision and the unchanged numerical
+precision requirements. Player calibration and observational admission remain
+critical after numerical feasibility; do not replace the cross-position product.
+
+The existing Explorer refresh succeeds on December 8, including publish, under
+main's timeout repair. No additional deployment work is required to close that
+specific blocker. Ranked publication, qualification, defense/comparability and
+player explanations/history remain in [M1–M6](docs/MILESTONES.md). This unit is
+stacked PR #51 on #49; schedule-doc PR #50 remains independent. The existing
+daily 5 AM America/New_York schedule and other project are unchanged.
+
 ## December 8 unbiased inner residual — close the fixed-work alternative
 
 The [comparison](docs/INNER_RESIDUAL_RESULTS.md) completes 227 shared trials and

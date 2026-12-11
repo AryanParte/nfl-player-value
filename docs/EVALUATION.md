@@ -902,3 +902,19 @@ every profile, complete verification cost and the fixed-work projection. No
 coverage statement follows from a deterministic profile check or exact replay.
 No broad study, interval inflation, automatic order increase or player admission
 is authorized by this pilot.
+
+## December 10 amortized-control feasibility
+
+The [frozen design](AMORTIZED_CONTROL_DESIGN.md) precedes all new development
+outcomes. Each component control has a proven zero expectation, with independent
+conditional-density and integration checks. The eight constructions on each of
+four consumed geometries use separate fitting and diagnostic entropy. Every
+prior block retains its own fitting mass and full numerator/normalizer covariance;
+all 99 coordinates include deliberately wrong endpoints.
+
+The [complete screen](AMORTIZED_CONTROL_RESULTS.md) rejects progression on all
+four geometries. Its iid variance proxy is not a QMC confidence bound or a
+coverage measurement. Empirical training projection floors are not population
+lower bounds. No diagnostic result changes the original .01 SD/.001 CDF limits,
+coverage procedure or player-admission rules. Exact 33-file replay confirms
+reproducibility only. No new coverage campaign or sealed NFL evaluation is run.
