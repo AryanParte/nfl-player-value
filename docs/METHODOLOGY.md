@@ -697,3 +697,82 @@ retains prior-specific normalizers, benchmark covariance and paired evaluation
 points; [results](CUBIC_CONTROL_RESULTS.md) determine progression, not algebra alone.
 The scientific player estimand, negative ledger, eligibility and admission remain
 separate from this auxiliary integration procedure.
+
+## December 6 full-family numerical allocation
+
+The [frozen allocation design](FAMILY_ALLOCATION_DESIGN.md) retains the selected8
+basis and all model parameters. It compares the existing primary-prior sum rule
+with full-family sum and worst-coordinate rules. The latter is the only
+progression candidate; the sum alternative is diagnostic, never an outcome-
+selected fallback. These prior-sensitivity blocks are not the three positional
+benchmarks. The first-unit, equal-player and opportunity-weighted contrasts are
+unchanged and still require player-level validation.
+
+Each block's independent plain pilot supplies its own normalizer and ratio
+anchor. Controlled numerator-minus-anchor-times-denominator residuals preserve
+covariance and negative ratios. Mixture masses, squared tolerances and own mass
+normalize component variances. Multiplying a complete block by any positive
+constant leaves the intended rule unchanged. Incorrect endpoint controls are
+excluded from allocation. A finite exhaustive optimizer finds the exact worst-
+coordinate optimum of this inverse-count surrogate, not an optimal QMC design:
+randomized net variance need not decay as 1/n.
+
+Every method receives 2,048 coarse points and 32 correction points per replicate.
+Common nested net prefixes reduce comparison cost while preserving each method's
+specified counts. Complete proposal-density ratios and mixture masses determine
+integration weights; unequal sample fractions never replace those weights.
+The evidence records both union and standalone target requests. Sharing points
+makes outcomes paired, not independent. Numerical precision, coverage and replay
+are separate from observational attribution and CAVAA admission; see the
+[complete comparison and decision](FAMILY_ALLOCATION_RESULTS.md).
+
+## December 7 one-coordinate numerical conditioning
+
+The [frozen feasibility design](CONDITIONAL_AXIS_DESIGN.md) integrates one
+variance hyperparameter within each original proposal component. The retained
+coordinate marginal and the conditional distribution together reproduce the
+component joint density. Its integral is still weighted by the original mixture
+mass and uses the complete mixture importance denominator. Subtract a fitted
+zero-integral control *inside* the conditional expectation: its conditional or
+component expectation generally is not zero. Independent normal/Student-t joint
+density factorization, marginal moments and signed mixture identities test this.
+
+The Student-t conditional degrees of freedom increase by the number of retained
+coordinates; its conditional scale depends on their Mahalanobis distance. Scale
+is not covariance. The normal case instead has constant Schur-complement
+variance. Both finite inner rules retain full distribution support through an
+open quantile transform; they can still have deterministic integration error.
+No confidence interval from outer randomizations measures that bias automatically.
+Equal-work accounting charges every inner target call, reducing outer nodes
+when inner order increases. This changes an integration algorithm, not the model,
+prior, first-unit player benchmark or causal interpretation.
+
+Three own-prior sensitivity blocks in this numerical experiment are distinct
+from the three positional benchmark definitions. All eight synthetic contrasts,
+negative functionals and wrong-endpoint controls remain present. They do not
+constitute player calibration or a completed football contribution module.
+The [profile results](CONDITIONAL_AXIS_RESULTS.md) determine only whether another
+fresh numerical study is warranted; every scoring admission requirement remains.
+
+## Randomized conditional residual — December 8
+
+The [frozen residual design](INNER_RESIDUAL_DESIGN.md) addresses the unmeasured
+bias of finite conditional quadrature. At each retained outer point, form a
+seven-knot linear approximation h(u), with constant tails. Its integral H is the
+mean of the knot values. Evaluate one additional uniform conditional point U
+and return H + g(U) - h(U). Conditional expectation recovers the integral of g;
+no assumption that a fitted control has zero conditional expectation is made.
+The full mixture denominator and original component probabilities remain.
+
+This uses eight target calls per outer point and reduces outer sample counts by
+eight at fixed total work. Unbiased integral estimation does not imply lower
+variance, unbiased ratios, accurate interval calibration, or correct NFL player
+attribution. The paired comparison preserves the same controls, fitting/pilot
+isolation, independent fine-minus-coarse correction, signed masses, own-prior
+normalizers and all precision/coverage limits. Negative residuals and covariance
+are retained. Failure in one arm cannot erase a valid earlier comparator.
+
+All 17 scoring modules remain unavailable pending their existing admission
+requirements. First-unit CAVAA and both positional sensitivities, cumulative
+season accounting, qualification independent of benchmark membership and the
+required defense/comparability workstream are unchanged.

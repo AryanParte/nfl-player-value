@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+December 8 numerical prerequisite: the [inner-residual design](INNER_RESIDUAL_DESIGN.md)
+freezes one approximation and complete eight-call cost before new evaluation.
+Independent polynomial antiderivatives verify both its expectation and residual
+variance; conditional normal/t and signed-covariance tests do not substitute for
+known-answer coverage. The comparison retains all 256 requested shared trials,
+including operational stops and independent arm-assessment failures. Exact
+replay may reconstruct attempted outcomes but cannot fill previously unattempted
+trials. A numerical screen remains separate from the unfinished 192-fit player
+calibration, observational attribution review and scoring admission.
+
 The model must pass separate checks for data integrity, outcome prediction, individual attribution, and honest product labeling. A good team prediction is not proof of correct player allocation. Official MVP voting is descriptive comparison material, not the training target or ground truth.
 
 ## Baselines and splits
@@ -835,3 +845,76 @@ report their exact intervals and adverse coordinates. Worst-coordinate diagnosis
 is posthoc and common across arms, not a new gate or an estimator-selection rule.
 The [complete result](CUBIC_CONTROL_RESULTS.md) and source-bound replay remain
 separate from the outstanding player calibration and observational review.
+
+## December 6 full-family allocation comparison
+
+[Design 17a86ec](FAMILY_ALLOCATION_DESIGN.md) fixes all three rules, two new
+geometries, fresh seed domains and decision limits before new evaluations.
+Producer `64e7573` follows independent scalar covariance, block-scale invariance,
+brute-force discrete optimization, nested-net/known-negative-integral checks,
+reversed conditioning and retained-failure/corruption tests. The historical
+numerical kernel and prior adapters remain byte-identical.
+
+The 256 independent constructions yield 768 paired outcomes. Each method keeps
+the 160,000 target-request cap; a separate 480,000 union cap accommodates different
+allocations without increasing any method's budget. The primary candidate must
+pass every full-family precision and coverage screen and the fixed new-case MSE
+rule. Preserve failed/unattempted constructions in the requested denominator.
+Do not top up, promote the diagnostic arm, narrow the coordinate family, or
+reinterpret nonrejection of undercoverage as nominal .95 calibration.
+
+The [results](FAMILY_ALLOCATION_RESULTS.md) and audit retain all 75 coordinate
+coverage counts and pointwise exact intervals, signed component covariance,
+per-prior precision failures, count agreement and pilot-versus-evaluation loss.
+The worst candidate mean/CDF coordinates are selected only for descriptive
+comparisons and are shared across arms. A 1/n pilot surrogate can disagree with
+randomized-net variance and actual squared error; neither its exact optimization
+nor a software test establishes scientific adequacy. Exact read-only replay
+checks reproducibility and adds zero independent trials.
+
+## December 7 conditional-integration feasibility
+
+[Design 8c58728](CONDITIONAL_AXIS_DESIGN.md) predates the numerical producer
+`e628e9b` and all new profiles. Axis, consumed cases, proposal fitting seed
+domains, two inner orders, all profiles, tolerances and work limits are fixed.
+The old package kernel and parent producer hashes remain unchanged. This is a
+bounded diagnostic on consumed geometries, not fresh posterior coverage evidence.
+
+Normal and Student-t conditioning are checked against joint/marginal densities
+and separately integrated moments. Known conditional normal CDF answers, unequal
+mixture weights, negative integrals and globally zero but conditionally nonzero
+controls provide independent software checks. Failure retention, corrupt bytes,
+forged decisions and exact deterministic reconstruction test the evidence path.
+
+For the real experiment, two adaptive reference coordinate systems must agree
+and meet the frozen error criterion. They share SciPy and are not a rigorous
+error certificate. Distinguish a failed reference from measured rule error.
+The diagnosis reports rule errors against verified references only and retains
+every unchecked profile separately. Never delete an inconvenient tail profile.
+Local conditional masses normalize all prior blocks without using a signed
+controlled mass as a probability. Error allowances are included in the gate.
+
+All-profile accuracy is a conservative local feasibility requirement; failure
+does not by itself quantify global bias or establish that all preintegration
+methods fail. Passing a finite profile set would likewise not bound untested
+outer regions. The [results](CONDITIONAL_AXIS_RESULTS.md) retain both alternatives,
+every profile, complete verification cost and the fixed-work projection. No
+coverage statement follows from a deterministic profile check or exact replay.
+No broad study, interval inflation, automatic order increase or player admission
+is authorized by this pilot.
+
+## December 10 amortized-control feasibility
+
+The [frozen design](AMORTIZED_CONTROL_DESIGN.md) precedes all new development
+outcomes. Each component control has a proven zero expectation, with independent
+conditional-density and integration checks. The eight constructions on each of
+four consumed geometries use separate fitting and diagnostic entropy. Every
+prior block retains its own fitting mass and full numerator/normalizer covariance;
+all 99 coordinates include deliberately wrong endpoints.
+
+The [complete screen](AMORTIZED_CONTROL_RESULTS.md) rejects progression on all
+four geometries. Its iid variance proxy is not a QMC confidence bound or a
+coverage measurement. Empirical training projection floors are not population
+lower bounds. No diagnostic result changes the original .01 SD/.001 CDF limits,
+coverage procedure or player-admission rules. Exact 33-file replay confirms
+reproducibility only. No new coverage campaign or sealed NFL evaluation is run.

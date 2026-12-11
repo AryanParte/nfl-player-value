@@ -2,14 +2,111 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
-## December 8 schedule confirmation
+## December 10 amortized feasibility — close the fixed approximation
 
-The same development automation is ACTIVE at **5:00 AM America/New_York daily**,
-with the next nominal run verified for **December 9, 2026 at 5:00 AM EST**.
-The saved prompt and workflow enforce the December 9 start and the existing
-early-wake wait. This manual documentation update does not rerun a model study,
-change production refresh or alter NFL Opponent Intelligence. Continue model
-recovery from the current open research PRs, including #49, after inspecting GitHub.
+The [complete study](docs/AMORTIZED_CONTROL_RESULTS.md) implements one reusable
+known-expectation control and retains all 32 constructions. Its independent
+development split fails every geometry's worst-coordinate rule, and neither
+curved geometry approaches the required 50% energy reduction. The work budget,
+independent arithmetic tests, semantic checks and exact 33-file replay pass.
+These are separate facts; no numerical certificate or player score follows.
+
+Do not launch this candidate's coverage campaign or tune its knots, ridge or
+axis. Next justify one compact full-interaction known-integral approximation
+with a frozen capacity/work screen and fresh development seeds. The observed
+training projection floor and weak independent transfer do not support a
+ridge-only retry. Preserve every original decision and the unchanged numerical
+precision requirements. Player calibration and observational admission remain
+critical after numerical feasibility; do not replace the cross-position product.
+
+The existing Explorer refresh succeeds on December 8, including publish, under
+main's timeout repair. No additional deployment work is required to close that
+specific blocker. Ranked publication, qualification, defense/comparability and
+player explanations/history remain in [M1–M6](docs/MILESTONES.md). This unit is
+stacked PR #51 on #49; schedule-doc PR #50 remains independent. The existing
+daily 5 AM America/New_York schedule and other project are unchanged.
+
+## December 8 schedule confirmation (dated readback)
+
+The December 8 verification found the existing development automation ACTIVE at
+**5:00 AM America/New_York daily**, with its next nominal run then set for
+**December 9, 2026 at 5:00 AM EST**. The saved prompt and workflow enforce the
+December 9 start and the existing early-wake wait. This is a dated configuration
+record; the same daily recurrence continues afterward. Production refresh and
+NFL Opponent Intelligence are unchanged. Research PRs #47–#49 and #51 have since
+been merged by the owner; continue from the December 10 decision above after
+inspecting GitHub, without repeating completed studies.
+
+## December 8 unbiased inner residual — close the fixed-work alternative
+
+The [comparison](docs/INNER_RESIDUAL_RESULTS.md) completes 227 shared trials and
+retains 29 unattempted identities under its conservative storage reservation.
+Correcting quadrature bias does not repair fixed-work accuracy: curved precision
+is 0/64 in both complete cases and scaled MSE worsens 4.94–5.80 times on the
+three complete cases. The partial fourth case cannot certify efficiency.
+No scoring module is admitted and no validation rule is weakened.
+
+The next bounded prerequisite is an independently trained, analytically integrated
+conditional control with a single target call per evaluated point. Freeze its
+identity, training-only feasibility diagnostic and full work before a fresh
+coverage campaign. No further knot/axis search, automatic higher sample budget,
+topping up or repeat of this rejected study. Derive an appropriate record-size
+bound before another bounded run; the current 163.7 MB stop reflects conservative
+reservation rather than full use of the 200 MB cap.
+
+Player calibration, first-unit and both sensitivity contrasts, qualification,
+defensive comparability and admitted leaderboard/history remain the product
+milestones. [PR #49](https://github.com/AryanParte/nfl-player-value/pull/49) is
+stacked on #48 and #47; independent modeling does not await their merges.
+The Week 13 local Explorer, stopped servers, 5 AM development schedule and
+independent production refresh are preserved.
+
+## December 7 conditional integration — feasibility not established
+
+The [frozen pilot](docs/CONDITIONAL_AXIS_RESULTS.md) implements normal/Student-t
+conditioning, independent reference checks, full-family error diagnosis and
+complete target-work accounting. All 144 profiles execute. Order 16 passes 0;
+order 32 passes 25. Only 92 references verify, and the rules also fail within
+that set. Full semantic reconstruction and exact 145-file replay pass.
+
+Close these fixed-rule alternatives without a larger study, order increase or
+weaker limit. The next bounded hypothesis is an unbiased inner-residual
+correction: first freeze its algebra, one approximation, fixed work and fresh
+known-answer coverage rules. Include every cost and failure. It removes the
+specific deterministic-bias mechanism only if implemented correctly; a fixed-
+cost precision improvement is still unproven. Do not silently convert the current
+prototype into a scoring estimator. Player calibration and observational
+admission remain next requirements after numerical validation.
+
+All 17 scoring modules remain unavailable. Participation, defense/comparability,
+ranked player explanations/history and independent publication remain on the
+milestone backlog. This is stacked on open #47, not blocked on its merge. The
+existing 5 AM schedule and other project stay untouched; local servers remain
+stopped and the separate Week 13 Explorer snapshot is preserved.
+
+## December 6 full-family allocation — rejected
+
+The [fixed-work comparison](docs/FAMILY_ALLOCATION_RESULTS.md) completes 256
+independent constructions / 768 paired outcomes. The candidate worsens fresh-
+case MSE by 7.30%, with curved precision 0/64 and 5/64. Full semantic diagnosis
+passes; exact replay reproduces all 257 files byte for byte. Neither full-family objective repairs the
+precision blocker, and no scoring module is admitted.
+
+The full-family sum usually keeps baseline counts on curved cases. The max
+objective lowers its independent 1/n pilot surrogate but worsens observed coarse
+variance there. Stop this allocation-tuning branch. Next freeze a bounded pilot
+that conditionally integrates one variance hyperparameter, with independently
+verified conditional expectations, inner quadrature bias, fresh known answers
+and complete fixed-work accounting. This is distinct from the already-integrated
+Gaussian player coefficients and the rejected full tensor reference. Do not
+launch a broad campaign if analytic or budget checks fail; no automatic degree,
+interval, prior or gate changes. Player calibration, qualification and defense
+remain required before any score enters the unified leaderboard.
+
+The owner merged #46 and its concrete publisher timeout repair. Main CI passes;
+a later production deployment under the new cap is still unverified. The local
+Week 13 Explorer refresh remains separate from model admission and deployment.
+The 5 AM schedule, existing automation and other project are unchanged.
 
 ## December 5 fixed cubic comparison — precision still fails
 

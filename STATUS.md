@@ -1,22 +1,142 @@
 # Project status
 
-## December 8 schedule verification
+## December 10 amortized control — independent feasibility fails
 
-The existing development heartbeat remains ACTIVE at **5:00 AM America/New_York
-daily, starting December 9, 2026**. App readback verifies the next nominal run
-as December 9 at 5:00 AM EST, with a preparatory wake at 4:57:39 AM and the
-required wait until 5 AM. The identity, target thread and scientific instructions
-are preserved; NFL Opponent Intelligence and production refresh are unchanged.
-See the [workflow readback](docs/DAILY_WORKFLOW.md#december-8-readback) and
-[schedule learning note](docs/learning/2026-12-08-schedule.md).
+The [frozen study](docs/AMORTIZED_CONTROL_RESULTS.md) completes all 32 constructions
+and rejects the fixed component-quantile approximation. Training energy falls
+44%–47%, but independent curved-case ratios are .990591 and 1.002494; every
+geometry also exceeds the 1.1 worst-coordinate limit. All prospective work fits
+under 160,000 calls. Independent numerical tests, semantic checks and exact
+33-file replay pass, separately from the failed scientific feasibility screen.
+**All 17 CAVAA modules remain unavailable; no usable MVP ranking is admitted.**
 
-This manual scheduling request performs no new modeling. Ongoing research is
-preserved in open PRs #47–#49; inspect their actual state before choosing the
-next development unit. [PR #49](https://github.com/AryanParte/nfl-player-value/pull/49)
-contains the latest completed research report. The older main-branch modeling
-history below is not an instruction to repeat those completed studies.
+Empirical unregularized training floors remain 51.77%–54.78%, close to regularized
+residuals. No ridge/knot/axis retry or coverage campaign is justified for this
+candidate. Next prospectively assess whether a compact full-interaction control
+has a known integral and a useful independent approximation within the work cap.
+That is a hypothesis, not a validated fix or permission to expand degree until
+something passes. Player calibration, qualification and defense remain required.
 
-## December 5 modeling history
+This is [PR #51](https://github.com/AryanParte/nfl-player-value/pull/51), stacked on
+#49 and its #48/#47 prerequisites. The [milestones](docs/MILESTONES.md) and
+[learning report](docs/learning/2026-12-10.md) distinguish software, diagnostic
+evidence and unfinished scoring. No new NFL validation window is consumed.
+
+The independent [December 8 scheduled Explorer refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/48208329471)
+now verifies both build and publish success on main under the existing timeout
+repair. This closes the previously unverified deployment step, but publishes no
+CAVAA scores. The 5 AM America/New_York development schedule, local Explorer
+pointers, stopped development servers and other project remain unchanged.
+
+## December 8 schedule verification (dated readback)
+
+The December 8 app readback confirmed the existing development heartbeat as
+ACTIVE at **5:00 AM America/New_York daily, starting December 9, 2026**.
+At that inspection, its next nominal run was December 9 at 5:00 AM EST, with a
+preparatory wake at 4:57:39 AM and the required wait until 5 AM. These are historical
+verification timestamps, not the next run as of today's status. The identity,
+target thread and scientific instructions were preserved; NFL Opponent Intelligence
+and production refresh were unchanged. See the [workflow readback](docs/DAILY_WORKFLOW.md#december-8-readback)
+and [schedule learning note](docs/learning/2026-12-08-schedule.md).
+
+PRs #47–#49 were open when the schedule was verified; the owner has since merged
+them and #51. Resolving schedule-doc PR #50 against that main branch retains the
+December 10 modeling decision above. This documentation update runs no new model
+study and does not change the automation. Inspect GitHub before choosing new work;
+the historical reports below are not instructions to repeat completed studies.
+
+## December 8 randomized inner residual — rejected
+
+The [frozen comparison](docs/INNER_RESIDUAL_RESULTS.md) implements an unbiased
+conditional correction and retains 227 completed shared constructions plus 29
+explicit storage stops. The candidate has zero precision successes in both
+complete curved cases; their baseline counts are 3/64 and 13/64. Scaled MSE is
+4.94–5.80 times baseline on the three complete cases. The final new case is
+incomplete; its combined efficiency result remains unavailable. All 17 scoring
+modules remain unadmitted.
+
+Semantic analysis and replay preflight pass. Exact read-only replay reproduces
+all 257 files, preserving all 29 unattempted identities. The storage stop follows a conservative
+maximum-record reservation at 163,720,245 stored bytes, not exhaustion of the
+separate 200 MB free-space reserve. All original records and skipped identities
+remain; no topping up, favorable rerun or relaxed gate is permitted.
+
+Variance diagnosis shows substantial anchor noise after reducing outer samples
+by eight. Next freeze a training-only feasibility check for an amortized,
+known-expectation conditional control with one target call per evaluation point;
+prove the expectation identity and full cost before another fresh campaign.
+Do not add inner knots or change axes on these outcomes. Player calibration and
+observational review remain required after numerical validation.
+
+This is [PR #49](https://github.com/AryanParte/nfl-player-value/pull/49), stacked
+on open #48 / #47. The local Week 13 Explorer pointers and stopped development
+servers are preserved. The daily 5 AM automation and other project are unchanged.
+No later successful production refresh was observed in the December 8 API check.
+See the [milestones](docs/MILESTONES.md) and [learning report](docs/learning/2026-12-08.md).
+
+
+Updated December 7, 2026 (America/New_York); conditional integration is not
+profile-feasible. **All 17 modules remain unadmitted; no usable MVP ranking.**
+
+The [bounded pilot](docs/CONDITIONAL_AXIS_RESULTS.md) implements one-coordinate
+normal/Student-t conditioning and completes all 144 requested profiles. The
+16-point rule passes none; the 32-point rule passes 25. Only 92 references meet
+their own verification limit, and both rules fail within that verified set.
+Known density/moment/mixture identities and full semantic reconstruction pass.
+Exact replay reproduces all 145 files byte for byte. Software verification is not scoring admission.
+
+Do not launch the broad comparison or increase order. Next freeze one bounded
+unbiased inner-residual alternative with analytical accounting, complete fixed
+work and fresh known-answer coverage. The observed inner error cannot be hidden
+inside an outer Monte Carlo interval. Keep the original precision, priors and
+scientific player estimand. [M1–M6](docs/MILESTONES.md) retains the full backlog.
+
+Branch `codex/conditional-axis-study` is stacked on still-open #47 at `a9428d9`;
+its exact-head CI passes and it has no reviews. Main is still `e30fd85`. Design
+`8c58728` and producer `e628e9b` precede the pilot. The existing 5 AM automation
+is unchanged. The owner requested closing ports during this run: no project
+server was listening, and none was started. OS Control Center/MEGAsync listeners
+were left untouched. Public and built local Week 13 pointers remain intact.
+
+The model archive still ends November 7 evening. The last observed production
+run remains December 4's cancelled publisher; a successful run under the merged
+30-minute cap is unverified. The deployed Explorer is not a CAVAA leaderboard.
+
+## December 6 full-family allocation (completed history)
+
+Updated December 6, 2026 (America/New_York); full-family allocation is rejected.
+
+The [frozen allocation comparison](docs/FAMILY_ALLOCATION_RESULTS.md) completes
+256 independent constructions / 768 paired outcomes. The candidate has precision
+0/64 and 5/64 on curved cases versus 58 required, and fresh-case scaled MSE
+increases 7.30%. Full semantic diagnosis passes; exact replay reproduces all
+257 files byte for byte.
+All 17 scoring modules remain unadmitted. There is no usable MVP leaderboard.
+
+Own-prior mass and covariance handling pass independent checks. The sum rule
+usually retains original curved-case counts; the max rule changes them but its
+pilot improvement reverses on actual coarse variance. Stop further tuning of
+these allocation objectives. Next freeze a bounded conditional-integration
+feasibility pilot for one variance hyperparameter, including inner-error checks,
+fixed target-work accounting and analytic controls before any broad study.
+Do not change priors, intervals or the original precision gates. See
+[M1–M6](docs/MILESTONES.md) for every remaining product requirement.
+
+The owner merged #46 at `e30fd85`; main CI passed and no PR was open at startup.
+[PR #47](https://github.com/AryanParte/nfl-player-value/pull/47) is the review unit;
+Design `17a86ec` and producer `64e7573` precede the new experiment.
+The existing 5 AM automation is unchanged.
+The Dec 4 production timeout repair is merged, but a successful subsequent
+production publication remains unverified. Explorer deployment is not scoring
+admission. The model archive still ends November 7 evening.
+
+The owner's separate Dec 5 local refresh reaches Week 13: 180 completed games,
+22,017 plays and 621 observed players, with unsupported scores still null. Both
+local public and built snapshot pointers remain intact. CAVAA's local servers
+are stopped. This local refresh is not an updated scoring archive or a new
+hosted publication. Other projects and automations are untouched.
+
+## December 5 fixed cubic comparison (completed history)
 
 Updated December 5, 2026 (America/New_York); fixed cubic controls are rejected.
 
@@ -325,18 +445,18 @@ informational, not a fresh coverage measurement.
 
 ## Next highest-priority unit
 
-Preserve all completed rejected comparisons and their exact evidence. The fixed
-cubic comparison is complete: lower average error does not overcome curved-case
-precision failures or establish marginal coverage. Next preregister a bounded
-full-family allocation comparison using each prior's own pilot mass and explicit
-sum-versus-worst-coordinate objectives at the same total target work. Check
-exact conservation and fresh known-answer coverage before any progression.
-The current pilot sees only primary-prior columns; this is a verified scope
-limitation, not proof that an allocation change will solve diffuse curved error.
-Do not select counts from the saved evaluation draws, rerun/top up this study,
-inflate intervals, promote cubic or add another polynomial degree automatically.
-The 192-fit player calibration, qualification, defense and observational admission
-remain required. The sealed Week 10 scoring evaluation has not run.
+Preserve the completed full-family allocation rejection and exact evidence. Own-
+normalizer sum allocation barely changes curved-case counts; max allocation changes
+counts but worsens error. Stop further count-objective and polynomial-degree tuning.
+Next freeze a bounded conditional-integration feasibility pilot for one variance
+hyperparameter, with an independently chosen dimension, explicit inner quadrature
+bias/error accounting, analytic known answers and the unchanged target-work cap.
+This is distinct from the existing analytic Gaussian coefficient integration and
+rejected full tensor rules. Do not launch a broad study unless those controls pass.
+No current evaluation draws select the successor, no top-up, widened interval,
+changed prior or relaxed precision gate. Player calibration (192 fits), qualification,
+defense and observational admission remain required; sealed Week 10 scoring has
+not run.
 
 The Explorer bootstrap, remote download/replay and live-site verification now
 pass. The December 2 scheduled refresh verifies restoration of the previous candidate.
@@ -350,8 +470,8 @@ production refresh remains Tuesday/Friday at 16:17 UTC, independently of the
 
 Hosted Explorer retention, remote replay and live deployment are verified on
 November 30. The December 2 scheduled refresh is verified. December 4 retention/replay succeeds,
-but publisher timeout skips deployment; the bounded cap repair awaits an owner-merged
-hosted run. Ranked publication remains unverified.
+but publisher timeout skips deployment. The cap repair is owner-merged in #46;
+a successful subsequent production run remains unverified. Ranked publication remains unverified.
 Preserve all original/corrected release packages; their current/prior Explorer
 closures do not retain every research store. The 128 MiB archive bound
 requires a reviewed growth strategy if exceeded. Administrative deletion and
