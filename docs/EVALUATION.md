@@ -918,3 +918,30 @@ coverage measurement. Empirical training projection floors are not population
 lower bounds. No diagnostic result changes the original .01 SD/.001 CDF limits,
 coverage procedure or player-admission rules. Exact 33-file replay confirms
 reproducibility only. No new coverage campaign or sealed NFL evaluation is run.
+
+## December 11 full-interaction product-kernel feasibility
+
+The [design](PRODUCT_KERNEL_DESIGN.md) freezes one 256-center Gaussian product
+basis with an analytic cube integral, independent fitting/center/diagnostic
+domains and the unchanged work/energy limits before outcomes. Scalar quadrature,
+tensor integration, signed known answers, four-way mixed differences and augmented
+least squares verify the implementation independently. Reusing the conditional
+CDF transform retains correct Student-t conditioning; marginal transforms would
+not provide independent uniforms or the claimed product expectation.
+
+All 32 constructions finish and both mixture screens pass, but curved ratios
+.813731/.807058 fail <=.5. Semantic validation and exact 33-file replay pass.
+This is an independent development diagnostic on consumed geometries, not
+randomized numerical-error coverage, QMC MSE or new football validation. The
+training projection floor is empirical; no irreducible population bound follows.
+
+The [failure analysis](PRODUCT_KERNEL_RESULTS.md) preserves every functional,
+prior, component weight and signed covariance. Component totals reconcile with
+the full diagnostic. A hindsight single-scalar variance minimum is reported only
+as a narrow diagnostic on the saved vectors, never applied to the estimator or
+selected as another arm. Neither curved case could meet the threshold even under
+that scaling. No coverage study, bandwidth/center search or gate change follows.
+Any new coordinate-transform hypothesis must first establish its Jacobian,
+support and full cost, then freeze fresh fitting/decision rules. Numerical coverage,
+archived transfer, 192-fit player calibration and observational admission remain
+unresolved; all 17 CAVAA modules stay unavailable.

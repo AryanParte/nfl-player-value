@@ -1,5 +1,30 @@
 # Project status
 
+## December 11 full-interaction control — curved feasibility fails
+
+The [product-kernel study](docs/PRODUCT_KERNEL_RESULTS.md) completes all 32
+constructions, semantic verification and exact 33-file replay. Both mixture
+screens pass; curved independent energy ratios .813731/.807058 fail the required
+<=.5 limit. Every case passes the <=1.1 worst-coordinate rule and every prospective
+work estimate fits below 160,000 calls. **All 17 CAVAA modules remain unavailable.**
+
+Independent scalar/tensor integrals and regression references pass, separately
+from scientific feasibility. The remaining curved error is spread across all
+eight component slots and genuine CDF endpoints under every prior. Even hindsight
+rescaling of this fitted adjustment cannot reach the frozen reduction target.
+Close this candidate without extra centers, bandwidth tuning or a coverage study.
+The next bounded hypothesis is a training-only nonlinear coordinate transform:
+derive its Jacobian, protected support and full work bound on analytical examples,
+then freeze its fitting/decision rules before fresh target outcomes. This is not
+a validated remedy. Player calibration and observational admission still follow.
+
+[PR #52](https://github.com/AryanParte/nfl-player-value/pull/52) is based directly
+on main `baac0dd`, after the owner merged #47–#51, including schedule PR #50.
+No unresolved prerequisite merge blocks this work. The [milestone backlog](docs/MILESTONES.md)
+and [learning report](docs/learning/2026-12-11.md) distinguish implementation,
+software evidence and remaining scoring/defense requirements. No new NFL outcomes
+are consumed. The Explorer, independent refresh and 5 AM schedule are unchanged.
+
 ## December 10 amortized control — independent feasibility fails
 
 The [frozen study](docs/AMORTIZED_CONTROL_RESULTS.md) completes all 32 constructions

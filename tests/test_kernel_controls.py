@@ -243,6 +243,45 @@ class KernelControlsTests(unittest.TestCase):
                 with self.subTest(field=field), self.assertRaises(ValueError):
                     study.read_result(output, bad_digest)
 
+    def test_component_diagnosis_reconciles_signed_energy_and_retains_denominators(self):
+        from scripts.analyze_kernel_controls import component_evidence, scalar_rescaling_diagnostic
+
+        z = np.arange(-3.5, 4.5)[:, None]
+        terms = [controls.variance_terms(z, 2 * z), controls.variance_terms(3 * z, -z)]
+        row = dict(
+            trial=0,
+            status="complete",
+            mixture_masses=[0.25, 0.75],
+            allocation={"counts": [8, 32]},
+            training_terms=terms,
+            diagnostic_terms=terms,
+            training_floor=[{"projection_residual_energy": [0.0]}] * 2,
+            component_fits=[{"component_sha256": "a" * 64}, {"component_sha256": "b" * 64}],
+        )
+        result = component_evidence([row])
+        slots = result["component_slots"]
+        self.assertAlmostEqual(sum(s["residual_share"] for s in slots.values()), 1)
+        expected = float(np.var(z) * (0.25**2 / 8 + 16 * 0.75**2 / 32))
+        self.assertAlmostEqual(sum(s["diagnostic"]["residual"] for s in slots.values()), expected)
+        self.assertLess(slots["0"]["diagnostic"]["minus_twice_covariance"], 0)
+        self.assertGreater(slots["1"]["diagnostic"]["minus_twice_covariance"], 0)
+        scalar = scalar_rescaling_diagnostic(slots["0"]["diagnostic"])
+        self.assertAlmostEqual(scalar["hindsight_scalar"], 0.5)
+        self.assertAlmostEqual(scalar["minimum_empirical_ratio"], 0)
+        self.assertFalse(scalar["estimator_selected"])
+        self.assertLess(
+            scalar_rescaling_diagnostic(slots["1"]["diagnostic"])["hindsight_scalar"], 0
+        )
+        self.assertFalse(
+            component_evidence([row, {"status": "unattempted"}])[
+                "complete_denominator_analysis_available"
+            ]
+        )
+        bad = deepcopy(row)
+        bad["diagnostic_terms"][0]["minus_twice_covariance"][0] = 0
+        with self.assertRaises(ValueError):
+            component_evidence([bad])
+
 
 if __name__ == "__main__":
     unittest.main()
