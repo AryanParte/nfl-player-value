@@ -26,6 +26,17 @@ player explanations/history remain in [M1–M6](docs/MILESTONES.md). This unit i
 stacked PR #51 on #49; schedule-doc PR #50 remains independent. The existing
 daily 5 AM America/New_York schedule and other project are unchanged.
 
+## December 8 schedule confirmation (dated readback)
+
+The December 8 verification found the existing development automation ACTIVE at
+**5:00 AM America/New_York daily**, with its next nominal run then set for
+**December 9, 2026 at 5:00 AM EST**. The saved prompt and workflow enforce the
+December 9 start and the existing early-wake wait. This is a dated configuration
+record; the same daily recurrence continues afterward. Production refresh and
+NFL Opponent Intelligence are unchanged. Research PRs #47–#49 and #51 have since
+been merged by the owner; continue from the December 10 decision above after
+inspecting GitHub, without repeating completed studies.
+
 ## December 8 unbiased inner residual — close the fixed-work alternative
 
 The [comparison](docs/INNER_RESIDUAL_RESULTS.md) completes 227 shared trials and

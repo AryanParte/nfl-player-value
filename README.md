@@ -24,8 +24,9 @@ The [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).
 Its independent production workflow passes bootstrap on November 30 and a
 scheduled refresh on December 8, including browser checks, durable release
 retention, downloaded replay and Pages. Unsupported scores remain unavailable.
-Development runs at **5:00 AM America/New_York daily** under the existing lease
-and early-start guard; no automation change is part of the modeling unit.
+Development runs at **5:00 AM America/New_York daily**, resuming December 9, 2026,
+under the existing lease and early-start guard. See the
+[December 8 schedule verification](docs/DAILY_WORKFLOW.md#december-8-readback).
 See [milestones](docs/MILESTONES.md), [learning](docs/learning/2026-12-10.md),
 [PR #51](https://github.com/AryanParte/nfl-player-value/pull/51) and the
 [production runbook](docs/PRODUCTION_REFRESH.md).

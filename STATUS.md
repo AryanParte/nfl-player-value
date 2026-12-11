@@ -28,6 +28,23 @@ repair. This closes the previously unverified deployment step, but publishes no
 CAVAA scores. The 5 AM America/New_York development schedule, local Explorer
 pointers, stopped development servers and other project remain unchanged.
 
+## December 8 schedule verification (dated readback)
+
+The December 8 app readback confirmed the existing development heartbeat as
+ACTIVE at **5:00 AM America/New_York daily, starting December 9, 2026**.
+At that inspection, its next nominal run was December 9 at 5:00 AM EST, with a
+preparatory wake at 4:57:39 AM and the required wait until 5 AM. These are historical
+verification timestamps, not the next run as of today's status. The identity,
+target thread and scientific instructions were preserved; NFL Opponent Intelligence
+and production refresh were unchanged. See the [workflow readback](docs/DAILY_WORKFLOW.md#december-8-readback)
+and [schedule learning note](docs/learning/2026-12-08-schedule.md).
+
+PRs #47–#49 were open when the schedule was verified; the owner has since merged
+them and #51. Resolving schedule-doc PR #50 against that main branch retains the
+December 10 modeling decision above. This documentation update runs no new model
+study and does not change the automation. Inspect GitHub before choosing new work;
+the historical reports below are not instructions to repeat completed studies.
+
 ## December 8 randomized inner residual — rejected
 
 The [frozen comparison](docs/INNER_RESIDUAL_RESULTS.md) implements an unbiased
