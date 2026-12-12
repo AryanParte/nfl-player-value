@@ -535,3 +535,14 @@ requires permitted workload sources, live-like missingness, verified roles,
 additional seasons and absence/uncertainty evidence. Do not convert event counts
 into scores or tune on the already observed evaluation outcomes. An exploratory
 website does not satisfy the original MVP-ranking objective.
+
+## December 12 manual PR #52 CI repair
+
+PR #52's Python 3.11 tests, coverage and syntax passed in run 48763582111,
+but the 15-minute job cap cancelled coverage-artifact upload. Python 3.12,
+3.13 and dashboard passed. The 20-minute Python job allowance already verified
+in PR #53's run 48962869734 is now backported, keeping every check and scientific
+gate. Local `make check` passes. PR #52 requires its own follow-up hosted
+verification; the final commit's result is recorded in the PR. See the
+[manual repair report](docs/learning/2026-12-12-pr52-ci.md). No scoring,
+publication, schedule or other-project changes are part of this repair.

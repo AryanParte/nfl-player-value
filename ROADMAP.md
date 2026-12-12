@@ -866,3 +866,11 @@ The fallback for failed comparability is a clearly scoped supported-position boa
 Refresh after completed games when required feeds are available. Publish the Week 10 snapshot after Week 10 completion and source checks, then continue weekly. Track unsupported-position research explicitly. Tracking attribution, graph interaction models, elaborate current-form models, and commercial feeds are later work, not dependencies for launch.
 
 Each development run should complete a substantial coherent deliverable: implementation, meaningful experiments where applicable, failure analysis, justified fixes/alternatives, verification and a documented decision. Update milestone evidence, status and learning notes, and open or update a PR. One component, commit or negative result is not an automatic stopping point. Record real blockers; filler commits are not progress.
+
+## December 12 manual CI follow-up
+
+The measured 20-minute Python job allowance is backported to PR #52 itself;
+verify its final-head hosted checks. The fix previously existed only in stacked PR #53,
+whose run 48962869734 passed. Preserve the stack and all model-validation
+requirements; this repair does not change the next scientific milestone.
+See the [repair report](docs/learning/2026-12-12-pr52-ci.md).
