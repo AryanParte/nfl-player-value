@@ -8,9 +8,10 @@ not yet constitute an admitted player-value ranking.
 
 ## Current status
 
-The [December 10 amortized-control screen](docs/AMORTIZED_CONTROL_RESULTS.md)
-completes all 32 constructions and exact offline replay. The approximation improves
-training fit but fails independent feasibility on every checked geometry.
+The [December 11 product-kernel screen](docs/PRODUCT_KERNEL_RESULTS.md)
+completes all 32 constructions and exact offline replay. Two mixture cases pass,
+but both curved cases miss the required 50% diagnostic energy reduction. The
+candidate is rejected; its independent energy reduction is about 19% there.
 **No CAVAA module or MVP ranking is admitted.**
 The numerical prerequisite, player calibration and observational attribution remain
 unresolved; passing software checks do not establish valid player scores.
@@ -27,8 +28,8 @@ retention, downloaded replay and Pages. Unsupported scores remain unavailable.
 Development runs at **5:00 AM America/New_York daily**, resuming December 9, 2026,
 under the existing lease and early-start guard. See the
 [December 8 schedule verification](docs/DAILY_WORKFLOW.md#december-8-readback).
-See [milestones](docs/MILESTONES.md), [learning](docs/learning/2026-12-10.md),
-[PR #51](https://github.com/AryanParte/nfl-player-value/pull/51) and the
+See [milestones](docs/MILESTONES.md), [learning](docs/learning/2026-12-11.md),
+[PR #52](https://github.com/AryanParte/nfl-player-value/pull/52) and the
 [production runbook](docs/PRODUCTION_REFRESH.md).
 The summaries below describe historical snapshots, not current source freshness.
 

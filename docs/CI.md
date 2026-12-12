@@ -21,10 +21,18 @@ GitHub rulesets/required-check settings were not changed or claimed verified.
 
 December 4 hosted run 47344725645 measures 626 tests / 566.454 seconds on
 Python 3.11; 3.12 and 3.13 are cancelled at the ten-minute job cap. The Python
-matrix now has a bounded 15-minute job allowance for setup, coverage reporting
+matrix then received a bounded 15-minute job allowance for setup, coverage reporting
 and runner variation. The dashboard remains at ten minutes. No assertion,
 coverage step, matrix version or scientific experiment budget was removed or
 relaxed. The cancelled run remains recorded separately from the follow-up CI.
+
+December 11 run 48763582111 passes the Python 3.11 tests, coverage and syntax
+checks, but its artifact upload begins at 10:41:19 UTC and is cancelled at the
+15-minute job boundary (job start 10:26:20). Python 3.12/3.13 and dashboard pass.
+The December 12 follow-up allows **20 minutes** for Python jobs, retaining all
+checks and versions. This addresses a measured completion/diagnostic-retention
+failure, not a scientific budget or coverage relaxation. The cancelled run is
+not reported as green; inspect the follow-up PR's hosted result separately.
 
 ## Local checks and diagnostics
 

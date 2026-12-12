@@ -2,6 +2,31 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 11 product kernels — close the full-interaction candidate
+
+The [completed study](docs/PRODUCT_KERNEL_RESULTS.md) implements analytically
+centered Gaussian product controls, freezes the design before outcomes, and
+retains all 32 constructions. Two mixture screens pass, but curved energy ratios
+.813731/.807058 miss <=.5. Exact replay and work checks pass; numerical coverage
+and scoring admission do not follow. No player score is admitted.
+
+Do not add centers, retune bandwidth/ridge, rescale the observed adjustment or
+launch this candidate's coverage campaign. Failure analysis finds diffuse
+component error and weak independent transfer; even the narrow hindsight scalar
+optimum fails. Next derive a training-only nonlinear change of coordinates for
+joint variance dependence, with a computable Jacobian and full protected support.
+Test the identity and full cost on analytical examples before freezing a bounded
+fresh development screen. Abandon that hypothesis before a campaign if its
+algebra/cost case fails. It is not a validated solution or permission to relax
+precision, coverage or player-admission requirements.
+
+This is direct-on-main [PR #52](https://github.com/AryanParte/nfl-player-value/pull/52);
+the owner has merged #47–#51, including schedule PR #50. The six product milestones
+remain explicit in [M1–M6](docs/MILESTONES.md). Defense, qualification, player
+explanations/history and ranked publication remain required. The 5 AM schedule,
+independent Explorer refresh and other project are untouched. Older entries
+below preserve the decisions at their dates; do not repeat closed studies.
+
 ## December 10 amortized feasibility — close the fixed approximation
 
 The [complete study](docs/AMORTIZED_CONTROL_RESULTS.md) implements one reusable
@@ -818,3 +843,11 @@ The fallback for failed comparability is a clearly scoped supported-position boa
 Refresh after completed games when required feeds are available. Publish the Week 10 snapshot after Week 10 completion and source checks, then continue weekly. Track unsupported-position research explicitly. Tracking attribution, graph interaction models, elaborate current-form models, and commercial feeds are later work, not dependencies for launch.
 
 Each development run should complete a substantial coherent deliverable: implementation, meaningful experiments where applicable, failure analysis, justified fixes/alternatives, verification and a documented decision. Update milestone evidence, status and learning notes, and open or update a PR. One component, commit or negative result is not an automatic stopping point. Record real blockers; filler commits are not progress.
+
+## December 12 manual CI follow-up
+
+The measured 20-minute Python job allowance is backported to PR #52 itself;
+verify its final-head hosted checks. The fix previously existed only in stacked PR #53,
+whose run 48962869734 passed. Preserve the stack and all model-validation
+requirements; this repair does not change the next scientific milestone.
+See the [repair report](docs/learning/2026-12-12-pr52-ci.md).

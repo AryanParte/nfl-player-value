@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-11",
+  "run_id": "2026-12-11-full-interaction-feasibility",
+  "pull_request": 52,
+  "base_pr": null,
+  "main_at_start": "baac0ddd403ac11b8d222708403f96d757a4b8ea",
+  "design_commit": "d6d7c770a182fcfe3d3c9976face616807af3c8b",
+  "numerical_producer": "9799b94358e2f10ba75a2141dd26dfa34afee203",
+  "plan_sha256": "430874137979e3d303fe017421c100295d21f26d403a507a6ccc239e815d4c23",
+  "source_sha256": "cf141b1c56016bfb35ae72f9804deb6f42b11185fe1e9e611efffbd10a6fdc06",
+  "parent_plan_sha256": "6fb4be0ac4bd7fbb1fac397b96dc9b2e0720ee9aeb95e3b6161eb332e254d54e",
+  "parent_source_sha256": "76e7114307f76dde3a83ea8736128c32c2fd131f063aebaa3833bf2ad33e528e",
+  "report_id": "1f088771085270a90617385abcc9608f34f7966088980da7eecb937404388557",
+  "store": "data/derived/product-kernel-feasibility-v1",
+  "stored_files": 33,
+  "stored_bytes": 84641647,
+  "decision": "reject",
+  "target_evaluations": 981571,
+  "summaries": {
+    "20": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 0.8137312603990275,
+      "maximum_coordinate_variance_ratio": 1.0073409236769684,
+      "maximum_prospective_work": 157972,
+      "feasibility_passed": false
+    },
+    "25": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 0.5014445288247543,
+      "maximum_coordinate_variance_ratio": 0.9920356930990112,
+      "maximum_prospective_work": 157396,
+      "feasibility_passed": true
+    },
+    "26": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 0.8070578158225414,
+      "maximum_coordinate_variance_ratio": 0.988410266216623,
+      "maximum_prospective_work": 157997,
+      "feasibility_passed": false
+    },
+    "27": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 0.5553430609754851,
+      "maximum_coordinate_variance_ratio": 0.8917507138717811,
+      "maximum_prospective_work": 157416,
+      "feasibility_passed": true
+    }
+  },
+  "failure_diagnosis": {
+    "20": {
+      "training_residual_ratio": 0.49010693779936915,
+      "training_projection_floor_ratio": 0.48322749123518194,
+      "diagnostic_residual_ratio": 0.8137312603990275,
+      "coordinates_worsened": 1,
+      "coordinate_count": 99,
+      "scalar_rescaling_diagnostic": {
+        "hindsight_scalar": 0.6922865399926523,
+        "minimum_empirical_ratio": 0.7678691450196871,
+        "estimator_selected": false,
+        "scope": "one_scalar_on_observed_diagnostic_vectors_not_a_population_bound"
+      },
+      "component_residual_share_range": [
+        0.0954103856931429,
+        0.16006748326789738
+      ],
+      "true_endpoint_group_ratio_range": [
+        0.835771407047838,
+        0.846487220127264
+      ]
+    },
+    "25": {
+      "training_residual_ratio": 0.3075248548552227,
+      "training_projection_floor_ratio": 0.3020221833105711,
+      "diagnostic_residual_ratio": 0.5014445288247543,
+      "coordinates_worsened": 0,
+      "coordinate_count": 99,
+      "scalar_rescaling_diagnostic": {
+        "hindsight_scalar": 0.8668145090838314,
+        "minimum_empirical_ratio": 0.48938998397673267,
+        "estimator_selected": false,
+        "scope": "one_scalar_on_observed_diagnostic_vectors_not_a_population_bound"
+      },
+      "component_residual_share_range": [
+        0.002995247926813062,
+        0.23546052263031347
+      ],
+      "true_endpoint_group_ratio_range": [
+        0.44081260890281687,
+        0.8171724931920965
+      ]
+    },
+    "26": {
+      "training_residual_ratio": 0.47716633198334235,
+      "training_projection_floor_ratio": 0.47038028607878773,
+      "diagnostic_residual_ratio": 0.8070578158225414,
+      "coordinates_worsened": 0,
+      "coordinate_count": 99,
+      "scalar_rescaling_diagnostic": {
+        "hindsight_scalar": 0.6885713770708015,
+        "minimum_empirical_ratio": 0.7574399051203778,
+        "estimator_selected": false,
+        "scope": "one_scalar_on_observed_diagnostic_vectors_not_a_population_bound"
+      },
+      "component_residual_share_range": [
+        0.08796213126544315,
+        0.1570458035702697
+      ],
+      "true_endpoint_group_ratio_range": [
+        0.7886467230997513,
+        0.8777827753302232
+      ]
+    },
+    "27": {
+      "training_residual_ratio": 0.35134750034182816,
+      "training_projection_floor_ratio": 0.34479172000419156,
+      "diagnostic_residual_ratio": 0.5553430609754851,
+      "coordinates_worsened": 0,
+      "coordinate_count": 99,
+      "scalar_rescaling_diagnostic": {
+        "hindsight_scalar": 0.8541701921845427,
+        "minimum_empirical_ratio": 0.5419932327334239,
+        "estimator_selected": false,
+        "scope": "one_scalar_on_observed_diagnostic_vectors_not_a_population_bound"
+      },
+      "component_residual_share_range": [
+        0.002886937245537886,
+        0.29130555522413304
+      ],
+      "true_endpoint_group_ratio_range": [
+        0.41079295547330985,
+        0.7667126181106224
+      ]
+    }
+  },
+  "analysis_payload_sha256": "e6cd67abe83b4a6ac4c12f497f396d5ce5f2f1e726bfde426c31aa7689468e54",
+  "analysis_file_sha256": "4b857660205ed250bc2c6ef18481aa6c90af8bc7a45eb44853e2bcd3d2c80792",
+  "timings": {
+    "build": {
+      "loop_seconds": 46.168820874765515,
+      "fixture_preparation_included": false,
+      "stage_totals": {
+        "kernel_fit_and_capacity_seconds": 11.622490209527314,
+        "diagnostic_basis_seconds": 2.8028685417957604,
+        "total_seconds": 32.69450853904709
+      }
+    },
+    "replay": {
+      "loop_seconds": 46.68432324985042,
+      "fixture_preparation_included": false,
+      "stage_totals": {
+        "kernel_fit_and_capacity_seconds": 11.68657641299069,
+        "diagnostic_basis_seconds": 2.814181791152805,
+        "total_seconds": 33.11090879747644
+      }
+    }
+  },
+  "verification": {
+    "complete_denominator": true,
+    "semantic_verification": true,
+    "exact_read_only_replay": true,
+    "producer_and_historical_source_chain_unchanged": true,
+    "local_full_make_check": true,
+    "full_suite_python_tests_at_invocation": 678,
+    "frontend_contracts": 27,
+    "final_focused_tests": 9,
+    "hosted_ci": "See PR #52 for final-head status; local checks are not hosted CI."
+  },
+  "independent_production": {
+    "last_verified_run": 48208329471,
+    "last_verified_date": "2026-12-08",
+    "explorer_published": true,
+    "ranking_published": false
+  },
+  "numerical_certified": false,
+  "ranking_ready": false,
+  "new_nfl_outcomes_evaluated": false,
+  "automation_changed": false,
+  "other_project_changed": false
+}

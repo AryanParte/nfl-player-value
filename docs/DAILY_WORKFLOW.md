@@ -152,10 +152,17 @@ the frozen 200 MB cap; do not misreport that as exhausting the free-space reserv
 The [amortized feasibility screen](AMORTIZED_CONTROL_RESULTS.md) now completes
 all 32 constructions and exact 33-file replay. It is rejected: curved independent
 energy ratios are .990591/1.002494 and every geometry fails its worst-coordinate
-rule. Do not repeat it or launch its coverage campaign. Next justify one compact
-full-interaction known-integral approximation with a prospectively fixed capacity/
-work screen and fresh development seeds. The current finite training-space floor
-and independent deterioration do not support a ridge-only retry.
+rule. Do not repeat it or launch its coverage campaign. The separately frozen
+[product-kernel screen](PRODUCT_KERNEL_RESULTS.md) now completes all 32 constructions
+and exact 33-file replay. Two mixture screens pass, but curved energy ratios
+.813731/.807058 fail <=.5. Close this candidate without a coverage study, extra
+centers, bandwidth/ridge search or hindsight scalar rescaling. Component error is
+diffuse; even the narrow single-scalar diagnostic cannot reach the required gain.
+Next derive a training-only nonlinear coordinate transform with a computable
+Jacobian, full protected support and bounded cost. Independently verify its
+identity and work on analytical examples before freezing fitting rules, fresh
+development seeds and decisions for target outcomes. This is an unvalidated
+hypothesis, not permission to tune this rejected screen or claim transport works.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed
 gate. Neither algebra nor numerical diagnostics certify a player score.
 This is distinct from a full tensor or coefficient-solver rerun. Preserve the
