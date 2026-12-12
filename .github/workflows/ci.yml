@@ -16,9 +16,10 @@ concurrency:
 jobs:
   contracts:
     runs-on: ubuntu-latest
-    # The 626-test covered suite takes 9m26s on 3.11; 3.12/3.13 hit the old
-    # ten-minute job cap. Allow bounded runner/setup variation without dropping tests.
-    timeout-minutes: 15
+    # Dec 11 run 48763582111 passed 3.11 tests/coverage/syntax but reached
+    # the 15-minute job cap during artifact upload. Keep all checks and allow
+    # bounded setup/runner variation plus diagnostic retention.
+    timeout-minutes: 20
     # Small matrix operations and spawned tests share the runner's limited CPUs.
     env:
       OPENBLAS_NUM_THREADS: '1'
