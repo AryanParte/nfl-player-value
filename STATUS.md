@@ -1,5 +1,30 @@
 # Project status
 
+## December 11 full-interaction control — curved feasibility fails
+
+The [product-kernel study](docs/PRODUCT_KERNEL_RESULTS.md) completes all 32
+constructions, semantic verification and exact 33-file replay. Both mixture
+screens pass; curved independent energy ratios .813731/.807058 fail the required
+<=.5 limit. Every case passes the <=1.1 worst-coordinate rule and every prospective
+work estimate fits below 160,000 calls. **All 17 CAVAA modules remain unavailable.**
+
+Independent scalar/tensor integrals and regression references pass, separately
+from scientific feasibility. The remaining curved error is spread across all
+eight component slots and genuine CDF endpoints under every prior. Even hindsight
+rescaling of this fitted adjustment cannot reach the frozen reduction target.
+Close this candidate without extra centers, bandwidth tuning or a coverage study.
+The next bounded hypothesis is a training-only nonlinear coordinate transform:
+derive its Jacobian, protected support and full work bound on analytical examples,
+then freeze its fitting/decision rules before fresh target outcomes. This is not
+a validated remedy. Player calibration and observational admission still follow.
+
+[PR #52](https://github.com/AryanParte/nfl-player-value/pull/52) is based directly
+on main `baac0dd`, after the owner merged #47–#51, including schedule PR #50.
+No unresolved prerequisite merge blocks this work. The [milestone backlog](docs/MILESTONES.md)
+and [learning report](docs/learning/2026-12-11.md) distinguish implementation,
+software evidence and remaining scoring/defense requirements. No new NFL outcomes
+are consumed. The Explorer, independent refresh and 5 AM schedule are unchanged.
+
 ## December 10 amortized control — independent feasibility fails
 
 The [frozen study](docs/AMORTIZED_CONTROL_RESULTS.md) completes all 32 constructions
@@ -483,3 +508,14 @@ requires permitted workload sources, live-like missingness, verified roles,
 additional seasons and absence/uncertainty evidence. Do not convert event counts
 into scores or tune on the already observed evaluation outcomes. An exploratory
 website does not satisfy the original MVP-ranking objective.
+
+## December 12 manual PR #52 CI repair
+
+PR #52's Python 3.11 tests, coverage and syntax passed in run 48763582111,
+but the 15-minute job cap cancelled coverage-artifact upload. Python 3.12,
+3.13 and dashboard passed. The 20-minute Python job allowance already verified
+in PR #53's run 48962869734 is now backported, keeping every check and scientific
+gate. Local `make check` passes. PR #52 requires its own follow-up hosted
+verification; the final commit's result is recorded in the PR. See the
+[manual repair report](docs/learning/2026-12-12-pr52-ci.md). No scoring,
+publication, schedule or other-project changes are part of this repair.
