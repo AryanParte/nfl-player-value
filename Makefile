@@ -77,7 +77,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/conditional_axis.py scripts/conditional_axis_study.py tests/test_conditional_axis.py scripts/analyze_conditional_axis.py \
  scripts/inner_residual.py scripts/inner_residual_study.py tests/test_inner_residual.py scripts/analyze_inner_residual.py \
  scripts/amortized_controls.py scripts/amortized_study.py tests/test_amortized_controls.py scripts/analyze_amortized_controls.py \
- scripts/kernel_controls.py scripts/kernel_study.py scripts/analyze_kernel_controls.py tests/test_kernel_controls.py
+ scripts/kernel_controls.py scripts/kernel_study.py scripts/analyze_kernel_controls.py tests/test_kernel_controls.py \
+ scripts/triangular_transport.py scripts/transport_study.py scripts/analyze_transport.py tests/test_triangular_transport.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests

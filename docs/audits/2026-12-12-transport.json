@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-12",
+  "run_id": "2026-12-12-transport-feasibility",
+  "pull_request": 53,
+  "base_pr": 52,
+  "base_head": "a4de74b47efdb8c4e126b8c5f24d68f772217121",
+  "main_at_start": "baac0ddd403ac11b8d222708403f96d757a4b8ea",
+  "design_commit": "6ece70aef5707137af9a81cbd8704cfe5cfada30",
+  "numerical_producer": "c0b88b6575dbbee93d7542391ecde77be791a05b",
+  "plan_sha256": "627849e2d8f63ff6473c36ba28b6eb396c0dd917d06de14d27b8bacd9b433a12",
+  "source_sha256": "a7b0e5e5056d623e101e2ea1e3eb2d68ea6efeb9a4cdff23e3d6d353c5dc91bd",
+  "parent_source_sha256": "cf141b1c56016bfb35ae72f9804deb6f42b11185fe1e9e611efffbd10a6fdc06",
+  "report_id": "dde6966626814adc89863dd1ca38f7b1cbbd22b023a20a4ab45a38ce7dfa1b08",
+  "store": "data/derived/transport-feasibility-v1",
+  "decision": "reject",
+  "requested": 32,
+  "target_evaluations": 1700658,
+  "stored_files": 33,
+  "stored_bytes": 32253220,
+  "summaries": {
+    "20": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 0.20684273467919104,
+      "maximum_coordinate_variance_ratio": 0.654760484122394,
+      "maximum_prospective_work": 168028,
+      "feasibility_passed": false
+    },
+    "25": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 6.563644881779216,
+      "maximum_coordinate_variance_ratio": 111078.48110535565,
+      "maximum_prospective_work": 167766,
+      "feasibility_passed": false
+    },
+    "26": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 0.25487692068628554,
+      "maximum_coordinate_variance_ratio": 0.7508782153771885,
+      "maximum_prospective_work": 168043,
+      "feasibility_passed": false
+    },
+    "27": {
+      "requested": 8,
+      "complete": 8,
+      "failed": 0,
+      "unattempted": 0,
+      "total_energy_ratio": 6.165611500063978,
+      "maximum_coordinate_variance_ratio": 94664.12685952072,
+      "maximum_prospective_work": 167796,
+      "feasibility_passed": false
+    }
+  },
+  "failure_diagnosis": {
+    "20": {
+      "coordinates_worsened": 0,
+      "fitting_ess_range": [
+        4583.9727417913655,
+        4740.719375862416
+      ],
+      "maximum_training_weight": 0.001181131639893692,
+      "maximum_round_trip_absolute_error": 3.552713678800501e-15,
+      "true_endpoint_ratio_range": [
+        0.16357112670332324,
+        0.22971566290559464
+      ],
+      "work_stage_ranges": {
+        "baseline_diagnostic": [
+          8192,
+          8192
+        ],
+        "baseline_fit": [
+          4096,
+          4096
+        ],
+        "candidate_diagnostic": [
+          8192,
+          8192
+        ],
+        "candidate_fit": [
+          14137,
+          14182
+        ],
+        "map_fit": [
+          8192,
+          8192
+        ],
+        "physical_geometry": [
+          10366,
+          10486
+        ]
+      },
+      "signed_arm_totals": {
+        "baseline": {
+          "baseline": 7225.626535572947,
+          "adjustment": 5330.824671534356,
+          "minus_twice_covariance": -10441.817936726891,
+          "residual": 2114.633270380413
+        },
+        "candidate": {
+          "baseline": 4436.845067567267,
+          "adjustment": 4042.3309809917446,
+          "minus_twice_covariance": -8041.779520069927,
+          "residual": 437.39652848908577
+        }
+      }
+    },
+    "25": {
+      "coordinates_worsened": 99,
+      "fitting_ess_range": [
+        3859.8406394010594,
+        3872.6940313686314
+      ],
+      "maximum_training_weight": 0.000508982579768742,
+      "maximum_round_trip_absolute_error": 3.552713678800501e-15,
+      "true_endpoint_ratio_range": [
+        5.68719035467009,
+        22.488722344876184
+      ],
+      "work_stage_ranges": {
+        "baseline_diagnostic": [
+          8192,
+          8192
+        ],
+        "baseline_fit": [
+          4096,
+          4096
+        ],
+        "candidate_diagnostic": [
+          8192,
+          8192
+        ],
+        "candidate_fit": [
+          14356,
+          14466
+        ],
+        "map_fit": [
+          8192,
+          8192
+        ],
+        "physical_geometry": [
+          9900,
+          9940
+        ]
+      },
+      "signed_arm_totals": {
+        "baseline": {
+          "baseline": 3599.7625405527706,
+          "adjustment": 3540.677063635547,
+          "minus_twice_covariance": -7047.811112992666,
+          "residual": 92.62849119565159
+        },
+        "candidate": {
+          "baseline": 4725.069451931121,
+          "adjustment": 4228.436402065565,
+          "minus_twice_covariance": -8345.525331853416,
+          "residual": 607.9805221432697
+        }
+      }
+    },
+    "26": {
+      "coordinates_worsened": 0,
+      "fitting_ess_range": [
+        4621.550118525459,
+        4823.39131668427
+      ],
+      "maximum_training_weight": 0.0010815641274832196,
+      "maximum_round_trip_absolute_error": 3.552713678800501e-15,
+      "true_endpoint_ratio_range": [
+        0.20947177221271052,
+        0.28341253628263574
+      ],
+      "work_stage_ranges": {
+        "baseline_diagnostic": [
+          8192,
+          8192
+        ],
+        "baseline_fit": [
+          4096,
+          4096
+        ],
+        "candidate_diagnostic": [
+          8192,
+          8192
+        ],
+        "candidate_fit": [
+          14112,
+          14167
+        ],
+        "map_fit": [
+          8192,
+          8192
+        ],
+        "physical_geometry": [
+          10411,
+          10561
+        ]
+      },
+      "signed_arm_totals": {
+        "baseline": {
+          "baseline": 6787.895156326207,
+          "adjustment": 5235.59440967674,
+          "minus_twice_covariance": -10191.542749696857,
+          "residual": 1831.9468163060926
+        },
+        "candidate": {
+          "baseline": 4655.713379105895,
+          "adjustment": 4280.559580721217,
+          "minus_twice_covariance": -8469.35199642597,
+          "residual": 466.92096340114125
+        }
+      }
+    },
+    "27": {
+      "coordinates_worsened": 99,
+      "fitting_ess_range": [
+        3733.2269430394217,
+        3752.5506988573657
+      ],
+      "maximum_training_weight": 0.0005249815844112803,
+      "maximum_round_trip_absolute_error": 4.440892098500626e-15,
+      "true_endpoint_ratio_range": [
+        5.06806701893914,
+        18.366451119655277
+      ],
+      "work_stage_ranges": {
+        "baseline_diagnostic": [
+          8192,
+          8192
+        ],
+        "baseline_fit": [
+          4096,
+          4096
+        ],
+        "candidate_diagnostic": [
+          8192,
+          8192
+        ],
+        "candidate_fit": [
+          14356,
+          14491
+        ],
+        "map_fit": [
+          8192,
+          8192
+        ],
+        "physical_geometry": [
+          9930,
+          9960
+        ]
+      },
+      "signed_arm_totals": {
+        "baseline": {
+          "baseline": 3738.6786311921924,
+          "adjustment": 3657.432724107059,
+          "minus_twice_covariance": -7297.554787552924,
+          "residual": 98.556567746328
+        },
+        "candidate": {
+          "baseline": 4511.069176139099,
+          "adjustment": 4038.2269858246646,
+          "minus_twice_covariance": -7941.634654460168,
+          "residual": 607.6615075035944
+        }
+      }
+    }
+  },
+  "analysis_payload_sha256": "5a44bb060bb3b5c380291e18beadef33f7f582576da330c57a8f1daf7fa09352",
+  "analysis_file_sha256": "9b1af3dcd8f03284a47a2a5907670dd337108bf080572d7911bc06297ae3fdaa",
+  "timings": {
+    "build": {
+      "loop_seconds": 67.76552524976432,
+      "fixture_preparation_included": false,
+      "stage_seconds": {
+        "baseline_diagnostic": 12.814667709171772,
+        "baseline_fit": 7.822693374939263,
+        "candidate_diagnostic": 12.846691128332168,
+        "candidate_fit": 13.789739332161844,
+        "map_fit": 3.0612519993446767,
+        "physical_geometry": 4.2426023334264755
+      }
+    },
+    "replay": {
+      "loop_seconds": 68.12055524997413,
+      "fixture_preparation_included": false,
+      "stage_seconds": {
+        "baseline_diagnostic": 12.814184452407062,
+        "baseline_fit": 7.868458666373044,
+        "candidate_diagnostic": 12.906197542790323,
+        "candidate_fit": 13.92353929579258,
+        "map_fit": 3.0886523332446814,
+        "physical_geometry": 4.2971230815164745
+      }
+    }
+  },
+  "verification": {
+    "semantic": true,
+    "exact_read_only_replay": true,
+    "full_local_check": true,
+    "python_tests_at_invocation": 686,
+    "frontend_contracts": 27,
+    "focused_tests": 7,
+    "original_sources_unchanged": true,
+    "hosted_final_head": "Inspect PR #53; local checks are not hosted CI."
+  },
+  "ci_repair": {
+    "prior_run": 48763582111,
+    "python311_tests_coverage_syntax_passed": true,
+    "prior_job_cancelled_during_upload": true,
+    "previous_limit_minutes": 15,
+    "new_limit_minutes": 20
+  },
+  "numerical_certified": false,
+  "ranking_ready": false,
+  "new_nfl_outcomes_evaluated": false,
+  "automation_changed": false,
+  "other_project_changed": false
+}

@@ -945,3 +945,28 @@ Any new coordinate-transform hypothesis must first establish its Jacobian,
 support and full cost, then freeze fresh fitting/decision rules. Numerical coverage,
 archived transfer, 192-fit player calibration and observational admission remain
 unresolved; all 17 CAVAA modules stay unavailable.
+
+## December 12 triangular transport
+
+The [frozen design](TRANSPORT_DESIGN.md) learns only from a dedicated physical
+proposal sample. Inverse/forward checks, a finite-difference determinant and
+independent transformed normal densities verify the change of variables. Signed
+quadrature answers detect the deliberately omitted non-unit Jacobian. Ridge
+matches an independent augmented least-squares solve. Positive triangular scales
+preserve full support, without a uniform tail-density or posterior-accuracy claim.
+
+Both diagnostic splits occur after the map, proposal fits and controls are fixed.
+The same physical prior blocks, functionals and training ratio transform remain
+in both arms. Their different sampling measures preclude interpreting the
+comparison as a pointwise paired covariance test. Original component masses,
+each arm's allocation and signed control covariance are retained. The saved
+stage ledger charges both proposal fits and map fitting; comparator-only work
+is excluded only from the standalone projection, not experimental totals.
+
+The [complete results](TRANSPORT_RESULTS.md) show curved diagnostic gains but
+mixture deterioration on all 99 coordinates, plus an unchanged work-limit failure.
+All 32 identities and the exact 33-file replay are retained. ESS and round-trip
+diagnostics do not validate numerical error intervals or remove the adverse
+mixture findings. No fresh NFL window, numerical coverage or player admission
+follows. Any successor must prove its full-mixture density/control expectations
+and actual cost reuse, freeze fresh evaluation rules, and retain all failures.

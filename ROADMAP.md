@@ -2,6 +2,29 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 12 transport — retain gains without claiming admission
+
+The [completed comparison](docs/TRANSPORT_RESULTS.md) verifies the triangular
+map's identity and evaluates all 32 constructions. Curved energy improves
+75%–79%, but both mixtures worsen and projected work exceeds 160,000 calls.
+Exact replay passes. Close this fixed candidate; numerical coverage and scoring
+remain unresolved. Do not rerun it, route by known case labels, tune its order/
+basis/ridge or raise the work allowance.
+
+The next bounded decision is a physical-plus-transported representation that
+retains the original proposal/control strengths, with an explicit full density,
+known control expectations and documented reuse of fitting evidence. Prove those
+identities and actual cost before freezing a fresh comparison. Cached/reused
+evaluations must exist and be provenance-bound; omitting a charge is not a repair.
+This is a hypothesis, not an approved estimator. Archived transfer, player
+calibration, qualification, defense/comparability and ranked history remain in
+[M1–M6](docs/MILESTONES.md).
+
+[PR #53](https://github.com/AryanParte/nfl-player-value/pull/53) is stacked on #52.
+A measured CI artifact-upload timeout is repaired without removing checks. The
+5 AM development schedule, independent production refresh and other project
+remain unchanged. Older decisions below are historical, not repeat-run requests.
+
 ## December 11 product kernels — close the full-interaction candidate
 
 The [completed study](docs/PRODUCT_KERNEL_RESULTS.md) implements analytically
