@@ -158,11 +158,17 @@ and exact 33-file replay. Two mixture screens pass, but curved energy ratios
 .813731/.807058 fail <=.5. Close this candidate without a coverage study, extra
 centers, bandwidth/ridge search or hindsight scalar rescaling. Component error is
 diffuse; even the narrow single-scalar diagnostic cannot reach the required gain.
-Next derive a training-only nonlinear coordinate transform with a computable
-Jacobian, full protected support and bounded cost. Independently verify its
-identity and work on analytical examples before freezing fitting rules, fresh
-development seeds and decisions for target outcomes. This is an unvalidated
-hypothesis, not permission to tune this rejected screen or claim transport works.
+The separately frozen [transport comparison](TRANSPORT_RESULTS.md) now completes
+all 32 constructions and exact 33-file replay. Its inverse/Jacobian and analytical
+integrals pass, and curved energy ratios improve to .206843/.254877. However,
+mixture ratios worsen to 6.563645/6.165612 and prospective work reaches 168,043
+versus 160,000. Close this candidate without a coverage campaign, order/basis/
+ridge search, target-label routing or budget increase. The next bounded design
+must retain useful physical proposal/control components, prove any combined full
+density and known expectations, and identify actual fitting-evidence reuse or
+another justified cost reduction before outcomes. Verify those identities/work
+before freezing a fresh comparison; the current implementation does not provide
+that reuse. This is an unvalidated hypothesis, not permission to claim a score.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed
 gate. Neither algebra nor numerical diagnostics certify a player score.
 This is distinct from a full tensor or coefficient-solver rerun. Preserve the

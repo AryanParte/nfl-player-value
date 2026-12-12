@@ -1,5 +1,32 @@
 # Project status
 
+## December 12 transport — curved gains, mixture and work failures
+
+The [frozen transport study](docs/TRANSPORT_RESULTS.md) completes all 32
+constructions and exact 33-file replay. Curved ratios .206843/.254877 pass the
+energy/coordinate screen; mixture ratios 6.563645/6.165612 fail, with all 99
+coordinates worse. Prospective work reaches 168,043 versus the unchanged 160,000
+cap. **The overall decision is reject; all 17 CAVAA modules remain unavailable.**
+
+Independent inverse, Jacobian, density, signed-integral and regression checks
+pass. Fitting weights/scales are stable; the global map degrades both mixture
+sampling and the fixed control approximation. Original proposal fitting and map
+training are retained in the work projection. No case-label routing, favorable
+subset, extra budget or numerical-coverage claim follows.
+
+Next derive a proposal/control representation preserving the physical component
+while adding any transported component with a correct full density and known
+expectation. Establish genuinely reusable fitting evidence or another justified
+cost reduction before freezing fresh diagnostics. This is an unvalidated design
+question; player calibration, qualification and defense remain required.
+
+[PR #53](https://github.com/AryanParte/nfl-player-value/pull/53) is stacked on open
+#52 at `a4de74b`; main is `baac0dd`. The prior PR's software checks pass, but its
+3.11 job times out during artifact upload. This unit gives Python CI 20 minutes,
+retaining every check. Hosted follow-up status is separate from local success.
+See the [milestones](docs/MILESTONES.md) and [learning report](docs/learning/2026-12-12.md).
+No new NFL outcomes, deployment changes or automation changes are included.
+
 ## December 11 full-interaction control — curved feasibility fails
 
 The [product-kernel study](docs/PRODUCT_KERNEL_RESULTS.md) completes all 32
