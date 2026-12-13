@@ -1,5 +1,28 @@
 # Project status
 
+## December 13 protected transport — budget passes, mixtures still fail
+
+The [frozen comparison](docs/PROTECTED_TRANSPORT_RESULTS.md) completes all 32
+constructions and exact 33-file replay. Verified reuse preserves all original
+fitting charges and reduces maximum projected work to 152,340 calls. Curved
+energy ratios .256860/.298235 pass; mixture ratios 1.206687/1.118025 fail.
+**The candidate is rejected; all 17 CAVAA modules remain unavailable.**
+
+Independent density/control/signed-integral checks and software tests pass.
+Posthoc best-count bounds remain worse on both mixtures, so allocation alone
+cannot remove this observed variance-proxy failure. These bounds are never used
+for estimation or treated as QMC error/coverage evidence. Close the fixed blend
+without retuning it. Next derive and analytically verify a training-only
+density-weight objective, with complete cost and no case-label routing, before
+freezing a fresh comparison. Calibration, participation and defense remain required.
+
+[PR #54](https://github.com/AryanParte/nfl-player-value/pull/54) starts from main
+`1c4e9c4`, after owner merges #52/#53. Main CI 48994053586 passes. Local checks
+and exact reconstruction are separate from final-head hosted CI recorded in the
+PR. See [milestones](docs/MILESTONES.md), [audit](docs/audits/2026-12-13-protected-transport.json)
+and [learning report](docs/learning/2026-12-13.md). No NFL scoring window,
+deployment, schedule or other project is changed.
+
 ## December 12 transport — curved gains, mixture and work failures
 
 The [frozen transport study](docs/TRANSPORT_RESULTS.md) completes all 32

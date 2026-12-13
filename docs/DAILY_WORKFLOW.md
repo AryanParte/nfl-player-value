@@ -163,12 +163,19 @@ all 32 constructions and exact 33-file replay. Its inverse/Jacobian and analytic
 integrals pass, and curved energy ratios improve to .206843/.254877. However,
 mixture ratios worsen to 6.563645/6.165612 and prospective work reaches 168,043
 versus 160,000. Close this candidate without a coverage campaign, order/basis/
-ridge search, target-label routing or budget increase. The next bounded design
-must retain useful physical proposal/control components, prove any combined full
-density and known expectations, and identify actual fitting-evidence reuse or
-another justified cost reduction before outcomes. Verify those identities/work
-before freezing a fresh comparison; the current implementation does not provide
-that reuse. This is an unvalidated hypothesis, not permission to claim a score.
+ridge search, target-label routing or budget increase. The separately frozen [protected mixture](PROTECTED_TRANSPORT_RESULTS.md) now
+completes all 32 constructions and exact 33-file replay. Verified fitting reuse
+brings projected work below 160,000 and curved ratios .256860/.298235 pass.
+Mixture ratios 1.206687/1.118025 fail; even hindsight best counts do not remove
+that observed variance-proxy loss. Close the fixed blend without a coverage
+campaign, retuned weights/distribution or a favorable subset. Next derive and
+analytically verify a training-only density-weight/control objective with full
+cost before freezing fresh outcomes. No case labels or saved evaluation samples
+may train the selector. It is not implemented or validated by this study.
+Owner-merged #52/#53 are in main `1c4e9c4`; main CI passes on December 13.
+[PR #54](https://github.com/AryanParte/nfl-player-value/pull/54) contains this unit.
+All numerical coverage, player calibration, qualification and defensive gates
+remain required; no score is admitted.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed
 gate. Neither algebra nor numerical diagnostics certify a player score.
 This is distinct from a full tensor or coefficient-solver rerun. Preserve the
