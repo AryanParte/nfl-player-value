@@ -90,6 +90,9 @@ every pooled coordinate ratio <=1.1, and <=160,000 standalone target calls.
 Zero baseline energy with positive candidate energy fails. Keep the 200,000-call
 diagnostic cap, 300 seconds/trial, 5,400 seconds/loop, 512 MB new storage and
 1 GB free-space reserve. Retain failed/unattempted identities without retry.
+Semantic verification reconstructs diagnostic responses; record these calls
+separately and include them in the 200,000-call construction/verification bound.
+Reconstruction never counts as additional independent evidence.
 
 ## Verification, decision and follow-through
 
