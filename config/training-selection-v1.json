@@ -1,0 +1,32 @@
+{
+  "experiment": "training-only-transport-selection-v1",
+  "parent_plan": "config/protected-transport-v1.json",
+  "parent_sha256": "a0ac0d6260d4202826b6c2253920d608a01960580319214261f85f7bbe7a2a59",
+  "parent_source_sha256": "c0c483bfafb8a821e5636294b8956d4f59d98bfbdce2c17b8081c691237f5657",
+  "family_plan": "config/family-control-preflight-v1.json",
+  "base_seed": 2026121401,
+  "targets": [20, 25, 26, 27, 28, 29],
+  "curved": [20, 26, 28],
+  "trials": 8,
+  "selection_nodes": 128,
+  "evaluation_nodes": 1024,
+  "rule": "strict_loss_reduction_each_prior_else_physical",
+  "minimum_precision_fraction": 0.90,
+  "truth_check_tolerance": 1e-8,
+  "new_targets": {
+    "28": {
+      "kind": "curved", "curvature": -1.15,
+      "means": [[-0.2,0.1,0.15,-0.25]],
+      "covariances": [[[1.1,-0.2,0.1,0],[-0.2,0.9,0.05,-0.1],[0.1,0.05,1.0,0.2],[0,-0.1,0.2,1.1]]],
+      "probabilities": [1.0]
+    },
+    "29": {
+      "kind": "mixture", "curvature": 0.0,
+      "means": [[0.2,-0.1,0.3,-0.25],[3.8,4.1,-3.6,3.2]],
+      "covariances": [[[0.9,0.1,0,-0.2],[0.1,1.1,0.15,0],[0,0.15,1.1,-0.1],[-0.2,0,-0.1,1.0]],[[0.75,0.1,0,-0.1],[0.1,0.8,-0.1,0],[0,-0.1,0.6,0.1],[-0.1,0,0.1,0.85]]],
+      "probabilities": [0.85,0.15]
+    }
+  },
+  "numerical_certified": false,
+  "ranking_ready": false
+}
