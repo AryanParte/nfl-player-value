@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+December 13 numerical prerequisite: the [frozen protected mixture](PROTECTED_TRANSPORT_DESIGN.md)
+and [complete results](PROTECTED_TRANSPORT_RESULTS.md) verify density/Jacobian,
+known control integrals, signed answers and actual fitting reuse. All 32
+constructions fit the work cap; mixture accuracy still fails. A posthoc
+best-count diagnostic is conditional on observed variance proxies and is never
+an estimator, fresh validation or a QMC error bound. Preserve the rejection;
+training reuse and software correctness do not imply numerical coverage,
+player calibration or attribution admission. No football evaluation window or
+scientific threshold is changed.
+
 December 8 numerical prerequisite: the [inner-residual design](INNER_RESIDUAL_DESIGN.md)
 freezes one approximation and complete eight-call cost before new evaluation.
 Independent polynomial antiderivatives verify both its expectation and residual

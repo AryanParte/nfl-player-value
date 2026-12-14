@@ -2,6 +2,28 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 13 protected transport — close the fixed blend
+
+The [completed comparison](docs/PROTECTED_TRANSPORT_RESULTS.md) preserves curved
+gains and repairs work through verified fitting reuse. All 32 constructions and
+exact 33-file replay complete. Mixture energy and coordinate requirements still
+fail; even posthoc optimal allowed counts leave losses. No numerical-coverage
+campaign or scoring admission follows. Do not rerun this candidate, promote a
+subset, or tune its weights/distribution/gates on these outcomes.
+
+Next derive a training-only objective for the full-family density-weight/control
+problem. Verify the integral/control identities on analytical examples and bound
+all selection work before freezing any fresh experiment. Such a selector is not
+implemented or validated here. No automatic weight search, budget increase or
+case-label routing. Numerical coverage, archived transfer, player calibration,
+qualification and defense/comparability remain the path to a scoring module.
+
+[PR #54](https://github.com/AryanParte/nfl-player-value/pull/54) is based directly
+on main `1c4e9c4`; the owner merged #52/#53 and main CI passes. The existing
+5 AM development schedule and independent Explorer refresh remain unchanged.
+The [milestone backlog](docs/MILESTONES.md) distinguishes implementation from
+scientific evidence and the still-unavailable leaderboard.
+
 ## December 12 transport — retain gains without claiming admission
 
 The [completed comparison](docs/TRANSPORT_RESULTS.md) verifies the triangular

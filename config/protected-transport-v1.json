@@ -1,0 +1,48 @@
+{
+  "experiment": "protected-transport-mixture-v1",
+  "parent_plan": "config/transport-feasibility-v1.json",
+  "parent_sha256": "627849e2d8f63ff6473c36ba28b6eb396c0dd917d06de14d27b8bacd9b433a12",
+  "parent_source_sha256": "a7b0e5e5056d623e101e2ea1e3eb2d68ea6efeb9a4cdff23e3d6d353c5dc91bd",
+  "base_seed": 2026121301,
+  "targets": [
+    20,
+    25,
+    26,
+    27
+  ],
+  "consumed_geometries": [
+    20,
+    25,
+    26,
+    27
+  ],
+  "trials": 8,
+  "order": [
+    0,
+    2,
+    3,
+    1
+  ],
+  "diagnostic_nodes_per_component": 1024,
+  "relative_ridge": 1e-06,
+  "controls_per_component": 8,
+  "selection_relative_norm": 1e-12,
+  "maximum_seconds_per_trial": 300,
+  "maximum_seconds_total": 5400,
+  "maximum_diagnostic_target_evaluations": 200000,
+  "maximum_prospective_standalone_target_evaluations": 160000,
+  "maximum_stored_bytes": 512000000,
+  "minimum_free_bytes": 1000000000,
+  "maximum_curved_energy_ratio": 0.5,
+  "maximum_mixture_energy_ratio": 1.0,
+  "maximum_coordinate_variance_ratio": 1.1,
+  "failure_policy": "retain_all_no_retry_no_nfl_access",
+  "evidence_scope": "independent_development_split_not_coverage_or_admission",
+  "numerical_certified": false,
+  "ranking_ready": false,
+  "physical_mass": 0.5,
+  "latent_central_mass": 0.9,
+  "latent_df": 5,
+  "map_training": "verified_all_saved_em_stages",
+  "joint_training": "verified_physical_and_latent_batches"
+}
