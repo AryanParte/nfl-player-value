@@ -168,12 +168,16 @@ completes all 32 constructions and exact 33-file replay. Verified fitting reuse
 brings projected work below 160,000 and curved ratios .256860/.298235 pass.
 Mixture ratios 1.206687/1.118025 fail; even hindsight best counts do not remove
 that observed variance-proxy loss. Close the fixed blend without a coverage
-campaign, retuned weights/distribution or a favorable subset. Next derive and
-analytically verify a training-only density-weight/control objective with full
-cost before freezing fresh outcomes. No case labels or saved evaluation samples
-may train the selector. It is not implemented or validated by this study.
-Owner-merged #52/#53 are in main `1c4e9c4`; main CI passes on December 13.
-[PR #54](https://github.com/AryanParte/nfl-player-value/pull/54) contains this unit.
+campaign, retuned weights/distribution or a favorable subset.
+[PR #54](https://github.com/AryanParte/nfl-player-value/pull/54) is merged in
+`957bdd3` and main CI passes.
+
+The [December 14 training-only screen](TRAINING_SELECTION_RESULTS.md) completes
+48 fits. Precision passes but held-out mixture 29 fails. Close this rule without
+a coverage campaign. No case labels or saved evaluation samples may train a
+selector. The [paired training identity](PAIRED_LOSS_IDENTITY.md) has finite
+checks in both covariance directions. Verify direct fitted-control equivalence
+and cost on independent analytical examples before freezing any new comparison.
 All numerical coverage, player calibration, qualification and defensive gates
 remain required; no score is admitted.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed

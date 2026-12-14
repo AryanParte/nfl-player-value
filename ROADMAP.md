@@ -2,6 +2,25 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 14 decision and next scoring prerequisite
+
+The [training-only comparison](docs/TRAINING_SELECTION_RESULTS.md) passes the
+full precision and cost checks but fails the held-out proxy requirement on
+new mixture 29. Close this candidate. Do not reuse any of the six cases for
+tuning, switch estimators in hindsight, increase work or relax the gates.
+
+1. Verify [two-net training loss](docs/PAIRED_LOSS_IDENTITY.md) with direct
+   fitted controls, separate physical and mapped densities, signed responses
+   and unchanged counts on independent analytical fixtures. Measure covariance
+   in both directions. Confirm the 2,304-call selection ledger.
+2. Only after these checks, freeze fresh geometries, domains and decision
+   rules for a bounded comparison. Keep precision, coverage and proxy loss
+   separate. Require independent powered numerical validation and archived
+   transfer before 192-fit calibration and observational review.
+3. Preserve the first-unit signed ledger, both sensitivities, independent
+   participation evidence and the required defensive workstream. Keep every
+   unadmitted module unavailable in Explorer and ranked history.
+
 ## December 13 protected transport — close the fixed blend
 
 The [completed comparison](docs/PROTECTED_TRANSPORT_RESULTS.md) preserves curved
