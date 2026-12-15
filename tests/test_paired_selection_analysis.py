@@ -1,11 +1,33 @@
 """Prior reversals and unequal slot weights in the paired screen."""
 
+import json
 import unittest
 import numpy as np
-from scripts.analyze_paired_selection import compare, held_out_weights
+from scripts.analyze_paired_selection import compare, held_out_weights, precision_summary
 
 
 class ReversalTests(unittest.TestCase):
+    def test_report_retains_real_numpy_failure_counts_as_json_numbers(self):
+        failure = dict(
+            quantity="mean_sd",
+            prior_block=1,
+            point_error=np.float64(0.25),
+            allowance=np.float64(1.1),
+            coarse_by_stratum=[1.0] * 8,
+            scaled_variance=dict(coarse=8.0, correction=0.0, twice_covariance=0.0),
+        )
+        row = dict(
+            status="complete",
+            selected="baseline",
+            maximum_tolerance_ratio=1.35,
+            diagnosis=dict(
+                any_point_outside=False, any_interval_wholly_outside=False, failures=[failure]
+            ),
+        )
+        payload = json.loads(json.dumps(precision_summary([row]), allow_nan=False))
+        self.assertEqual(payload["point_alone_exceeds"], 0)
+        self.assertEqual(payload["allowance_alone_exceeds"], 1)
+
     def test_total_loss_and_three_prior_dominance_are_distinct(self):
         losses = dict(baseline=np.ones((8, 99)), candidate=np.full((10, 99), 0.5))
         second = {k: v.copy() for k, v in losses.items()}

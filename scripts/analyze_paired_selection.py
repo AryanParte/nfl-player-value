@@ -63,6 +63,14 @@ def held_out_weights(arm, p):
     return v
 
 
+def precision_summary(rows):
+    result = previous.diagnosis(rows)
+    # Summing numpy.bool_ threshold crossings returns an int64 on non-empty failures.
+    for key in ("point_alone_exceeds", "allowance_alone_exceeds"):
+        result[key] = int(result[key])
+    return result
+
+
 def analyze(store, digest):
     settings, _, plan = study.plans()
     m = study.read(store, digest, settings, plan)
@@ -113,7 +121,7 @@ def analyze(store, digest):
         calls=m["calls"],
         decision=m["decision"],
         summaries=m["summaries"],
-        precision=previous.diagnosis(rows),
+        precision=precision_summary(rows),
         reversals=errors,
         maximum_truth_error=max(v["maximum_error"] for v in m["references"].values()),
         coverage_misses={
