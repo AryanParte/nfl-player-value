@@ -85,7 +85,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/analyze_training_selection.py tests/test_training_selection_analysis.py \
  scripts/paired_training_loss.py tests/test_paired_training_loss.py \
  scripts/fitted_paired_loss.py scripts/check_fitted_pair.py tests/test_fitted_paired_loss.py \
- scripts/paired_selection_study.py tests/test_paired_selection_study.py
+ scripts/paired_selection_study.py tests/test_paired_selection_study.py \
+ scripts/analyze_paired_selection.py tests/test_paired_selection_analysis.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
