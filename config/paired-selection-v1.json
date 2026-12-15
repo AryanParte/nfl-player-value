@@ -1,0 +1,29 @@
+{
+  "experiment": "paired-training-only-transport-v1",
+  "parent_source_sha256": "9ac5df154353174d32ffffb8169dae7a439e49301b5828ed0c34798b0c7e32df",
+  "base_seed": 2026121502,
+  "targets": [20,25,26,27,28,29,32,33],
+  "curved": [20,26,28,32],
+  "trials": 8,
+  "nets": 2,
+  "selection_nodes": 128,
+  "evaluation_nodes": 1024,
+  "minimum_precision_fraction": 0.90,
+  "truth_check_tolerance": 1e-8,
+  "new_targets": {
+    "32": {
+      "kind":"curved","curvature":1.20,
+      "means":[[0.15,-0.25,0.30,0.10]],
+      "covariances":[[[1.05,-0.16,0.1,0],[-0.16,1.0,0,-0.12],[0.1,0,0.90,0.18],[0,-0.12,0.18,1.15]]],
+      "probabilities":[1.0]
+    },
+    "33": {
+      "kind":"mixture","curvature":0.0,
+      "means":[[0.3,-0.1,-0.3,0.15],[-4.3,-3.6,4.4,3.25]],
+      "covariances":[[[1.05,0,0.12,-0.1],[0,1.0,-0.1,0],[0.12,-0.1,1.05,0],[-0.1,0,0,0.95]],[[0.7,-0.10,0.1,0],[-0.10,0.8,0.05,0.1],[0.1,0.05,0.7,0],[0,0.1,0,0.75]]],
+      "probabilities":[0.82,0.18]
+    }
+  },
+  "numerical_certified": false,
+  "ranking_ready": false
+}
