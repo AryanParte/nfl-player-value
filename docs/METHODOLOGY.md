@@ -798,3 +798,34 @@ distribution. They are distinct from first-unit, equal-player and
 opportunity-weighted comparisons of NFL players. The experiment leaves the
 player estimand, cumulative ledger, signed contrasts, qualification policy
 and position-admission rules unchanged. See the [frozen precision study](TRAINING_SELECTION_STUDY.md).
+
+## Paired estimates of training loss — December 15
+
+The [paired rule](PAIRED_SELECTION_STUDY.md) changes how we compare two
+estimators of the same quantities. Fitting both methods, allocating points and
+building the ratio derivatives use separate training data. We use each
+prior's own denominator. A deliberately displaced probability probe belongs
+to its original prior, even though we store those probes at the end.
+
+For each component draw two independently randomized sets of points. Estimate
+the variance of each transformed residual by averaging the two within-set
+variances and adding half the squared difference between set means. This
+recovers the variance lost by centering one set when the points within it
+are dependent. The identity assumes independent sets with correct marginals.
+This training objective approximates integration difficulty under independent
+sampling. It cannot measure randomized integration error directly.
+
+On matched physical draws, recover the blend response by multiplying the
+unadjusted signed response by the physical-to-blend density ratio. Then
+subtract the blend's own adjustment. Both instances of the reference Gaussian
+share training draws. Each keeps its original squared mass divided by its
+own integration count. All evaluation components keep independent draws.
+Sharing induces covariance between training losses, which can increase or
+decrease the noise in their difference. See the [finite example](PAIRED_LOSS_IDENTITY.md)
+and [direct fitted checks](PAIRED_FITTED_CHECKS.md).
+
+A change in numerical procedure cannot change the definition of an NFL
+contribution. Cumulative first-unit contrasts retain all completed games,
+negative terms and both positional sensitivities. The synthetic study
+provides no evidence for qualification, teammate attribution or position
+comparability.

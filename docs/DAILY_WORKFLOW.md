@@ -176,8 +176,13 @@ The [December 14 training-only screen](TRAINING_SELECTION_RESULTS.md) completes
 48 fits. Precision passes but held-out mixture 29 fails. Close this rule without
 a coverage campaign. No case labels or saved evaluation samples may train a
 selector. The [paired training identity](PAIRED_LOSS_IDENTITY.md) has finite
-checks in both covariance directions. Verify direct fitted-control equivalence
-and cost on independent analytical examples before freezing any new comparison.
+checks in both covariance directions.
+The [December 15 paired study](PAIRED_SELECTION_RESULTS.md) now verifies
+both fitted-control equivalence and cost. All eight cases pass the proxy
+limits. Two fail actual precision. Close this procedure without retuning
+or a coverage campaign. Check the within-stratum regression hypothesis on
+independent exact examples before freezing any new comparison. Do not use
+observed failures to select individual coordinates.
 All numerical coverage, player calibration, qualification and defensive gates
 remain required; no score is admitted.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed

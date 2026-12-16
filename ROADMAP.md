@@ -2,6 +2,24 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 15 — close the paired rule and test the regression objective
+
+[Paired selection](docs/PAIRED_SELECTION_RESULTS.md) passes the fitted identities,
+work and variance checks, then fails precision on two curves. One failure used
+each representation. All original gates and failed evidence remain in effect.
+
+1. Derive the difference between global and within-stratum centering for the
+   existing zero-integral controls. Use exact signed examples, including
+   adverse covariance. Require a common coefficient matrix, retain every
+   mass and endpoint, and show how pilot and regression work would fit the
+   unchanged budget before any further comparison.
+2. Stop if the mechanism lacks support. No more selector tuning or testing
+   gates on inspected trials. Any independent study must be frozen before
+   results. Retain powered numerical coverage, archived transfer, 192-fit
+   player calibration and observational review before scoring admission.
+3. Maintain the independent participation, defensive identification, unified
+   ranking and production publication requirements in [milestones](docs/MILESTONES.md).
+
 ## December 14 decision and next scoring prerequisite
 
 The [training-only comparison](docs/TRAINING_SELECTION_RESULTS.md) passes the

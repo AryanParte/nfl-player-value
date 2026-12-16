@@ -1,15 +1,15 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 14.
-The [training-only study](TRAINING_SELECTION_RESULTS.md) passes the precision
-test on all 48 fits but fails a held-out mixture requirement. The rule is closed.
-All 17 scoring modules remain unavailable. Explorer publication is separate.
+remain separate. No project completion percentage is justified. Updated December 15.
+The [paired study](PAIRED_SELECTION_RESULTS.md) clears all proxy and cost
+limits, then fails precision in two cases. All 17 scoring modules remain
+unavailable. The deployed Explorer is separate.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
-| M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Resolve the held-out efficiency issue, verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Training-only estimator choice, independent proxy checks, full randomized estimates and failure diagnostics | 48/48 precise, 48/48 wrong families rejected, exact 49-file replay, 156,697 maximum standalone calls | Mixture 29 ratio 1.010270 exceeds 1.0. Coverage 45/48 is descriptive. Numerical coverage and 192-fit player calibration remain open | Check paired training loss against direct fitted responses on independent analytical targets and verify the cost before a new freeze |
+| M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Resolve coarse tail precision, verify numerical coverage and archived transfer, then test player calibration and observational admission |
+| M2: Attribution and uncertainty | Paired training losses, direct fitted checks and signed tail decomposition | 64 complete fits, all proxy limits and negative controls pass, 65-file exact replay, peak 156,722 standalone calls | Curves 28 and 32 have 7/8 precise fits each. Coverage 63/64 is descriptive. No player calibration. | Close selector. Test shared control coefficients with within-stratum centering on exact analytical examples before fresh validation. |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |
