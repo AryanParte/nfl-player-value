@@ -90,7 +90,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/review_paired_proxy.py tests/test_paired_proxy_review.py \
  scripts/within_stratum.py tests/test_within_stratum.py \
  scripts/within_stratum_study.py tests/test_within_stratum_study.py \
- scripts/analyze_within_stratum.py tests/test_within_stratum_analysis.py
+ scripts/analyze_within_stratum.py tests/test_within_stratum_analysis.py \
+ scripts/within_stratum_span.py tests/test_within_stratum_span.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
