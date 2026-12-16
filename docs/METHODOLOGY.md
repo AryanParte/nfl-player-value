@@ -776,3 +776,25 @@ All 17 scoring modules remain unavailable pending their existing admission
 requirements. First-unit CAVAA and both positional sensitivities, cumulative
 season accounting, qualification independent of benchmark membership and the
 required defense/comparability workstream are unchanged.
+
+## Choosing an integration method from training data — December 14
+
+The [selection rule](TRAINING_SELECTION_DESIGN.md) compares two ways of
+estimating the same integrals. Each fit gets its own proposal, known-integral
+controls and sampling allocation. A separate training sample estimates how
+much uncertainty each method leaves across the full family of means and
+probabilities. The blend must improve every prior block. Otherwise the original
+physical method supplies the estimate. Both fits count toward the work limit
+regardless of which method wins.
+
+Once the decision is fixed, new draws evaluate both variance proxies and a
+third independent set of draws estimates the chosen integrals. The full
+confidence calculation uses the latter. When the original method wins, the
+paired proxy comparison uses the same values on both sides. Equality then
+follows by construction. It gives no evidence that the blend helped.
+
+The three prior settings in this study describe uncertainty in a synthetic
+distribution. They are distinct from first-unit, equal-player and
+opportunity-weighted comparisons of NFL players. The experiment leaves the
+player estimand, cumulative ledger, signed contrasts, qualification policy
+and position-admission rules unchanged. See the [frozen precision study](TRAINING_SELECTION_STUDY.md).

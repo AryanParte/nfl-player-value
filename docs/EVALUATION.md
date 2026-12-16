@@ -1,5 +1,23 @@
 # Evaluation and release gates
 
+The [December 14 study](TRAINING_SELECTION_STUDY.md) checks the training choice
+on independent component samples and evaluates actual randomized estimates
+against known answers. The same fixed limits apply to the full simultaneous
+intervals. A favorable variance proxy alone cannot pass this check. The
+numerical studies leave player calibration, admission and the sealed scoring
+window separate. The [decision](TRAINING_SELECTION_RESULTS.md) rejects this
+rule on mixture 29. The 45/48 simultaneous coverage count is descriptive.
+
+A failed coordinate can have a point estimate inside tolerance while its
+interval reaches beyond tolerance. Reconstruct the original Fieller bounds
+from the saved component means before diagnosing this distinction. For each
+failure, decompose the variance of the linearized ratio at its own measured
+mass into coarse variance, correction variance and twice their covariance.
+Attribute coarse variance to each stratum by its covariance with the coarse
+total, retaining signs. These descriptive terms sum to the measured variance
+and may be negative. They never replace the confidence construction or choose
+an estimator.
+
 December 13 numerical prerequisite: the [frozen protected mixture](PROTECTED_TRANSPORT_DESIGN.md)
 and [complete results](PROTECTED_TRANSPORT_RESULTS.md) verify density/Jacobian,
 known control integrals, signed answers and actual fitting reuse. All 32

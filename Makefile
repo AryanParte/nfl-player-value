@@ -80,7 +80,10 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/kernel_controls.py scripts/kernel_study.py scripts/analyze_kernel_controls.py tests/test_kernel_controls.py \
  scripts/triangular_transport.py scripts/transport_study.py scripts/analyze_transport.py tests/test_triangular_transport.py \
  scripts/protected_transport.py scripts/protected_transport_study.py tests/test_protected_transport.py \
- scripts/diagnose_protected_transport.py tests/test_protected_transport_diagnostics.py
+ scripts/diagnose_protected_transport.py tests/test_protected_transport_diagnostics.py \
+ scripts/training_selection.py scripts/training_selection_study.py tests/test_training_selection.py tests/test_training_selection_study.py \
+ scripts/analyze_training_selection.py tests/test_training_selection_analysis.py \
+ scripts/paired_training_loss.py tests/test_paired_training_loss.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests

@@ -1,5 +1,26 @@
 # Project status
 
+## December 14 decision on training-only selection
+
+**All 17 scoring modules remain unavailable.** The [new study](docs/TRAINING_SELECTION_RESULTS.md)
+completed 48 synthetic fits and reproduced all 49 files exactly. All 48 met
+the numerical precision limits and rejected deliberately wrong endpoint
+families. The simultaneous intervals covered every known value in 45 fits.
+This small screen cannot certify coverage.
+
+A single reversal on new mixture 29 raised its pooled variance proxy to
+1.010270 times the original, above the frozen 1.0 limit. Reject the rule.
+Exact finite checks on a separate [paired calculation](docs/PAIRED_LOSS_IDENTITY.md)
+show both favorable and adverse covariance. Next compare shared training
+responses with direct fitted controls and densities on independent analytical
+targets and account for all calls before another freeze. No scoring window,
+production model, defense admission or dashboard publication changed.
+
+Main at `957bdd3` includes [PR #54](https://github.com/AryanParte/nfl-player-value/pull/54).
+[Main CI](https://github.com/AryanParte/nfl-player-value/actions/runs/49197289470)
+and the latest checked [independent Explorer refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/48951098782)
+passed. See [milestones](docs/MILESTONES.md) and the [daily report](docs/learning/2026-12-14.md).
+
 ## December 13 protected transport — budget passes, mixtures still fail
 
 The [frozen comparison](docs/PROTECTED_TRANSPORT_RESULTS.md) completes all 32
