@@ -1,5 +1,24 @@
 # Project status
 
+## December 15 paired selection — two precision failures
+
+**No ranking is admitted.** The [paired study](docs/PAIRED_SELECTION_RESULTS.md)
+clears every held-out variance and cost limit. All 64 synthetic fits complete
+and every misplaced endpoint family is rejected. Precision falls to 7/8 on
+curves 28 and 32. The required 90% applies separately to each case. Simultaneous
+coverage of 63/64 is descriptive. Replay matches all 65 files.
+
+Both failures involve the same upper-tail probability. The held-out proxy
+identifies it as the most variable genuine quantity in both fits. The small
+tail dominates the measured coarse variance. Close the selector. Next derive
+and test a within-stratum control regression on independent exact examples
+before considering any new validation window.
+
+Stacked on [PR #55](https://github.com/AryanParte/nfl-player-value/pull/55)
+at `f653333`. No scoring window, benchmark, qualification, defense admission,
+dashboard or refresh change. See [milestones](docs/MILESTONES.md) and the
+[learning report](docs/learning/2026-12-15.md).
+
 ## December 14 decision on training-only selection
 
 **All 17 scoring modules remain unavailable.** The [new study](docs/TRAINING_SELECTION_RESULTS.md)

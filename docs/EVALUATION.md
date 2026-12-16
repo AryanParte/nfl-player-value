@@ -1,5 +1,24 @@
 # Evaluation and release gates
 
+The [paired comparison](PAIRED_SELECTION_STUDY.md) separates the cost of a
+standalone calculation from independent evaluation and verification. Charge
+both fitted models regardless of the winner. Require direct agreement for
+the fitted response and the weighted loss in every slot before testing the
+rule. Every prospective trial must reproduce the training choice, independent
+diagnostic, and component-level integrals.
+
+The protected fitting routine computes independent diagnostics after fitting.
+Remove those diagnostics before restoring either model. A regression test
+changes held-out variances and checks that the choice, draws and confidence
+sets are identical. Report changes in three-prior dominance separately from
+loss relative to the smaller held-out total. A method can lose one prior
+comparison and still have the smaller sum. Neither comparison authorizes
+switching the chosen method afterwards.
+
+The [December 15 results](PAIRED_SELECTION_RESULTS.md) reject paired
+selection on per-case precision. Exact replay and the post-study tail
+decomposition keep the original decision intact.
+
 The [December 14 study](TRAINING_SELECTION_STUDY.md) checks the training choice
 on independent component samples and evaluates actual randomized estimates
 against known answers. The same fixed limits apply to the full simultaneous
