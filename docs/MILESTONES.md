@@ -1,19 +1,19 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 15.
-The [paired study](PAIRED_SELECTION_RESULTS.md) clears all proxy and cost
-limits, then fails precision in two cases. All 17 scoring modules remain
-unavailable. The deployed Explorer is separate.
+remain separate. No project completion percentage is justified. Updated December 16.
+The [within-stratum study](WITHIN_STRATUM_RESULTS.md) fails all four
+held-out proxy checks and two precision checks. All 17 scoring modules
+remain unavailable. The independent Explorer publication passed.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Resolve coarse tail precision, verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Paired training losses, direct fitted checks and signed tail decomposition | 64 complete fits, all proxy limits and negative controls pass, 65-file exact replay, peak 156,722 standalone calls | Curves 28 and 32 have 7/8 precise fits each. Coverage 63/64 is descriptive. No player calibration. | Close selector. Test shared control coefficients with within-stratum centering on exact analytical examples before fresh validation. |
+| M2: Attribution and uncertainty | Fixed-count shared regression, paired draws, variance decomposition and projection check | Exact signed covariance, all wrong-endpoint controls, 33-file replay, peak 149,690 standalone calls | Precision 6/8 and 0/8 on curves. Every case fails aggregate holdout. No player calibration. | Close fixed-basis fits. Derive and verify a posterior gradient within the existing conditional solve budget. |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |
-| M6: Deployment and independent refresh | Live Explorer, immutable retention and owner-merged publisher timeout repair | Dec 12 [scheduled refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/48951098782) passed both build and publish on main | Validated ranked publication remains unfinished; Explorer deployment is not scoring admission | Maintain independent refresh and last-valid-site safeguards; publish rankings only after model/position gates pass |
+| M6: Deployment and independent refresh | Live Explorer, immutable retention and owner-merged publisher timeout repair | Dec 16 [scheduled refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/49746179781) passed both build and publish on main | Validated ranked publication remains unfinished; Explorer deployment is not scoring admission | Maintain independent refresh and last-valid-site safeguards; publish rankings only after model/position gates pass |
 
 M1/M2 remain critical; optional infrastructure is paused. Defense is mandatory
 and the intermediate QB module does not replace cross-position goals. See

@@ -2,6 +2,25 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 16 — close fixed-basis coefficient changes
+
+The [fixed-count comparison](docs/WITHIN_STRATUM_RESULTS.md) reduced
+training variance in every fit. All four independent aggregate checks
+failed. An optimistic projection still leaves over 88% of the original
+proxy variance in both curves, against a 50% target.
+
+1. Derive the log-precision gradient for the existing QB posterior, including
+   integrated game effects, tied QB innovations, aliases and prior shifts.
+   Check whether it can be recovered from the same conditional solve.
+2. Before testing, freeze analytic signed examples, independent derivative
+   checks, boundary and finite-variance conditions and a strict cost stop.
+   Only consider a new direction if these pass. No new coefficient search,
+   selector or reuse of consumed targets for validation.
+3. Preserve full numerical coverage requirements and archived transfer
+   before the 192-fit calibration study. Keep participation and defensive
+   identification separate from the numerical work. See the
+   [six milestones](docs/MILESTONES.md).
+
 ## December 15 — close the paired rule and test the regression objective
 
 [Paired selection](docs/PAIRED_SELECTION_RESULTS.md) passes the fitted identities,
