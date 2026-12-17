@@ -1,5 +1,21 @@
 # Project status
 
+## December 17 — gradient calculation verified, estimator rejected
+
+**Scores remain unavailable.** The [paired study](docs/GRADIENT_CONTROL_RESULTS.md)
+achieved full numerical precision in 32/32 synthetic fits versus 23/32
+originally. Both mixtures failed the 1.10 individual variance limit for
+the first prior's normalizing mass (1.171 and 1.185). Randomized coarse
+estimates confirm the increase. Replay reproduced all 33 files.
+
+The [Gaussian correction](docs/GRADIENT_TAIL_CORRECTION.md) supersedes
+the Student proposal argument in the frozen designs. All 171 archived
+QB contrasts matched in the limited derivative and cost probe.
+This does not establish archived transfer or validate any player scores.
+Next separate random coefficient error from systematic loss on exact
+examples with independent training replicates. See the
+[milestones](docs/MILESTONES.md) and [learning report](docs/learning/2026-12-17.md).
+
 ## December 16 — regression change rejected
 
 **No scoring module is admitted.** The

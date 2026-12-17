@@ -1,15 +1,15 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 16.
-The [within-stratum study](WITHIN_STRATUM_RESULTS.md) fails all four
-held-out proxy checks and two precision checks. All 17 scoring modules
-remain unavailable. The independent Explorer publication passed.
+remain separate. No project completion percentage is justified. Updated December 17.
+The [gradient experiment](GRADIENT_CONTROL_RESULTS.md) meets simultaneous
+precision on synthetic examples. Two mixture variance failures block
+progression. All 17 modules remain unavailable.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
-| M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Resolve coarse tail precision, verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Fixed-count shared regression, paired draws, variance decomposition and projection check | Exact signed covariance, all wrong-endpoint controls, 33-file replay, peak 149,690 standalone calls | Precision 6/8 and 0/8 on curves. Every case fails aggregate holdout. No player calibration. | Close fixed-basis fits. Derive and verify a posterior gradient within the existing conditional solve budget. |
+| M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Protect each numerical quantity, verify numerical coverage and archived transfer, then test player calibration and observational admission |
+| M2: Attribution and uncertainty | Posterior derivative from one conditional solve, paired evaluation and all-coordinate analysis | Independent derivative checks, 171 archived contrast parity, 32/32 precise synthetic fits, 33-file replay | First prior mass variance ratios 1.171 and 1.185 exceed 1.10. No powered validation, transfer or player calibration. | Verify independent-training variance decomposition on analytical cases before any fresh experiment. |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |
