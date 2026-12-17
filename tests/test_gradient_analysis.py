@@ -5,13 +5,35 @@ from unittest.mock import Mock
 
 import numpy as np
 
-from scripts.analyze_gradient_study import gaussian_margin
+from scripts.analyze_gradient_study import gaussian_margin, label, coordinates
 
 from nfl_value.ingestion import json_bytes
 from scripts.analyze_gradient_study import failures, loss, SPLITS
 
 
 class GradientAnalysisTests(unittest.TestCase):
+    def test_all_prior_layouts_and_displaced_controls(self):
+        for b in range(3):
+            self.assertEqual(label(25 * b), (b, "mass", None))
+            for j in range(8):
+                self.assertEqual(label(25 * b + 1 + j), (b, "mean", j))
+                self.assertEqual(label(25 * b + 9 + j), (b, "lower", j))
+                self.assertEqual(label(25 * b + 17 + j), (b, "upper", j))
+                self.assertEqual(label(75 + 8 * b + j), (b, "displaced", j))
+        with self.assertRaises(ValueError):
+            label(99)
+
+    def test_positive_over_zero_is_a_failure_even_if_total_improves(self):
+        values = dict(pooled=[1.0] * 98 + [0.0], within=[0.5] * 99)
+        records = [dict.fromkeys(SPLITS, values)] * 8
+        summary = dict(positive_over_zero=[98], worst=None, energy=49.5 / 98)
+        review = coordinates(records, summary, 1.1)
+        self.assertEqual(review["also_exceeding"], 1)
+        self.assertEqual(review["violations"][0]["coordinate"], 98)
+        self.assertIsNone(review["violations"][0]["holdout"])
+        with self.assertRaises(ValueError):
+            coordinates(records, dict(summary, worst=0.5), 1.1)
+
     def test_defensive_gaussian_slots_and_strict_decay(self):
         proposal = Mock(prior_mean=np.ones(4))
         parts = [(0.15, np.zeros(4), np.eye(4), None)] * 8

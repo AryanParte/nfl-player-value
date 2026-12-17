@@ -100,6 +100,72 @@ def loss(records, columns):
     return dict(**result, projected_fraction=projections)
 
 
+def label(k):
+    if type(k) is not int or not 0 <= k < 99:
+        raise ValueError("unknown coordinate")
+    if k >= 75:
+        b, j = divmod(k - 75, 8)
+        return b, "displaced", j
+    b, offset = divmod(k, 25)
+    if offset == 0:
+        return b, "mass", None
+    part, j = divmod(offset - 1, 8)
+    return b, ("mean", "lower", "upper")[part], j
+
+
+def coordinates(records, summary, limit):
+    tables = {
+        split: {arm: np.array([r[split][arm] for r in records]) for arm in paired.ARMS}
+        for split in SPLITS
+    }
+    if any(
+        x.shape != (8, 99) or not np.isfinite(x).all() or np.any(x < 0)
+        for t in tables.values()
+        for x in t.values()
+    ):
+        raise ValueError("all eight fits and 99 nonnegative finite variances required")
+    a, b = (tables["holdout"][name] for name in paired.ARMS)
+    u, v = a.sum(0), b.sum(0)
+    ratios = np.divide(v, u, out=np.zeros_like(v), where=u > 0)
+    over_zero = np.flatnonzero((u == 0) & (v > 0)).tolist()
+    worst = None if over_zero else float(ratios.max())
+    if (
+        summary["positive_over_zero"] != over_zero
+        or summary["worst"] != worst
+        or summary["energy"] != (float(v.sum() / u.sum()) if u.sum() > 0 else None)
+    ):
+        raise ValueError("coordinate ratios disagree with frozen decision")
+    violations = []
+    for index in np.flatnonzero(v > limit * u):
+        k = int(index)
+        prior, quantity, contrast = label(k)
+        details = {}
+        for split, t in tables.items():
+            left, right = (t[arm][:, k].sum() for arm in paired.ARMS)
+            details[split] = float(right / left) if left > 0 else None
+            if split == "scrambles":
+                details["also_exceeds"] = bool(right > limit * left)
+        if u[k] > 0:
+            d = loss(records, [k])
+            details.update(
+                projected_fraction=d["projected_fraction"],
+                added=d["holdout"]["removed_variance_over_base"],
+                cross=d["holdout"]["minus_twice_covariance_over_base"],
+            )
+        violations.append(
+            dict(
+                coordinate=k,
+                prior=prior,
+                quantity=quantity,
+                contrast=contrast,
+                increased=int(np.sum(b[:, k] > a[:, k])),
+                baseline_share=float(u[k] / u.sum()) if u.sum() > 0 else None,
+                **details,
+            )
+        )
+    return dict(violations=violations, also_exceeding=sum(v["also_exceeds"] for v in violations))
+
+
 def analyze(store, digest):
     settings, plan, p, family, files = study.plans()
     m = json.loads(store.read(digest, manifest=True))
@@ -149,7 +215,11 @@ def analyze(store, digest):
             )
         results[i] = rename(paired.summarize(group, spec["kind"], settings, plan))
         if len(records) == settings["trials"]:
-            losses[i] = dict(all=loss(records, slice(None)), upper=loss(records, upper))
+            losses[i] = dict(
+                all=loss(records, slice(None)),
+                upper=loss(records, upper),
+                review=coordinates(records, results[i], plan["maximum_coordinate_variance_ratio"]),
+            )
     decision = (
         "eligible_for_powered_design" if all(v["passed"] for v in results.values()) else "reject"
     )
