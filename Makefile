@@ -93,7 +93,9 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/analyze_within_stratum.py tests/test_within_stratum_analysis.py \
  scripts/within_stratum_span.py tests/test_within_stratum_span.py \
  scripts/posterior_gradient.py scripts/check_posterior_gradient.py tests/test_posterior_gradient.py \
- scripts/check_archived_gradient.py tests/test_archived_gradient.py
+ scripts/check_archived_gradient.py tests/test_archived_gradient.py \
+ scripts/gradient_family.py tests/test_gradient_family.py \
+ scripts/gradient_comparison.py scripts/gradient_study.py tests/test_gradient_study.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
