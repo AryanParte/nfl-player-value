@@ -96,7 +96,9 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/check_archived_gradient.py tests/test_archived_gradient.py \
  scripts/gradient_family.py tests/test_gradient_family.py \
  scripts/gradient_comparison.py scripts/gradient_study.py tests/test_gradient_study.py \
- scripts/analyze_gradient_study.py tests/test_gradient_analysis.py
+ scripts/analyze_gradient_study.py tests/test_gradient_analysis.py \
+ scripts/training_risk.py tests/test_training_risk.py \
+ scripts/independent_training.py scripts/independent_study.py tests/test_independent_training.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
