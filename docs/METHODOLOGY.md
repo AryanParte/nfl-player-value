@@ -868,3 +868,30 @@ variance or an unbiased finite-sample ratio. The [paired study](GRADIENT_CONTROL
 found two denominator regressions despite improved simultaneous precision.
 The comparison is closed. The signed season ledger, benchmark membership,
 eligibility and defensive identification requirements are unchanged.
+
+## December 18 — which numerical errors can averaging remove?
+
+Hold the proposal, weights, allocation and response transformation fixed.
+Estimate the cost of retraining by evaluating independently trained
+functions on exactly the same inputs. Each draw selects its own features,
+so average the unnormalized residual functions before computing any
+ratios. Averaging coefficient arrays can combine unrelated basis directions.
+Use a separate training draw for pilot allocation and the diagnostic
+normalization to avoid inducing dependence between the measured fits.
+
+Under independent, identically distributed training with finite second
+moments, the expected squared difference of two fitted residuals divided
+by two measures training variance. Averaging four fits reduces that
+component in expectation by three quarters. The residual risk of the
+mean function can still be large. The [finite example](TRAINING_RISK_IDENTITY.md)
+also shows why correlated fits can make that estimate misleading.
+Here systematic risk describes variation that remains across integration
+points even with training averaged out. It is neither bias in player
+attribution nor a measure of a player's uncertainty.
+
+The [fresh comparison](INDEPENDENT_TRAINING_DESIGN.md) checks all three
+normalizing masses and every other output under one numerical policy.
+The first-unit, equal-player and opportunity-weighted player contrasts
+are distinct from prior perturbations. No fitted function here changes
+season points, missed games, eligibility, role attribution or benchmark
+membership.

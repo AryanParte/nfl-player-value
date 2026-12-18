@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+The [independent training experiment](INDEPENDENT_TRAINING_DESIGN.md)
+compares a single physical anchor with the average of four gradient
+functions. Gate the complete estimator against the anchor. Use a separate
+matched physical fit on each training batch to diagnose the source of
+variance. An improvement relative to those matched fits cannot substitute
+for passing the anchor comparison. Reconstruct the six distinct pair
+products from scramble totals, preserving their signs and common
+component weights. The four fits share evaluation draws and count as
+one trial. A byte-identical replay adds no trials.
+
 Apply the [Gaussian support correction](GRADIENT_TAIL_CORRECTION.md)
 to the [gradient preflight](POSTERIOR_GRADIENT_DESIGN.md) and
 [synthetic comparison](GRADIENT_CONTROL_STUDY.md). Preserve their hashes.
