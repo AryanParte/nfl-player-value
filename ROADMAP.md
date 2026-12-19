@@ -2,6 +2,26 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 18 — verify feasibility of a powered coverage study
+
+The [independent training screen](docs/INDEPENDENT_TRAINING_RESULTS.md)
+passed. The small sample cannot certify coverage. Retain three known
+misses and the disagreement between the held-out proxy and randomized
+variance for the first mass in mixture 45.
+
+1. Freeze an execution comparison on independent test fixtures. Remove
+   only diagnostic calculations. Preserve the pilot anchor, all four
+   training batches and each basis, all 99 quantities, allocation, raw
+   estimates, correction, verified SVD policy, budgets and decisions.
+   Verify equivalence, work, storage and exact replay before confirmation.
+2. [Plan](docs/INDEPENDENT_POWER_PLAN.md) for 896 requested trials on
+   each of eight shapes. Freeze the complete design, fresh seeds, four
+   new geometries, failure retention, batching and resource limits before
+   any scientific draws. No top-ups, changed intervals or favorable subset.
+3. Require powered coverage and archived transfer before the 192-fit
+   player study. Keep benchmark, participation, defensive identification,
+   publication and observational review gates in the [milestones](docs/MILESTONES.md).
+
 ## December 17 — isolate training variation before another estimator
 
 The [gradient study](docs/GRADIENT_CONTROL_RESULTS.md) verifies the

@@ -1,5 +1,23 @@
 # Project status
 
+## December 18 — precision screen passed, numerical coverage unresolved
+
+**No scores are admitted.** In the [independent training study](docs/INDEPENDENT_TRAINING_RESULTS.md),
+averaging four trained functions met precision in 32/32 synthetic trials
+against 18/32 for the original anchor. All four cases passed the
+predeclared variance limits. The new intervals contained all known
+quantities in 29/32 trials, including only 6/8 on one mixture. Three
+tail probabilities missed. The first mass in another mixture had
+1.259 times the anchor variance across randomized coarse estimates.
+
+The [power calculation](docs/INDEPENDENT_POWER_PLAN.md) gives 896 trials
+per case for eight cases. Before committing that compute, verify a
+candidate-only calculation on separate fixtures and measure runtime
+and retained bytes. No confirmation, archived transfer, player calibration
+or sealed scoring evaluation has run for this method. See
+[milestones](docs/MILESTONES.md) and the
+[learning report](docs/learning/2026-12-18.md).
+
 ## December 17 — gradient calculation verified, estimator rejected
 
 **Scores remain unavailable.** The [paired study](docs/GRADIENT_CONTROL_RESULTS.md)

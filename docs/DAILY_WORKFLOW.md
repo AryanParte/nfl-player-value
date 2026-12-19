@@ -187,9 +187,14 @@ The [gradient comparison](GRADIENT_CONTROL_RESULTS.md) passed derivative
 and point-cost checks but failed the per-quantity requirement in two
 mixtures. Apply the [Gaussian correction](GRADIENT_TAIL_CORRECTION.md)
 to both frozen designs. Preserve the rejection and the one-time archive
-probe. Next check the fixed-count risk decomposition with independent
-training fits on exact examples before designing any new screen.
-Do not use observed failures to select coordinates.
+probe. The [independent training study](INDEPENDENT_TRAINING_RESULTS.md)
+passed its exact checks, variance and precision screen. It missed joint
+coverage in three of 32 trials. The [planning calculation](INDEPENDENT_POWER_PLAN.md)
+requires 896 independent trials per case across eight shapes. Next verify
+an equivalent candidate-only computation and bound the cost on test
+fixtures before freezing the complete confirmation design. Preserve the
+pilot anchor and all four fits. No repeated small screen, interval change,
+coordinate selection or archived transfer based on this result.
 All numerical coverage, player calibration, qualification and defensive gates
 remain required; no score is admitted.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed
