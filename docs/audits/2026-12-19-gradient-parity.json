@@ -1,0 +1,419 @@
+{
+  "exact_replays": 4,
+  "identity": {
+    "environment": {
+      "linear_algebra_build": {
+        "numpy": {
+          "blas": {
+            "detection method": "system",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          },
+          "lapack": {
+            "detection method": "system",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          }
+        },
+        "scipy": {
+          "blas": {
+            "detection method": "extraframeworks",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "Accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          },
+          "lapack": {
+            "detection method": "extraframeworks",
+            "found": true,
+            "include directory": "unknown",
+            "lib directory": "unknown",
+            "name": "Accelerate",
+            "openblas configuration": "unknown",
+            "pc file directory": "unknown",
+            "version": "unknown"
+          },
+          "pybind11": {
+            "detection method": "config-tool",
+            "include directory": "unknown",
+            "name": "pybind11",
+            "version": "2.13.6"
+          }
+        }
+      },
+      "machine": "arm64",
+      "numpy": "2.2.6",
+      "python": "3.13.2",
+      "scipy": "1.15.3",
+      "system": "Darwin"
+    },
+    "kernel": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+    "sources": {
+      "config/gradient-controls-v1.json": "75c253edb35c5776103591041f45a87dd53a77f5fb517097aa4be0d13c889826",
+      "config/gradient-parity-v1.json": "26f92c3174ec2a787e5db7794fbf032b3f5863c7da2f08c60968c6efba78fc4b",
+      "config/independent-training-v1.json": "405f0b17753d3afb7f9f249c7e7e5852532dcd5b370dcc4ffaf9a8b45ab67e23",
+      "docs/GRADIENT_CONTROL_STUDY.md": "e110404cb2dc131ba57a9e6f77a023c6df94ae752bbad2d5ac31da18f03b8ad2",
+      "docs/GRADIENT_PARITY_DESIGN.md": "ded2d9e34cc237800abd37d816c4b7b85f84435e31870c0f38527ac99f45de5b",
+      "docs/INDEPENDENT_TRAINING_DESIGN.md": "f5eeca543184002c3ef15f3a3e33f4a6ca6ffffcc7316fb90d7c02ed59f91349",
+      "docs/TRAINING_RISK_IDENTITY.md": "7992a231bdcd84dcd6bcf4d6afa49ca3a531c05b8db340e574bfcf7642aff3e7",
+      "docs/audits/2026-12-17-gradient-preflight.json": "aa0af0cd1681dc91ee0377214cdc4238c965ce1541f3f6bdea43c7846297e100",
+      "scripts/analyze_gradient_study.py": "59ba3d805e237e6cf49099f75f5062c2ed42194c029eafa6fffdd5aa33532e4a",
+      "scripts/gradient_candidate.py": "6d55a52025f45ebdca9ca786423e4adb700cf89d45b1bd30d9d69c2db402fff3",
+      "scripts/gradient_comparison.py": "07af2dcf1bfa8ce7905030af722d0c3b55fc44fe284bf32738041e06091a698c",
+      "scripts/gradient_family.py": "4072027cf54e35fe5e691ac0da37d8469270f4fdccd06435e3f7c79f18ec74e9",
+      "scripts/gradient_parity.py": "d624e0bccb5a3e65f7f41be76e8583fb065b28be38768476ac28390714caa798",
+      "scripts/gradient_study.py": "51cbb07a1f5f595c537dfa419f56e818a4128f452ffe08fd0060cec7de5c25d9",
+      "scripts/independent_coverage.py": "e3cba0aa2305fd179fbfcf84ffe839b2d3dd8b92b11573e15ae680de74652f32",
+      "scripts/independent_power.py": "345ef0726435510cc35e46bf4d41f3e6cc720d0b143f5675f2ccf8e736b66e0e",
+      "scripts/independent_study.py": "77e34ce6fd211d1c2a47ba2444c6f603674b2a92cbaee6158206ea399a225305",
+      "scripts/independent_training.py": "76ba268cb783745b04ba1b6e710a0ffcec2a722246017f0c0a7f0ad94d0db2e3",
+      "scripts/training_risk.py": "b16b99d664d7e783a979995320e86ac448384159a53638ffe378df03f4100639",
+      "scripts/within_stratum_span.py": "5da51f5b5d58ce20a883905877c0e55836d2330900519006ba9f544692ea6540",
+      "scripts/within_stratum_study.py": "ba25dfbfdf3997685adf71e1ddbe5ecb04e481bb15ebedb51a8bb4d8166cdeb8"
+    },
+    "zlib": "1.2.12"
+  },
+  "numerical_certified": false,
+  "parallel_wall_seconds": 16.530561707913876,
+  "passed": true,
+  "ranking_ready": false,
+  "report_id": "310e60b547356df1f0af162d0b74d58709e2d6eb3610b6de8ed5384ec018dcc9",
+  "revision": "c87df6b83e6905bc6bc9ccc9440e5a134f71fe44",
+  "rows": {
+    "100": {
+      "calls": 157627,
+      "entries": {
+        "candidate": {
+          "logical_bytes": 3679867,
+          "logical_sha256": "5480f710f73cfcd1b5f685ddd12586b28e656eb0b94d3ec148d45ba43dc7cf9e",
+          "sha256": "3b15cf2878460737e4a90e6b39efb988c78006c31f7770a90a7d81efe1f9ce90"
+        },
+        "original": {
+          "logical_bytes": 15526825,
+          "logical_sha256": "fd112547b47d5e175dca40db64fcaeb088d39d806224228f879a07f3879cb76d",
+          "sha256": "a849028f2d8719eb709ec609474c3194d3f41a6bbc67ed15c625c6e72bd46c4c"
+        }
+      },
+      "seconds": {
+        "candidate": 6.6815886669792235,
+        "original": 8.422107332851738
+      },
+      "sizes": {
+        "candidate": 1179711,
+        "original": 4987621
+      },
+      "status": "complete",
+      "truth": {
+        "errors": [
+          1.0408340855860843e-17,
+          5.898059818321144e-17,
+          1.8735013540549517e-16,
+          1.427330476033717e-14,
+          9.610368056911511e-16,
+          9.953843305154919e-15,
+          1.0408340855860843e-17,
+          2.112893193739751e-15,
+          1.1102230246251565e-16,
+          3.885780586188048e-14,
+          3.3306690738754696e-16,
+          4.9960036108132044e-15,
+          5.162537064506978e-14,
+          1.1102230246251565e-16,
+          6.106226635438361e-14,
+          2.3314683517128287e-15,
+          6.938893903907228e-18,
+          2.1475876632592872e-14,
+          3.469446951953614e-16,
+          1.3877787807814457e-17,
+          3.469446951953614e-18,
+          4.0131092893247455e-14,
+          2.42861286636753e-17,
+          2.112893193739751e-15,
+          1.1102230246251565e-16,
+          3.3306690738754696e-16,
+          3.3306690738754696e-16,
+          2.220446049250313e-16,
+          1.0902390101819037e-13,
+          1.1102230246251565e-16,
+          3.3306690738754696e-16,
+          2.3314683517128287e-15,
+          1.0408340855860843e-17,
+          3.469446951953614e-18,
+          9.367506770274758e-17,
+          3.469446951953614e-18,
+          3.469446951953614e-18,
+          2.237793284010081e-15,
+          7.303532778557553e-14,
+          2.112893193739751e-15,
+          1.1102230246251565e-16,
+          8.659739592076221e-15,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          2.220446049250313e-16,
+          2.55351295663786e-15,
+          2.220446049250313e-16,
+          2.3314683517128287e-15
+        ],
+        "maximum_error": 1.0902390101819037e-13
+      }
+    },
+    "101": {
+      "calls": 157351,
+      "entries": {
+        "candidate": {
+          "logical_bytes": 3687145,
+          "logical_sha256": "17a6ea79820f9b540153b7fae42979d0bf154dc323ffe49fb3138ecc54dcae02",
+          "sha256": "9968f92358bc293cda0174e7bb368a74e3768f830577efccf77b0db5f4dfb23f"
+        },
+        "original": {
+          "logical_bytes": 15621954,
+          "logical_sha256": "623d1e1865eacb66e199bc08558a224a9e88981977b4ab979c6cfc84a3a668be",
+          "sha256": "cbabaa19d1087102fafc07324e71b0dccf37204819d2c548266288b7a097e941"
+        }
+      },
+      "seconds": {
+        "candidate": 6.6198202916421,
+        "original": 8.389056999702007
+      },
+      "sizes": {
+        "candidate": 1172410,
+        "original": 4998016
+      },
+      "status": "complete",
+      "truth": {
+        "errors": [
+          1.1830814106161824e-15,
+          1.8436641102681506e-14,
+          6.938893903907228e-18,
+          2.7755575615628914e-15,
+          0.0,
+          4.829470157119431e-15,
+          3.7816971776294395e-16,
+          3.469446951953614e-18,
+          2.220446049250313e-16,
+          3.3306690738754696e-16,
+          2.1094237467877974e-15,
+          5.551115123125783e-16,
+          8.626432901337466e-14,
+          6.461498003318411e-14,
+          3.3306690738754696e-16,
+          1.1102230246251565e-16,
+          3.469446951953614e-18,
+          0.0,
+          6.938893903907228e-18,
+          0.0,
+          8.253814298697648e-15,
+          1.938033067361289e-14,
+          3.469446951953614e-18,
+          3.469446951953614e-18,
+          2.375877272697835e-14,
+          1.1102230246251565e-16,
+          3.219646771412954e-15,
+          3.3306690738754696e-16,
+          1.1102230246251565e-16,
+          2.5646151868841116e-14,
+          7.771561172376096e-16,
+          1.1102230246251565e-16,
+          5.898059818321144e-17,
+          8.208711488322251e-14,
+          6.938893903907228e-18,
+          3.469446951953614e-18,
+          8.195527589904827e-14,
+          1.0824674490095276e-15,
+          1.4224732503009818e-16,
+          3.469446951953614e-18,
+          1.2212453270876722e-15,
+          0.0,
+          1.6653345369377348e-15,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          3.0531133177191805e-14,
+          7.294165271787278e-14,
+          1.1102230246251565e-16
+        ],
+        "maximum_error": 8.626432901337466e-14
+      }
+    },
+    "102": {
+      "calls": 157807,
+      "entries": {
+        "candidate": {
+          "logical_bytes": 3671811,
+          "logical_sha256": "4b6dc6fe81e23980a07ac77e99bd4f841c8feb262c06c7d74e3119894f6e672b",
+          "sha256": "6bd0833eaf8289855fba453fff12916de092edd8f4557f2ff664b98dd9eb9438"
+        },
+        "original": {
+          "logical_bytes": 15483853,
+          "logical_sha256": "6d8ac7ccfaf1b5a605752ea35ccc2b0970e4d6d87546bb7ceee2bca78c078054",
+          "sha256": "af28a82fc8433fd20781936d36102f674d05064a6f17d587c65b9e72782cba86"
+        }
+      },
+      "seconds": {
+        "candidate": 6.681801832746714,
+        "original": 8.390893416013569
+      },
+      "sizes": {
+        "candidate": 1178012,
+        "original": 4989629
+      },
+      "status": "complete",
+      "truth": {
+        "errors": [
+          1.366962099069724e-15,
+          2.0816681711721685e-17,
+          3.469446951953614e-17,
+          0.0,
+          1.321859288694327e-15,
+          6.79664657887713e-15,
+          3.966618700168567e-14,
+          1.0408340855860843e-17,
+          8.804068585277491e-14,
+          0.0,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          3.4416913763379853e-15,
+          4.440892098500626e-16,
+          1.1102230246251565e-16,
+          2.220446049250313e-16,
+          5.898059818321144e-17,
+          1.1310397063368782e-15,
+          5.204170427930421e-17,
+          4.340278136893971e-15,
+          1.8041124150158794e-16,
+          5.389438895164744e-14,
+          1.734723475976807e-17,
+          1.0408340855860843e-17,
+          2.220446049250313e-16,
+          0.0,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          2.220446049250313e-16,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          2.220446049250313e-16,
+          3.469446951953614e-18,
+          3.469446951953614e-18,
+          1.734723475976807e-17,
+          2.3592239273284576e-16,
+          2.969152701481903e-14,
+          2.393918396847994e-16,
+          2.8449465006019636e-16,
+          1.0408340855860843e-17,
+          2.220446049250313e-16,
+          3.3306690738754696e-16,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          1.1102230246251565e-16,
+          2.4424906541753444e-15,
+          2.3314683517128287e-15,
+          2.220446049250313e-16
+        ],
+        "maximum_error": 8.804068585277491e-14
+      }
+    },
+    "103": {
+      "calls": 157376,
+      "entries": {
+        "candidate": {
+          "logical_bytes": 3687236,
+          "logical_sha256": "3766e34a1c314c3fa335334a3f766b54230bd3e2a1d61716e0e384ad64e8d309",
+          "sha256": "ab54d4c38cd1b51abdecd3b4bc545a135ad83f96a5a0213389641c7ccf1c9e96"
+        },
+        "original": {
+          "logical_bytes": 15616378,
+          "logical_sha256": "6bbee89e909d416c9bd09db2162fb187518f95455cff0147d2b2342670691ffa",
+          "sha256": "4deed1da0589a39da298cad25f22ca17ef631977e42a27493988e6baf4e668a4"
+        }
+      },
+      "seconds": {
+        "candidate": 6.950500125065446,
+        "original": 8.678625582717359
+      },
+      "sizes": {
+        "candidate": 1180784,
+        "original": 5021753
+      },
+      "status": "complete",
+      "truth": {
+        "errors": [
+          4.989064716909297e-15,
+          3.469446951953614e-18,
+          1.3877787807814457e-17,
+          1.3877787807814457e-17,
+          6.938893903907228e-18,
+          8.863396128155898e-14,
+          3.226585665316861e-16,
+          0.0,
+          4.440892098500626e-16,
+          3.3306690738754696e-16,
+          4.96269692007445e-14,
+          1.1102230246251565e-16,
+          2.220446049250313e-16,
+          2.6978419498391304e-14,
+          3.6637359812630166e-15,
+          5.329070518200751e-15,
+          6.938893903907228e-18,
+          9.539244394396462e-14,
+          3.122502256758253e-17,
+          1.0408340855860843e-17,
+          2.463307335887066e-15,
+          1.0408340855860843e-17,
+          3.469446951953614e-18,
+          0.0,
+          2.220446049250313e-16,
+          2.220446049250313e-16,
+          3.4861002973229915e-14,
+          8.215650382226158e-15,
+          2.220446049250313e-16,
+          3.6637359812630166e-15,
+          1.1102230246251565e-16,
+          5.329070518200751e-15,
+          8.326672684688674e-17,
+          2.4147350785597155e-15,
+          1.3877787807814457e-17,
+          2.7755575615628914e-17,
+          3.469446951953614e-18,
+          2.1066481892262345e-14,
+          1.700029006457271e-16,
+          2.0816681711721685e-17,
+          2.220446049250313e-16,
+          7.771561172376096e-16,
+          6.317169010117141e-14,
+          1.1102230246251565e-16,
+          2.220446049250313e-16,
+          3.5083047578154947e-14,
+          0.0,
+          5.329070518200751e-15
+        ],
+        "maximum_error": 9.539244394396462e-14
+      }
+    }
+  },
+  "seconds": {
+    "candidate": 26.933710916433483,
+    "original": 33.88068333128467
+  },
+  "sizes": {
+    "candidate": 4710917,
+    "original": 19997019
+  },
+  "worker_seconds": [
+    7.565976083744317,
+    7.4761587916873395,
+    7.5939325001090765,
+    7.46132875001058
+  ]
+}

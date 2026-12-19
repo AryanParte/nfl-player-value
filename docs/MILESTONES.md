@@ -1,19 +1,20 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 18.
-The [four-fit study](INDEPENDENT_TRAINING_RESULTS.md) passed the numerical
-precision and variance screen. Coverage remains unresolved. All 17
-scoring modules are unavailable.
+remain separate. No project completion percentage is justified. Updated December 19.
+[Execution parity](GRADIENT_PARITY_RESULTS.md) passed. The
+[coverage study](GRADIENT_CONFIRMATION_DESIGN.md) has begun, with the
+decision withheld until all 112 batches are verified. All 17 scoring
+modules are unavailable.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Matched independent training, four-function average, paired risk and truth inversion | All four variance screens, 32/32 precise synthetic trials, all displaced controls rejected | Joint coverage 29/32, one randomized mass variance ratio 1.259. No powered confirmation, transfer or calibration. | Measure candidate-only parity and cost before freezing 896 trials each on eight cases. |
+| M2: Attribution and uncertainty | Four-fit estimator, direct truth checks, fixed eight-case decision and resumable evidence | Exact parity on four fixtures. Batch 0 retained and replayed. | Development coverage 29/32 and a mass variance ratio of 1.259 remain warnings. Confirmation is pending. | Verify the prefix and advance from batch 1 without interim inference. Then assess archived transfer and calibration if permitted. |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |
-| M6: Deployment and independent refresh | Live Explorer, immutable retention and owner-merged publisher timeout repair | Dec 16 [scheduled refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/49746179781) passed both build and publish on main | Validated ranked publication remains unfinished; Explorer deployment is not scoring admission | Maintain independent refresh and last-valid-site safeguards; publish rankings only after model/position gates pass |
+| M6: Deployment and independent refresh | Live Explorer, immutable retention and owner-merged publisher timeout repair | Dec 18 [scheduled refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/50382611979) passed both build and publish on main | Validated ranked publication remains unfinished; Explorer deployment is not scoring admission | Maintain independent refresh and last-valid-site safeguards; publish rankings only after model/position gates pass |
 
 M1/M2 remain critical; optional infrastructure is paused. Defense is mandatory
 and the intermediate QB module does not replace cross-position goals. See
