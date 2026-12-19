@@ -1,5 +1,22 @@
 # Project status
 
+## December 19 — numerical coverage study underway
+
+**All 17 scoring modules remain unavailable.** The [lean execution
+path](docs/GRADIENT_PARITY_RESULTS.md) exactly reproduced all four test
+fixtures and reduced retained evidence from 20.0 to 4.7 MB. The
+[confirmation design](docs/GRADIENT_CONFIRMATION_DESIGN.md) and code
+were committed before the first fresh trial. Batch 0 has 64 records
+and a verified read-only replay. The decision stays pending until all
+7,168 requested trials have been accounted for. No interim coverage
+estimate or change to the archived QB estimates.
+
+Next verify the [receipt history](docs/audits/gradient-confirmation-v1.jsonl)
+against the local store and continue at batch 1 under the
+[run instructions](docs/DAILY_WORKFLOW.md). Preserve the three development
+misses, all benchmark comparisons and the sealed evaluation. See
+[milestones](docs/MILESTONES.md) and the [daily report](docs/learning/2026-12-19.md).
+
 ## December 18 — precision screen passed, numerical coverage unresolved
 
 **No scores are admitted.** In the [independent training study](docs/INDEPENDENT_TRAINING_RESULTS.md),

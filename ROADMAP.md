@@ -2,6 +2,25 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 19 — finish the blinded numerical study
+
+The [parity comparison](docs/GRADIENT_PARITY_RESULTS.md) passed and the
+[first batch](docs/audits/gradient-confirmation-v1.jsonl) is recorded.
+Follow the [frozen decision](docs/GRADIENT_CONFIRMATION_DESIGN.md).
+
+1. Authenticate the local evidence and continue consecutive batches
+   starting with index 1. Check time and disk before each. Never sample
+   a preferred case or use a partial result to guide the workload.
+2. At 112 verified batches reconstruct all eight case decisions and
+   diagnose individual misses and failed constructions. Preserve the
+   rejection if any gate fails. A successful result permits a separate
+   test against the archived posterior, with all benchmark covariance
+   and sensitivity cases retained.
+3. Require archived transfer, 192-fit player calibration, observational
+   review and participation evidence before publishing any QB values.
+   Keep defensive identification, comparable units, explanations and
+   historical rankings on the [product backlog](docs/MILESTONES.md).
+
 ## December 18 — verify feasibility of a powered coverage study
 
 The [independent training screen](docs/INDEPENDENT_TRAINING_RESULTS.md)
