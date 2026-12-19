@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+The [December 16 design](WITHIN_STRATUM_STUDY.md) compares two common
+coefficient matrices under identical physical sampling and pilot counts.
+Keep 99 diagnostic columns, including the wrong endpoints and each prior's
+own mass. Separate loss on training points, independent pointwise diagnostics
+and empirical variance across randomized coarse estimates. Per-case precision
+uses the full coarse plus correction Fieller sets. No change to the limits
+or to player inference. The [rejection](WITHIN_STRATUM_RESULTS.md) remains
+binding. The post-study projection uses consumed samples to explain the
+failure and cannot select a model.
+
 The [paired comparison](PAIRED_SELECTION_STUDY.md) separates the cost of a
 standalone calculation from independent evaluation and verification. Charge
 both fitted models regardless of the winner. Require direct agreement for

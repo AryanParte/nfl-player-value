@@ -829,3 +829,21 @@ contribution. Cumulative first-unit contrasts retain all completed games,
 negative terms and both positional sensitivities. The synthetic study
 provides no evidence for qualification, teammate attribution or position
 comparability.
+
+## Fixed component counts and a shared slope — December 16
+
+The [exact identity](WITHIN_STRATUM_IDENTITY.md) distinguishes two sources
+of variation in numerical integration. A random mixture draw varies both
+the component label and the sampled point. Fixed counts remove the first
+source. For independent points, the conditional variance of the weighted
+estimate sums within-component variances times squared component mass
+divided by count. Centering inside each group during fitting can target that
+quantity. At evaluation, use uncentered controls and one shared coefficient
+matrix. Only the overall mixture guarantees cancellation.
+
+The [paired numerical study](WITHIN_STRATUM_RESULTS.md) rejected this change.
+A pointwise objective need not reflect correlations between randomized
+quadrature points. The projection check on consumed points also shows little
+scope for a coefficient change under the fixed physical design.
+No player effect was refitted. These numerical regressions leave the
+first-unit ledger and its two sensitivity benchmarks unchanged.

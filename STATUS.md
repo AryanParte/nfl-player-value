@@ -1,5 +1,25 @@
 # Project status
 
+## December 16 — regression change rejected
+
+**No scoring module is admitted.** The
+[within-stratum experiment](docs/WITHIN_STRATUM_RESULTS.md) preserved
+the signed integral on exact checks. Held-out variance increased in all
+four synthetic cases and numerical precision fell short on both curves
+(6/8 and 0/8). All 33 evidence files replayed exactly. On these same
+curves, removing the entire available linear control space still leaves
+88–89% of the original proxy variance. Stop refitting those coefficients.
+
+Next check whether exact posterior gradients can supply new control
+directions within the same solve budget. Preserve existing thresholds,
+sealed evaluation, QB ledger, participation rules and defensive requirements.
+[PR #55](https://github.com/AryanParte/nfl-player-value/pull/55) and
+[PR #56](https://github.com/AryanParte/nfl-player-value/pull/56) merged
+during this run. [Main CI](https://github.com/AryanParte/nfl-player-value/actions/runs/49845373438)
+passed on `304a7d2`. The [scheduled Explorer publication](https://github.com/AryanParte/nfl-player-value/actions/runs/49746179781)
+succeeded independently. See [milestones](docs/MILESTONES.md) and the
+[learning report](docs/learning/2026-12-16.md).
+
 ## December 15 paired selection — two precision failures
 
 **No ranking is admitted.** The [paired study](docs/PAIRED_SELECTION_RESULTS.md)
