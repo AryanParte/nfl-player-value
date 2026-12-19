@@ -183,9 +183,13 @@ limits. Two fail actual precision. Close this procedure without retuning
 or a coverage campaign. The [within-stratum experiment](WITHIN_STRATUM_RESULTS.md)
 then passed its exact checks and failed every aggregate held-out comparison.
 Do not repeat it or tune regression coefficients in that fixed basis.
-Next verify the collapsed log-precision gradient analytically and check
-same-solve cost, boundary cancellation and finite variance before considering
-any fresh study. Do not use observed failures to select coordinates.
+The [gradient comparison](GRADIENT_CONTROL_RESULTS.md) passed derivative
+and point-cost checks but failed the per-quantity requirement in two
+mixtures. Apply the [Gaussian correction](GRADIENT_TAIL_CORRECTION.md)
+to both frozen designs. Preserve the rejection and the one-time archive
+probe. Next check the fixed-count risk decomposition with independent
+training fits on exact examples before designing any new screen.
+Do not use observed failures to select coordinates.
 All numerical coverage, player calibration, qualification and defensive gates
 remain required; no score is admitted.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed

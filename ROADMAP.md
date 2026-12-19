@@ -2,6 +2,26 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 17 — isolate training variation before another estimator
+
+The [gradient study](docs/GRADIENT_CONTROL_RESULTS.md) verifies the
+derivative, improves overall precision and fails two independent
+variance safeguards. Keep this candidate closed. Use the corrected
+[Gaussian tail argument](docs/GRADIENT_TAIL_CORRECTION.md).
+
+1. Derive the fixed-count risk identity for matched baseline and augmented
+   fits under independent training, including the baseline covariance.
+   Verify it on exact examples with known and absent signal and unequal
+   counts. Check that dependent training can invalidate the decomposition.
+2. Only if that diagnostic is valid, freeze a bounded independent
+   attribution experiment for numerical error. Hold proposal, transformation
+   and evaluation points common across fitted pairs. Keep training and
+   evaluation independent. No tuning on cases 38–41 or changes to gates.
+3. Require a valid candidate, powered known-answer coverage, archived
+   transfer, player calibration and observational review. Maintain
+   separate participation, defensive evidence and publication requirements
+   in the [milestone backlog](docs/MILESTONES.md).
+
 ## December 16 — close fixed-basis coefficient changes
 
 The [fixed-count comparison](docs/WITHIN_STRATUM_RESULTS.md) reduced

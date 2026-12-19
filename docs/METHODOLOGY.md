@@ -847,3 +847,24 @@ quadrature points. The projection check on consumed points also shows little
 scope for a coefficient change under the fixed physical design.
 No player effect was refitted. These numerical regressions leave the
 first-unit ledger and its two sensitivity benchmarks unchanged.
+
+## December 17 — posterior derivatives for numerical integration
+
+Read the [Gaussian support correction](GRADIENT_TAIL_CORRECTION.md)
+before the frozen [derivation](POSTERIOR_GRADIENT_DESIGN.md) and
+[experiment](GRADIENT_CONTROL_STUDY.md). For block precision λ, the
+log-precision likelihood derivative equals half the original block
+dimension minus half λ times the posterior expected squared block norm
+divided by noise variance inside the expectation. Include the diagonal
+uncertainty of integrated directions and the covariance propagated into
+game effects. Add the appropriate prior derivative separately for each
+log-precision prior. Those shifts perturb regularization. The first-unit,
+equal-player and opportunity-weighted comparisons are player contrasts.
+
+Under vanishing boundary flux a weighted divergence integrates to zero.
+Subtracting fitted multiples of such terms with independent training
+preserves the integral in expectation. It does not guarantee lower
+variance or an unbiased finite-sample ratio. The [paired study](GRADIENT_CONTROL_RESULTS.md)
+found two denominator regressions despite improved simultaneous precision.
+The comparison is closed. The signed season ledger, benchmark membership,
+eligibility and defensive identification requirements are unchanged.

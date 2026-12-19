@@ -1,0 +1,37 @@
+{
+  "experiment": "affine-posterior-controls-physical-v1",
+  "base_seed": 2026121703,
+  "preflight_sha256": "aa0af0cd1681dc91ee0377214cdc4238c965ce1541f3f6bdea43c7846297e100",
+  "paired_source_sha256": "ba25dfbfdf3997685adf71e1ddbe5ecb04e481bb15ebedb51a8bb4d8166cdeb8",
+  "trials": 8,
+  "minimum_precision_fraction": 0.90,
+  "truth_check_tolerance": 1e-8,
+  "targets": {
+    "38": {
+      "kind":"curved","curvature":1.04,
+      "means":[[0.08,-0.35,0.20,0.22]],
+      "covariances":[[[0.98,0.13,0,-0.11],[0.13,1.02,0.17,0],[0,0.17,0.94,0.08],[-0.11,0,0.08,1.14]]],
+      "probabilities":[1.0]
+    },
+    "39": {
+      "kind":"mixture","curvature":0,
+      "means":[[0.1,0.2,-0.24,-0.32],[3.95,3.62,-4.21,4.1]],
+      "covariances":[[[1.09,0,-0.16,0],[0,1.04,-0.11,0.12],[-0.16,-0.11,0.99,0],[0,0.12,0,0.89]],[[0.64,0.11,0,0],[0.11,0.71,-0.06,0],[0,-0.06,0.92,0.08],[0,0,0.08,0.81]]],
+      "probabilities":[0.79,0.21]
+    },
+    "40": {
+      "kind":"curved","curvature":1.24,
+      "means":[[-0.34,0.29,0.09,-0.18]],
+      "covariances":[[[1.12,-0.14,0.15,0],[-0.14,0.93,0,-0.11],[0.15,0,0.97,-0.15],[0,-0.11,-0.15,1.05]]],
+      "probabilities":[1.0]
+    },
+    "41": {
+      "kind":"mixture","curvature":0,
+      "means":[[-0.16,0.25,0.18,0.12],[-3.92,4.31,-3.82,-3.56]],
+      "covariances":[[[1.09,0.19,0,0],[0.19,1.01,0,0.06],[0,0,0.92,0.16],[0,0.06,0.16,1.07]],[[0.89,0,-0.13,0],[0,0.71,0.07,-0.06],[-0.13,0.07,0.73,0],[0,-0.06,0,0.78]]],
+      "probabilities":[0.87,0.13]
+    }
+  },
+  "numerical_certified": false,
+  "ranking_ready": false
+}

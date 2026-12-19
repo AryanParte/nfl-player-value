@@ -1,0 +1,344 @@
+{
+  "archive_plan": "13b729efd65fa0cb70dc6b73f0983d656b95507c9ed402a877890ebc7b2f5232",
+  "authorization_sha256": "0aa5c87719893a5c5dc50859c7bc6e91f603710a6698853d8e61a68c60d933c0",
+  "contrasts": 171,
+  "contrasts_sha256": "bfa00f20070d383785ac9308624c7552928c0dbd752629e2f79f8c3c13617c7d",
+  "design_sha256": "d86f2d601b2cf5e2341b957ae5c1b200fd4924c2dbbc5baa51395e89c94e7318",
+  "design_shape": [
+    48776,
+    525
+  ],
+  "environment": {
+    "linear_algebra_build": {
+      "numpy": {
+        "blas": {
+          "detection method": "system",
+          "found": true,
+          "include directory": "unknown",
+          "lib directory": "unknown",
+          "name": "accelerate",
+          "openblas configuration": "unknown",
+          "pc file directory": "unknown",
+          "version": "unknown"
+        },
+        "lapack": {
+          "detection method": "system",
+          "found": true,
+          "include directory": "unknown",
+          "lib directory": "unknown",
+          "name": "accelerate",
+          "openblas configuration": "unknown",
+          "pc file directory": "unknown",
+          "version": "unknown"
+        }
+      },
+      "scipy": {
+        "blas": {
+          "detection method": "extraframeworks",
+          "found": true,
+          "include directory": "unknown",
+          "lib directory": "unknown",
+          "name": "Accelerate",
+          "openblas configuration": "unknown",
+          "pc file directory": "unknown",
+          "version": "unknown"
+        },
+        "lapack": {
+          "detection method": "extraframeworks",
+          "found": true,
+          "include directory": "unknown",
+          "lib directory": "unknown",
+          "name": "Accelerate",
+          "openblas configuration": "unknown",
+          "pc file directory": "unknown",
+          "version": "unknown"
+        },
+        "pybind11": {
+          "detection method": "config-tool",
+          "include directory": "unknown",
+          "name": "pybind11",
+          "version": "2.13.6"
+        }
+      }
+    },
+    "machine": "arm64",
+    "numpy": "2.2.6",
+    "python": "3.13.2",
+    "scipy": "1.15.3",
+    "system": "Darwin"
+  },
+  "evidence_cutoff": "2026-11-08T02:47:32.067979+00:00",
+  "games": 666,
+  "kernel": "8bd95cbcb8ac051949d84dc7d28a20234bfaca1522a8a66b8ee668b27bc57b7e",
+  "numerical_certified": false,
+  "ranking_ready": false,
+  "response_sha256": "fa0228572134bf9399f7481c7d23fa1ab2e6680923a726c7413df34e604b050f",
+  "result": {
+    "average_seconds": {
+      "coarse": {
+        "augmented": 0.011502496936979393,
+        "baseline": 0.00828068059248229,
+        "repeat": 0.01142990627946953
+      },
+      "fine": {
+        "augmented": 0.061074083438143134,
+        "baseline": 0.05964035354554653,
+        "repeat": 0.060574854258447886
+      }
+    },
+    "calls": {
+      "coarse": 68,
+      "fine": 6
+    },
+    "complete_and_correct": true,
+    "elapsed": 2.910340500064194,
+    "passed": true,
+    "projected_point_seconds": 1941.9221190710862,
+    "rows": {
+      "coarse": [
+        {
+          "augmented": 0.011851958930492401,
+          "baseline": 0.012485332787036896,
+          "deterministic": true,
+          "digest": "3cc7bb82df8f97bbb3cb649ac3cd5b943f7681fb64696f0ae88f17abf5ddd23d",
+          "eta": [
+            8.27513554979044,
+            2.4665506559536485,
+            11.333196288091658,
+            4.7293088552438185
+          ],
+          "maximum_derivative_error": 4.302088862928599e-08,
+          "parity": 0.0,
+          "passed": true,
+          "point": 0,
+          "repeat": 0.01135974982753396
+        },
+        {
+          "augmented": 0.011435125023126602,
+          "baseline": 0.007792832795530558,
+          "deterministic": true,
+          "digest": "3e57917d0beee9ee0d5139ca57c59b477aed4f58211ef38cded5c1596000d577",
+          "eta": [
+            5.810797616723354,
+            5.461325936039124,
+            6.92016833774542,
+            11.152647950153405
+          ],
+          "maximum_derivative_error": 7.148297243020352e-08,
+          "parity": 0.0,
+          "passed": true,
+          "point": 1,
+          "repeat": 0.011377749964594841
+        },
+        {
+          "augmented": 0.0115643753670156,
+          "baseline": 0.007872291374951601,
+          "deterministic": true,
+          "digest": "f5052d03779454ea6628a06c96f764af492d967493dd9f8bc514aa3951a5d8ea",
+          "eta": [
+            2.45965661404165,
+            8.669880165036883,
+            5.879865251926022,
+            3.3636355303557366
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 2,
+          "repeat": 0.011450208257883787
+        },
+        {
+          "augmented": 0.011443084105849266,
+          "baseline": 0.007896000053733587,
+          "deterministic": true,
+          "digest": "54864d3fe774ad087eb6dce49c16c94d439b82dc5452fec7db8b919dd45f727c",
+          "eta": [
+            2.9139334007448214,
+            5.367319397284826,
+            7.6407566433733125,
+            5.0931476026191635
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 3,
+          "repeat": 0.011496625375002623
+        },
+        {
+          "augmented": 0.01141754211857915,
+          "baseline": 0.00795820914208889,
+          "deterministic": true,
+          "digest": "d51be7aad75f716312357753f533271fb016746910ef0314374cee2135eaa38e",
+          "eta": [
+            -0.3543290861793458,
+            5.0176172514914725,
+            4.636419000381646,
+            2.594776289497691
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 4,
+          "repeat": 0.011408749967813492
+        },
+        {
+          "augmented": 0.011474333703517914,
+          "baseline": 0.007859750185161829,
+          "deterministic": true,
+          "digest": "2288aee3b02b4c1c2f6979a2b9174bf2d12d521f9910bde5f9830ab5a750e93e",
+          "eta": [
+            4.8090117997682915,
+            -0.3007568175321551,
+            9.352667574170644,
+            2.885367012291561
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 5,
+          "repeat": 0.011466708034276962
+        },
+        {
+          "augmented": 0.011443584226071835,
+          "baseline": 0.007949874736368656,
+          "deterministic": true,
+          "digest": "c9eae3a5a424c0625095122b0bb64aa99205029254b7f88e74ba38f27eaca929",
+          "eta": [
+            7.745172600618065,
+            5.861530555211259,
+            4.903428067981539,
+            9.108907425649456
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 6,
+          "repeat": 0.011431042104959488
+        },
+        {
+          "augmented": 0.011517834383994341,
+          "baseline": 0.00786762498319149,
+          "deterministic": true,
+          "digest": "cf88b6938e67a14831a5d2af3892ce6e2a5f29345d9cc9c9b725c598952fe15e",
+          "eta": [
+            8.748490833459845,
+            1.9244130844653253,
+            4.0216825828908185,
+            2.468959100606726
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 7,
+          "repeat": 0.0114744589664042
+        },
+        {
+          "augmented": 0.011439416091889143,
+          "baseline": 0.007924084085971117,
+          "deterministic": true,
+          "digest": "46825beb40e0d0905987a5a34dfd378e0ee37b06c5727e8af7ae2b17f450f421",
+          "eta": [
+            6.207134780261865,
+            3.2201466270133325,
+            3.7095446210912915,
+            7.470500889629191
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 8,
+          "repeat": 0.011363874655216932
+        },
+        {
+          "augmented": 0.011432041879743338,
+          "baseline": 0.00786083284765482,
+          "deterministic": true,
+          "digest": "d3c02842a63e3bafd8fac635856f1a9055419a4ec4a15dfcaa50cbc23481258c",
+          "eta": [
+            7.129218960365681,
+            8.553653355723233,
+            10.936562635131056,
+            6.3138896270603135
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 9,
+          "repeat": 0.011470207944512367
+        },
+        {
+          "augmented": 0.011534875258803368,
+          "baseline": 0.008022792171686888,
+          "deterministic": true,
+          "digest": "2ebb2eace71736d839a5210d9a526e42453d47a8267887daee5392b046d5dfb8",
+          "eta": [
+            6.640304074255135,
+            4.058917067902291,
+            3.96043044949284,
+            7.965776558633876
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 10,
+          "repeat": 0.011394459288567305
+        },
+        {
+          "augmented": 0.011475792154669762,
+          "baseline": 0.007878541946411133,
+          "deterministic": true,
+          "digest": "829f088d63e1d7336c628b5b65652bb6580d572d14736e5a75cc6b0ffa2e85e7",
+          "eta": [
+            4.033957774657721,
+            -2.4819563657440478,
+            8.11904353206888,
+            5.0433877059687555
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 11,
+          "repeat": 0.0114650409668684
+        }
+      ],
+      "fine": [
+        {
+          "augmented": 0.061009292025119066,
+          "baseline": 0.06175054097548127,
+          "deterministic": true,
+          "digest": "97ddda9e8f0eb8fccc3af350818febf905fd4b6c00ce48e5e8df092d5165ecd6",
+          "eta": [
+            8.27513554979044,
+            2.4665506559536485,
+            11.333196288091658,
+            4.7293088552438185
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 0,
+          "repeat": 0.06031341617926955
+        },
+        {
+          "augmented": 0.0611388748511672,
+          "baseline": 0.05753016611561179,
+          "deterministic": true,
+          "digest": "6b6e13fa9d0466d27d5db5a6b3f20562c577f734f37c9a0ec501a340df9f4812",
+          "eta": [
+            5.810797616723354,
+            5.461325936039124,
+            6.92016833774542,
+            11.152647950153405
+          ],
+          "parity": 0.0,
+          "passed": true,
+          "point": 1,
+          "repeat": 0.06083629233762622
+        }
+      ]
+    }
+  },
+  "revision": "08df49b4eb26f7cad7fc9d915e0cd0c93aefeea9",
+  "seed": 2026121702,
+  "shifts": [
+    0.0,
+    -1.3862943611198906,
+    1.3862943611198906
+  ],
+  "source_sha256": {
+    "docs/POSTERIOR_GRADIENT_DESIGN.md": "d86f2d601b2cf5e2341b957ae5c1b200fd4924c2dbbc5baa51395e89c94e7318",
+    "scripts/check_archived_gradient.py": "3301edc0dd9a9d552e9a0265952103c6e2127f70887dd60c36ce1996a5ac2bd8",
+    "scripts/check_posterior_gradient.py": "3f42ab5364145bbe349c3f909a73f7c84883422210704ebb075135db235a6ab2",
+    "scripts/posterior_gradient.py": "319272946e6d92bebe154ecfe79ed244ba12605d55b86133ef519dd10f4a6b16"
+  },
+  "synthetic_sha256": "d1372387c53704e798bc55e7d6a83d4541c1f4efe9f7a6aefcc108a10590d47e"
+}

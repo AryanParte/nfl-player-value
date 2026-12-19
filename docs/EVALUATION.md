@@ -1,5 +1,14 @@
 # Evaluation and release gates
 
+Apply the [Gaussian support correction](GRADIENT_TAIL_CORRECTION.md)
+to the [gradient preflight](POSTERIOR_GRADIENT_DESIGN.md) and
+[synthetic comparison](GRADIENT_CONTROL_STUDY.md). Preserve their hashes.
+The [December 17 result](GRADIENT_CONTROL_RESULTS.md) fails at the
+individual variance gate even though overall precision and aggregate
+variance pass. Reconstruct all 99 quantities, including normalized masses,
+before interpreting a failure. The follow-up review uses consumed results
+for diagnosis alone. Exact repetition does not increase statistical power.
+
 The [December 16 design](WITHIN_STRATUM_STUDY.md) compares two common
 coefficient matrices under identical physical sampling and pilot counts.
 Keep 99 diagnostic columns, including the wrong endpoints and each prior's
