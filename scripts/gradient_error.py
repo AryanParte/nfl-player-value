@@ -270,7 +270,7 @@ def compact(report):
                 **{k: v for k, v in case.items() if k not in {"coordinates", "marginal_hits"}},
                 selected=[r for r in case.get("coordinates", []) if r["coordinate"] in selected],
             )
-    return dict(**report, cases=cases, full_sha256=sha256(json_bytes(report)))
+    return dict(report, cases=cases, full_sha256=sha256(json_bytes(report)))
 
 
 if __name__ == "__main__":

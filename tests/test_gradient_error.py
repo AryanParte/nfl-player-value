@@ -159,6 +159,24 @@ class MomentTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "repeated"):
                 diagnostic.confirmation()
 
+    def test_receipt_keeps_misses_and_warning_without_mutating_full_report(self):
+        inputs = {j: synthetic(j) for j in range(4)}
+        inputs[2].update(misses=[21], marginal=[21])
+        case = diagnostic.describe(inputs, 4)
+        report = dict(
+            scope="consumed_screen", cases={"43": {"gradient": case}, "45": {"gradient": case}}
+        )
+        body = diagnostic.json_bytes(report)
+        result = diagnostic.compact(report)
+        self.assertEqual(diagnostic.json_bytes(report), body)
+        self.assertEqual(result["full_sha256"], diagnostic.sha256(body))
+        for key, expected in [("43", [21]), ("45", [0, 21])]:
+            row = result["cases"][key]["gradient"]
+            self.assertEqual([x["coordinate"] for x in row["selected"]], expected)
+            self.assertNotIn("coordinates", row)
+            self.assertEqual(row["misses"], case["misses"])
+        self.assertEqual(result["scope"], "consumed_screen")
+
     def test_partial_confirmation_never_decodes_or_decides(self):
         study = diagnostic.study
         with (
