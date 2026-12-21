@@ -1,16 +1,16 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 19.
-[Execution parity](GRADIENT_PARITY_RESULTS.md) passed. The
-[coverage study](GRADIENT_CONFIRMATION_DESIGN.md) has begun, with the
-decision withheld until all 112 batches are verified. All 17 scoring
-modules are unavailable.
+remain separate. No project completion percentage is justified. Updated December 20.
+[Repeated-fit diagnosis](GRADIENT_ERROR_RESULTS.md) on the consumed
+screen supports retaining the original gates. The [confirmation](GRADIENT_CONFIRMATION_DESIGN.md)
+has 128 recorded identities across two verified batches. Its decision
+remains blinded. All 17 scoring modules are unavailable.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Four-fit estimator, direct truth checks, fixed eight-case decision and resumable evidence | Exact parity on four fixtures. Batch 0 retained and replayed. | Development coverage 29/32 and a mass variance ratio of 1.259 remain warnings. Confirmation is pending. | Verify the prefix and advance from batch 1 without interim inference. Then assess archived transfer and calibration if permitted. |
+| M2: Attribution and uncertainty | Four-fit estimator, fixed eight-case decision, signed repeated-fit error analysis | Batches 0–1 replayed exactly. Analytic controls verify that variance agreement can coexist with undercoverage. | Development coverage 29/32 and the 1.259 mass warning remain. No interim inference. | Verify the prefix and continue from batch 2. Reconstruct the final decision before diagnosing confirmation results. |
 | M3: Participation and qualification | Role/three-game thresholds, sensitivity grid, weekly joins, narrow exposure proof | Existing 23/57 QB denominators proven | 32 lack full-team-game participation; two lack one-team windows; unknown is not ineligible | Resolve stints/missed games independently of benchmark and model populations |
 | M4: Defense and comparability | Required historical information-loss experiment, Defense Explorer and identification diagnosis | Historical 131 games / 15,803 plays / 895 defenders; rank 856 versus 193 | No newly validated defensive model or live lineups; Nov 30 checked release has no 2026-named asset, not all-provider absence | Resolve permitted lineup/role evidence and a bounded comparable defensive candidate |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |

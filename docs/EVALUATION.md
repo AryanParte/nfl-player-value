@@ -1,5 +1,13 @@
 # Evaluation and release gates
 
+The [repeated-fit audit](GRADIENT_ERROR_RESULTS.md) records numerical
+error, estimated uncertainty and the sensitivity of each comparison
+to individual trials. Apply it to confirmation only after all 112
+batches are verified. The audit must reproduce joint and marginal
+counts and failed IDs. No diagnostic ratio substitutes for measured
+interval coverage. A truth inversion disagreement, including a
+near-zero-width rounding disagreement, stops the audit.
+
 The [four-fit confirmation](GRADIENT_CONFIRMATION_DESIGN.md) follows
 [exact execution parity](GRADIENT_PARITY_RESULTS.md). Keep all cases
 separate and all 896 requested trials per case in each denominator.

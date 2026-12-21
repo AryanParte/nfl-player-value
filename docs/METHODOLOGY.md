@@ -917,3 +917,19 @@ numerical error on specified synthetic shapes. It cannot identify how
 much of a quarterback's observed EPA belongs to protection, receivers
 or the quarterback. That distinction still requires the archived
 transfer, player calibration and observational attribution reviews.
+
+## December 20 — comparing numerical scatter with reported uncertainty
+
+The [repeated-fit decomposition](GRADIENT_ERROR_DESIGN.md) follows one
+quantity across independent fits on a fixed known-answer distribution.
+It uses a signed test residual formed with each prior's own mass. The
+average squared residual minus the average reported variance splits
+exactly into a signed estimate of squared mean residual and the gap
+between across-fit variance and reported variance. Keep negative
+estimates. Dropping their signs would break the identity.
+
+The [equal-variance controls](GRADIENT_ERROR_CONTROL.md) show why this
+identity is useful for diagnosis but cannot validate an interval.
+These calculations concern integration error. They leave the cumulative
+expected-point estimand, teammates, benchmark populations, eligibility
+and defensive comparability rules unchanged.

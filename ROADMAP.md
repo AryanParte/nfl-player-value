@@ -2,6 +2,18 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 20 — preserve the coverage decision through completion
+
+1. Resume at batch **2** after [receipt](docs/audits/gradient-confirmation-v1.jsonl)
+   verification, checking actual host time, free disk and load before
+   each consecutive batch. Keep performance metrics blinded.
+2. At all 112 batches, reconstruct the [unchanged verdict](docs/GRADIENT_CONFIRMATION_DESIGN.md)
+   from the original arrays. Only then apply the [repeated-fit diagnosis](docs/GRADIENT_ERROR_DESIGN.md).
+   The diagnostic cannot override the verdict.
+3. Require a pass before considering an independently frozen transfer
+   study. Keep the signed 2026 ledger, three benchmark comparisons,
+   qualification evidence and defensive identification requirements intact.
+
 ## December 19 — finish the blinded numerical study
 
 The [parity comparison](docs/GRADIENT_PARITY_RESULTS.md) passed and the

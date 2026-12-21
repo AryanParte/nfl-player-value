@@ -1,1 +1,2 @@
 {"batch": 0, "build_seconds": 149.7487176670693, "bytes": 75430025, "manifest": "c65494f98f9554fc689ec228e35da96f8191d4cfa48ab3c869f057d0f2fedf18", "replay_seconds": 156.97648995788768, "revision": "a0436be2c4257b13f15acfd6bb88c87ce8fc161e"}
+{"batch": 1, "build_seconds": 243.71140250004828, "bytes": 75262263, "manifest": "8e495b6613f0b8f9899bf87f2216dd1d2c0f66c7b799e97ddd33bf3ec633e8bf", "replay_seconds": 247.54117391677573, "revision": "e98c1e5c52728837807490c1e2575671507b05a4"}

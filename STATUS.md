@@ -1,5 +1,21 @@
 # Project status
 
+## December 20 — two batches verified, uncertainty still unresolved
+
+The [second batch](docs/audits/gradient-confirmation-v1.jsonl) reproduced
+exactly. There are now 128 of 7,168 requested trial identities. No
+interim rates were inspected. The next batch index is 2. The build and
+replay recorded 491 seconds combined while nearly two hours elapsed
+on the host clock. High machine load limited further fitting.
+
+A separate [diagnosis](docs/GRADIENT_ERROR_RESULTS.md) of the December 18
+screen found that two of three missed candidate coordinates were sensitive
+to a single fit. The third showed excess error under every single omission.
+Analytic controls had identical expected error variance but materially
+different coverage. Retain the frozen gates. No QB transfer or player
+calibration has run for this estimator. All 17 modules remain unavailable.
+See the [milestones](docs/MILESTONES.md) and [daily report](docs/learning/2026-12-20.md).
+
 ## December 19 — numerical coverage study underway
 
 **All 17 scoring modules remain unavailable.** The [lean execution
