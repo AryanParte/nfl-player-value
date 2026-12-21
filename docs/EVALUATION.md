@@ -1,5 +1,12 @@
 # Evaluation and release gates
 
+The [QB participation diagnostic](QB_WORKLOAD_RESULTS.md) checks the
+workload rule independently of the score. Require agreement of sorted
+and dynamic-programming bounds for every game count and compatibility
+with each known exposure proof. Preserve the full missingness reasons.
+Neither a bound nor the listed-team sensitivity establishes a stint,
+a calibrated interval, a threshold choice or a publication decision.
+
 The [repeated-fit audit](GRADIENT_ERROR_RESULTS.md) records numerical
 error, estimated uncertainty and the sensitivity of each comparison
 to individual trials. Apply it to confirmation only after all 112

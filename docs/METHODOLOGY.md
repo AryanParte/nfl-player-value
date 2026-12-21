@@ -78,6 +78,13 @@ These are product-policy hypotheses, not scientifically established cutoffs. His
 
 Partial pooling reduces low-sample extremes but does not create missing information. Do not require a positive estimate, a confidence interval excluding zero, or one universal interval-width cutoff to qualify; those rules select favorable outcomes or privilege easily measured positions.
 
+The [archived QB bounds](QB_WORKLOAD_RESULTS.md) test whether missing
+stints or ambiguous events could change a workload decision. They
+evaluate every feasible completed-game count while keeping clean
+appearances fixed. A shortfall under even the generous assumptions
+helps prioritize evidence collection. Conditional bounds confer no
+eligibility or admission and leave benchmark weights unchanged.
+
 ## Attribution and context
 
 Start with regularized additive player effects, role structure, and a declared context model. Allow team/system and unallocated shared components where individual effects are not identifiable. Preserve a reconciliation between the modeled outcome, fitted components, and residual; do not award full play EPA independently to the quarterback, receiver, line, and defenders.
