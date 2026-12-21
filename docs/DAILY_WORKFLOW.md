@@ -190,11 +190,31 @@ to both frozen designs. Preserve the rejection and the one-time archive
 probe. The [independent training study](INDEPENDENT_TRAINING_RESULTS.md)
 passed its exact checks, variance and precision screen. It missed joint
 coverage in three of 32 trials. The [planning calculation](INDEPENDENT_POWER_PLAN.md)
-requires 896 independent trials per case across eight shapes. Next verify
-an equivalent candidate-only computation and bound the cost on test
-fixtures before freezing the complete confirmation design. Preserve the
-pilot anchor and all four fits. No repeated small screen, interval change,
-coordinate selection or archived transfer based on this result.
+requires 896 independent trials per case across eight shapes. The
+[candidate parity check](GRADIENT_PARITY_RESULTS.md) passed. Continue the
+[frozen confirmation](GRADIENT_CONFIRMATION_DESIGN.md) on the stable clone
+using the committed receipt history and original local evidence together.
+Preserve the pilot anchor and four fits. No repeated small screen, interval
+change, coordinate selection or archived transfer based on partial data.
+
+After checking the lease and local resources, verify the prefix first.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+PYTHONPATH=src:tests .venv/bin/python -m scripts.gradient_confirmation
+```
+
+For each authorized batch, recheck lease ownership and append
+`--next N` to that Python command using the exact reported batch count
+as N. Only the next unrecorded batch can start. Use at most eight per
+subsequent session while time, disk and machine load permit. Stop before
+the morning resource window. Do not launch a detached job. Include the
+appended lines from `docs/audits/gradient-confirmation-v1.jsonl` in the
+review branch. Keep the full evidence outside Git. On a missing receipt,
+unmatched local directory, source drift, interruption or replay failure,
+preserve everything and investigate before continuing. Never reset the
+store. Avoid inspecting partial outcomes. After 112 batches use the
+same command without arguments for the final reconstruction.
 All numerical coverage, player calibration, qualification and defensive gates
 remain required; no score is admitted.
 No automatic knot/axis search, sample-budget increase, interval change or relaxed
@@ -238,9 +258,10 @@ on one bounded retry after cooldown; no gate, credential or schedule changes.
 Use `bootstrap=false` for future refreshes. December 2 scheduled run 46896576991 succeeds with restored prior evidence,
 real-release browser checks, remote replay and Pages. December 4 run 47445316598
 retains/replays its candidate but times out during final verification; deployment
-is skipped. The owner merged the publisher cap repair in #46; a subsequent successful
-production run remains unverified. Preserve
-the last valid site and every freshness/replay gate.
+is skipped. The owner merged the publisher cap repair in #46. The
+[December 18 scheduled run](https://github.com/AryanParte/nfl-player-value/actions/runs/50382611979)
+passed both build and publish. Preserve the last valid site and every
+freshness and replay gate.
 The [production runbook](PRODUCTION_REFRESH.md) records hashes and failure history.
 Explorer deployment is complete; admitted ranking publication is not.
 The owner changed the existing automation to 10:00 AM America/New_York daily on

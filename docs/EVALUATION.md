@@ -1,5 +1,18 @@
 # Evaluation and release gates
 
+The [four-fit confirmation](GRADIENT_CONFIRMATION_DESIGN.md) follows
+[exact execution parity](GRADIENT_PARITY_RESULTS.md). Keep all cases
+separate and all 896 requested trials per case in each denominator.
+Require 896 constructions and wrong-family rejections, at least 807
+precision passes, at least 830 simultaneous hits after both joint gates
+and at least 822 marginal hits for every genuine coordinate. Recheck
+intervals from raw arrays by direct inversion as well as exact replay.
+
+An incomplete prefix reports progress only. A complete pass would
+authorize evaluation on the archived model under a separate protocol.
+It cannot establish player attribution or authorize a release. Preserve
+the 192-fit calibration, observational review and position gates.
+
 The [independent training experiment](INDEPENDENT_TRAINING_DESIGN.md)
 compares a single physical anchor with the average of four gradient
 functions. Gate the complete estimator against the anchor. Use a separate

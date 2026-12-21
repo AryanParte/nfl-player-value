@@ -895,3 +895,25 @@ The first-unit, equal-player and opportunity-weighted player contrasts
 are distinct from prior perturbations. No fitted function here changes
 season points, missed games, eligibility, role attribution or benchmark
 membership.
+
+## December 19 — numerical precision and repeated coverage
+
+An interval may sit entirely within the accepted numerical tolerance
+and still miss a known answer. Precision checks its distance from the
+reference and its width. Coverage checks how often the interval actually
+contains the truth across independent repetitions of the entire algorithm.
+A failure on a tail probability can matter even when the mean is accurate.
+
+The [candidate execution](GRADIENT_PARITY_RESULTS.md) trains each function
+in its own basis. Within each stratum, first average the residuals for
+each fit. Average those four component means, combine strata with their
+proposal weights, add the independent correction, then form ratios
+using the corresponding prior mass. Averaging normalized ratios earlier
+would change the estimator. Retain the independent pilot for allocation.
+The comparison-only samples and predictions play no part in this estimate.
+
+[Confirmation](GRADIENT_CONFIRMATION_DESIGN.md) tests the resulting
+numerical error on specified synthetic shapes. It cannot identify how
+much of a quarterback's observed EPA belongs to protection, receivers
+or the quarterback. That distinction still requires the archived
+transfer, player calibration and observational attribution reviews.
