@@ -7,6 +7,7 @@ from nfl_value.baseline import actor_features, prepare_plays
 from nfl_value.benchmarks import validate_player_id
 from nfl_value.contrast_cohorts import exposure_diagnostic, make_cohorts
 from nfl_value.source_audit import aware_time
+from scripts.qb_game_counts import allowance_curve, conditional
 
 GRID = (0.75, 1.0, 1.25)
 SCENARIOS = ("league", "listed_teams")
@@ -205,15 +206,25 @@ def analyze(ledger, evidence, games, season, week, cutoff):
             item["status"] = "role_or_identity_unresolved"
             continue
         uncertain = sum(ambiguous[key] for key in required)
-        scenarios = {
-            s: envelope(
-                len(required),
-                opps[player],
-                uncertain,
-                slots(schedule, required, ambiguous, None if s == "league" else teams),
-            )
-            for s in SCENARIOS
-        }
+        scenarios = {}
+        by_count = {}
+        for s in SCENARIOS:
+            allowed = None if s == "league" else teams
+            optional = slots(schedule, required, ambiguous, allowed)
+            scenarios[s] = envelope(len(required), opps[player], uncertain, optional)
+            curve = allowance_curve(schedule, required, ambiguous, allowed, optional)
+            by_count[s] = {}
+            for m in GRID:
+                key = str(m)
+                known = proof["qualification_grid"][key] if proof["denominator_complete"] else None
+                by_count[s][key] = conditional(
+                    curve,
+                    len(required),
+                    opps[player],
+                    lambda g, m=m: threshold(g, m),
+                    scenarios[s]["grid"][key]["state"],
+                    known,
+                )
         check_proof(proof, scenarios)
         item.update(
             status="bounded",
@@ -221,6 +232,7 @@ def analyze(ledger, evidence, games, season, week, cutoff):
             observed=opps[player],
             uncertain_in_mandatory_games=uncertain,
             scenarios=scenarios,
+            by_count=by_count,
         )
     return dict(
         season=season,

@@ -2,6 +2,7 @@
 
 from collections import Counter
 from copy import deepcopy
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
 from itertools import product
 from unittest import TestCase
@@ -9,6 +10,7 @@ from unittest import TestCase
 from nfl_value.benchmarks import CompletedTeamGame
 from nfl_value.eligibility import qualify
 from scripts import qb_workload as qb
+from scripts.qb_bounds_study import summarize
 from test_baseline import play
 from test_eligibility import season, VALIDATED
 
@@ -107,6 +109,97 @@ class BoundsTests(TestCase):
             qb.slots(schedule, {first, other}, unknown)
         with self.assertRaisesRegex(ValueError, "incompatible"):
             qb.slots(schedule, {first, fourth}, unknown, {"BUF"})
+
+    def test_independent_curve_matches_all_sides_and_skipped_slots(self):
+        _, _, games = fixture()
+        schedule = {(g.game_id, g.team_id): g for g in games}
+        sides = list(schedule)
+        ambiguous = Counter(dict(zip(sides, [2, 99, 1, 5, 8, 2, 0, 0], strict=True)))
+        for teams in (None, {"BUF"}):
+            allowed = [k for k in sides if teams is None or k[1] in teams]
+            required = {sides[0]}
+            expected = {}
+            for flags in product((False, True), repeat=len(allowed)):
+                chosen = {k for k, flag in zip(allowed, flags, strict=True) if flag}
+                g = len(chosen)
+                if not required <= chosen or len({schedule[k].kickoff for k in chosen}) != g:
+                    continue
+                expected[g] = max(expected.get(g, 0), sum(ambiguous[k] for k in chosen))
+            options = qb.slots(schedule, required, ambiguous, teams)
+            actual = qb.allowance_curve(schedule, required, ambiguous, teams, options)
+            self.assertEqual(actual, expected)
+            with self.assertRaisesRegex(ValueError, "sorted"):
+                qb.allowance_curve(schedule, required, ambiguous, teams, (8, 4, 0))
+        with self.assertRaisesRegex(ValueError, "multiple"):
+            qb.allowance_curve(schedule, set(sides[:2]), ambiguous, None, ())
+
+    def test_exact_game_count_can_leave_a_middle_band_unknown(self):
+        info = qb.conditional(
+            {2: 0, 3: 10, 4: 10, 5: 10}, 2, 45, lambda g: qb.threshold(g, 1.0), "unresolved"
+        )
+        self.assertEqual(info["needed"], "may_need_game_evidence")
+        self.assertEqual(
+            info["ranges"],
+            [
+                dict(first=2, last=2, state="short"),
+                dict(first=3, last=3, state="unresolved"),
+                dict(first=4, last=5, state="short"),
+            ],
+        )
+
+    def test_known_game_decisions_and_contradictions(self):
+        def analyze(known, state="unresolved"):
+            return qb.conditional({3: 0, 4: 0}, 3, 55, lambda g: qb.threshold(g, 1), state, known)
+
+        known = dict(completed_team_games=3, participation_qualified=True)
+        result = analyze(known)
+        self.assertEqual(result["needed"], "game_count_decides")
+        self.assertEqual([r["state"] for r in result["ranges"]], ["clears", "short"])
+        for g in (4, 5):
+            with self.assertRaisesRegex(ValueError, "exposure"):
+                analyze(dict(known, completed_team_games=g))
+        with self.assertRaisesRegex(ValueError, "envelope"):
+            analyze(known, "short")
+
+    def test_summary_splits_role_concerns_and_verified_players(self):
+        ledger, evidence, games = fixture()
+        evidence["roster_observations"][-2]["source_position_role"] = "WR"
+        report = qb.analyze(ledger, evidence, games, 2026, 5, CUTOFF)
+        summary = summarize(report)
+        self.assertNotIn("rows", summary)
+        counts = summary["groups"]["unproven"]["requirements"]["league"]["1.0"]
+        self.assertEqual(counts, {"role_or_identity_unresolved": 1, "already_bounded": 1})
+        self.assertEqual(summary["groups"]["proven"]["players"], 1)
+
+    def test_only_exact_finishes_can_prove_overlap(self):
+        _, _, games = fixture()
+        a, b = games[0], games[2]
+        finish = b.kickoff + timedelta(minutes=5)
+        required = {(g.game_id, g.team_id) for g in (a, b)}
+        for kind in ("observed_by", "exact"):
+            first = replace(a, completed_at=finish, completion_time_kind=kind)
+            schedule = {(g.game_id, g.team_id): g for g in (first, b)}
+            if kind == "observed_by":
+                self.assertEqual(qb.slots(schedule, required, Counter()), ())
+            else:
+                with self.assertRaisesRegex(ValueError, "overlapping"):
+                    qb.slots(schedule, required, Counter())
+
+    def test_late_observation_and_trade_keep_denominator_unknown(self):
+        ledger, evidence, games = fixture()
+        row = qb.analyze(ledger, evidence, games, 2026, 5, CUTOFF)["rows"]["00-0000005"]
+        self.assertFalse(row["previous_proof"])
+        self.assertEqual(
+            (row["mandatory_games"], row["scenarios"]["listed_teams"]["maximum_games"]), (1, 4)
+        )
+        # A second listed team on the bye gives no evidence of another game.
+        evidence["roster_observations"].append(
+            dict(evidence["roster_observations"][0], week=3, team="NYJ")
+        )
+        row = qb.analyze(ledger, evidence, games, 2026, 5, CUTOFF)["rows"][PLAYER]
+        self.assertFalse(row["previous_proof"])
+        self.assertIn("no_single_team_in_window", row["previous_reasons"])
+        self.assertEqual(row["scenarios"]["listed_teams"]["maximum_games"], 4)
 
     def test_appearance_is_not_a_team_stint(self):
         ledger, evidence, games = fixture()

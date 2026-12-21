@@ -10,10 +10,12 @@ from nfl_value.ingestion import SnapshotStore, json_bytes, sha256
 from nfl_value.powered_reference import forbid_network
 from nfl_value.qb_recovery_cli import load_evidence
 from nfl_value.source_audit import aware_time
-from scripts import qb_workload as workload
+from scripts import qb_game_counts, qb_workload as workload
 
 PARENT = "f53411d6685ddc9eced484db196fca69dc4aef2f0524273c736f933ec3eb254c"
 DESIGN = "59027bf51b9ec0eeeb1f7f34168c35b651d8c55c6d70cb8a22ec07e40640d272"
+
+FOLLOWUP = "82f74ca1a3abc1707f8df97a49988ae06a8ea0dbe5c0b5c9ab5e47326bf9cec0"
 
 
 def summarize(window):
@@ -22,8 +24,10 @@ def summarize(window):
     for name, proven in (("proven", True), ("unproven", False)):
         players = [r for r in rows.values() if r["previous_proof"] is proven]
         scenarios = {}
+        requirements = {}
         for scenario in workload.SCENARIOS:
             grid = {}
+            requirements[scenario] = {}
             for m in workload.GRID:
                 key = str(m)
                 counts = Counter(
@@ -33,8 +37,15 @@ def summarize(window):
                     for r in players
                 )
                 grid[key] = dict(sorted(counts.items()))
+                needs = Counter(
+                    r["by_count"][scenario][key]["needed"]
+                    if r["status"] == "bounded"
+                    else r["status"]
+                    for r in players
+                )
+                requirements[scenario][key] = dict(sorted(needs.items()))
             scenarios[scenario] = grid
-        groups[name] = dict(players=len(players), scenarios=scenarios)
+        groups[name] = dict(players=len(players), scenarios=scenarios, requirements=requirements)
     return dict(
         **{k: v for k, v in window.items() if k != "rows"},
         groups=groups,
@@ -45,6 +56,8 @@ def summarize(window):
 def audit():
     if sha256(Path("docs/QB_QUALIFICATION_BOUNDS.md").read_bytes()) != DESIGN:
         raise ValueError("study design differs")
+    if sha256(Path("docs/QB_EVIDENCE_REQUIREMENTS.md").read_bytes()) != FOLLOWUP:
+        raise ValueError("follow-up design differs")
     saved = json.loads(SnapshotStore("data/derived/qb-recovery").read(PARENT, manifest=True))
     if saved["experiment"] != "qb-dropback-recovery-v1":
         raise ValueError("unexpected archive")
@@ -78,9 +91,13 @@ def audit():
         scope="retrospective_qb_workload_bounds_v1",
         parent=PARENT,
         design=DESIGN,
+        followup_design=FOLLOWUP,
         evidence_cutoff=saved["evidence_cutoff"],
         sources=evidence_refs,
-        code={f.name: sha256(f.read_bytes()) for f in (Path(__file__), Path(workload.__file__))},
+        code={
+            f.name: sha256(f.read_bytes())
+            for f in (Path(__file__), Path(workload.__file__), Path(qb_game_counts.__file__))
+        },
         windows=windows,
         ledger_changed=False,
         qualification_granted=False,
