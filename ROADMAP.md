@@ -2,6 +2,22 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 21 — confirm numerical coverage and establish QB stints
+
+1. Verify the [10 receipts](docs/audits/gradient-confirmation-v1.jsonl)
+   against the original evidence and resume at batch **10**. Preserve
+   the eight-batch session limit and blinded decision through 112 batches.
+2. If the frozen numerical rules pass, separately freeze archived
+   transfer, then require player calibration and observational review.
+   Preserve signed cumulative QB contributions and all three comparisons.
+3. Use the [QB workload analysis](docs/QB_WORKLOAD_RESULTS.md) to
+   prioritize transaction dates, game-specific participation and ambiguous
+   play resolution. Check reconstructed stints against the bounds. Retain
+   all unknowns separately from first-unit selection and score admission.
+4. Keep the Defense Explorer and its independent refresh available.
+   Resolve permitted role and lineup evidence before comparability testing.
+   Gate ranked explanations and history on admitted module outputs.
+
 ## December 20 — preserve the coverage decision through completion
 
 1. Resume at batch **2** after [receipt](docs/audits/gradient-confirmation-v1.jsonl)
