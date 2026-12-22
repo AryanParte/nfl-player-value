@@ -107,7 +107,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/gradient_error_controls.py scripts/gradient_error.py tests/test_gradient_error.py \
  scripts/qb_workload.py scripts/qb_game_counts.py scripts/qb_bounds_study.py tests/test_qb_workload.py \
  scripts/qb_appearances.py scripts/qb_appearance_bounds.py scripts/qb_appearance_study.py tests/test_qb_appearances.py \
- scripts/actor_disagreement.py tests/test_actor_disagreement.py
+ scripts/actor_disagreement.py tests/test_actor_disagreement.py \
+ scripts/lineup_roster_check.py tests/test_lineup_roster_check.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
