@@ -1,5 +1,11 @@
 # Observed Defense Explorer
 
+The [December 22 measurement check](QB_APPEARANCE_RESULTS.md) found
+disagreement between some named defensive events and historical
+on-field lineups. Keep the recorded credits and their source labels.
+The retrospective comparison supplies no current roster correction
+or individual defensive value. The public export remains unchanged.
+
 The first React/TypeScript dashboard renders recorded defensive events, chart
 membership, team EPA and data coverage from a reproducible Python export. It
 implements the required exploratory defensive product while individual defensive

@@ -85,6 +85,13 @@ appearances fixed. A shortfall under even the generous assumptions
 helps prioritize evidence collection. Conditional bounds confer no
 eligibility or admission and leave benchmark weights unchanged.
 
+The [QB appearance check](QB_APPEARANCE_RESULTS.md) keeps supplemental
+kneels, spikes and conversion appearances separate from opportunity
+counts. A listed actor and a lineup can disagree for an entire game.
+Retain the event, its source and any disagreement for review. No
+automatic correction, exclusion, teammate credit or eligibility change
+follows from this check.
+
 ## Attribution and context
 
 Start with regularized additive player effects, role structure, and a declared context model. Allow team/system and unallocated shared components where individual effects are not identifiable. Preserve a reconciliation between the modeled outcome, fitted components, and residual; do not award full play EPA independently to the quarterback, receiver, line, and defenders.

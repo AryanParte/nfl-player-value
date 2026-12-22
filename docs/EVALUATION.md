@@ -1,5 +1,13 @@
 # Evaluation and release gates
 
+The [exact-play audit](QB_APPEARANCE_RESULTS.md) found clustered
+identity disagreements in the historical training split. Report
+both player-plays and distinct affected player-games. Preserve
+unresolved event counts and the distinction between fractional
+credit and identities. A lineup with 22 unique canonical IDs can
+still carry a team mismatch. Require independent identity evidence
+before using a disputed record as a reference for attribution.
+
 The [QB participation diagnostic](QB_WORKLOAD_RESULTS.md) checks the
 workload rule independently of the score. Require agreement of sorted
 and dynamic-programming bounds for every game count and compatibility

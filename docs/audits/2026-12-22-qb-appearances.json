@@ -1,0 +1,387 @@
+{
+  "paired_sources": {
+    "attribution": "FTN Data via nflverse; PBP and schedules via nflverse",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+    "report": "62f3bfabba7ca58f1f4c3b3b9e3c8993b327ca96772ab232d63666e9819433c9",
+    "source_receipts": {
+      "participation": "bf73e29f9d74265943a9baabb25db9e33efe601fb3f36d0be04017cebe72e3dd",
+      "pbp": "916108b2e4268a0b4c30bb9b4276248c975e58272d20a520b2d85604428b96f7",
+      "schedules": "dbd0b44edb05ad2f64496059f9b394a934afc952ffb2cc549473f5325b9f672b"
+    },
+    "split_report": "f447fc8a36ff59f968c62f56aaa5d03cea962156afb63800fd827e50afaf19fb"
+  },
+  "parent": "ae143aea17ae6d30feb2aebf33bb63cf6123f0b40cf5f3f4b186de2dcbd644a2",
+  "policy": "qb-appearance-replay-v1",
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "reports": {
+    "diagnosis": {
+      "design": "2b2aaa6eca414e9c9ea9cd7a02554f9a777c0767b76e406ab7ac8609da35baf0",
+      "scripts": {
+        "actor_disagreement.py": "ab3ee009a9afb70d71f31f99ecad4b1ab7c842743e0d5464e9d9c7fb449771e8"
+      },
+      "sha256": "601ba88dccdec26ce922a982321c72481ef015bb6347386de9f40191a1b2654f"
+    },
+    "roster": {
+      "design": "d9fbb569e711a18fa9ea7afab4f2f88b658e4cac38bfd5171799d59a9ffb5f29",
+      "scripts": {
+        "lineup_roster_check.py": "dc8ca1b0149b5908709817b133148808c15477104ca37590ad58caeb15e493cc"
+      },
+      "sha256": "444a7c41cf7758a33e5bce0a079158b5f06909c54040f8a378ea10ebf5e2406e"
+    },
+    "training": {
+      "design": "69cd3c7dd1d26d8643ba7108a5e66dae96e04a0fb54ce118ba7df4fda299c3a2",
+      "scripts": {
+        "qb_appearance_bounds.py": "6abd7c5b9a6d603641c75754833a6d7006bad56d8844f5b776d3f05ac443cba4",
+        "qb_appearance_study.py": "e9e9ce308b01c985e134640828f5f8bfbd78e287676b64fa3d571b61a0bff880",
+        "qb_appearances.py": "1096cd5c5d1d90e88acf6f51a6a84caee5e55b136f1ab5d39d2c9391aa3e2835"
+      },
+      "sha256": "fd302b3f6a72754664ead696ad3e30f8142d0af8681b21bb9b4e68c31a33b266"
+    }
+  },
+  "scoring_changed": false,
+  "windows": {
+    "2024": {
+      "counts": {
+        "bounded_unproven": 64,
+        "extra_player_games": 16,
+        "new_single_team_candidates": 0,
+        "newly_three": 4,
+        "players_with_extra_games": 10,
+        "previously_proven": 13
+      },
+      "direct_actor_events": 20860,
+      "direct_player_games": 646,
+      "dropbacks": 20072,
+      "evidence_cutoff": "2026-11-08T02:47:32.067979+00:00",
+      "excluded_events": {
+        "conversion": 107,
+        "kneel": 403,
+        "spike": 71
+      },
+      "games": 272,
+      "metadata": {
+        "game_cohort_cutoff": "2026-11-08T02:47:26.367479+00:00",
+        "offensive": "ec01a8b923a756585025fbe3f7080eeb61c7a42dd6377e40781bae58afb9201d",
+        "roster_integrity_policy": "retrospective-2024-weekly-roster-local-hash-v1",
+        "roster_retrieval": {
+          "after": "2026-11-08T02:43:36.729160+00:00",
+          "before": "2026-11-08T02:43:36.136466+00:00",
+          "data": "2026-11-08T02:43:36.533455+00:00",
+          "license": "2026-11-08T02:43:37.349842+00:00"
+        },
+        "source_attribution": {
+          "pbp": {
+            "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          },
+          "schedules": {
+            "attribution": "Lee Sharpe (nfldata) via nflverse",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          },
+          "weekly_rosters": {
+            "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          }
+        },
+        "source_receipts": {
+          "pbp": "114f88bc9bf7c5990eb2fb1b885a2bbf230b54f66adbe0e509381379dc07b97d",
+          "schedules": "19dfe7aefa63c1b36628fa61b663cf896f930178c04da3b4c92d07e4ce84c492"
+        },
+        "weekly_rosters": "d284c552293c1bc76a89d5ad69b3f7c828026f469f04cae6c481dea461d4f426"
+      },
+      "new_game_channels": {
+        "kneel": 16
+      },
+      "players": 77,
+      "rejected": {
+        "ineligible_type": 4,
+        "outside_clean_cohort_join": 30
+      },
+      "season": 2024,
+      "unproven_transitions": {
+        "league": {
+          "0.75": {
+            "game_count_decides->game_count_decides": 3,
+            "may_need_game_evidence->may_need_game_evidence": 43,
+            "short->short": 18
+          },
+          "1.0": {
+            "game_count_decides->game_count_decides": 3,
+            "may_need_game_evidence->may_need_game_evidence": 38,
+            "short->short": 23
+          },
+          "1.25": {
+            "game_count_decides->game_count_decides": 2,
+            "may_need_game_evidence->may_need_game_evidence": 32,
+            "short->short": 30
+          }
+        },
+        "listed_teams": {
+          "0.75": {
+            "clears->clears": 29,
+            "game_count_decides->game_count_decides": 5,
+            "may_need_game_evidence->may_need_game_evidence": 11,
+            "short->short": 19
+          },
+          "1.0": {
+            "clears->clears": 26,
+            "game_count_decides->game_count_decides": 11,
+            "may_need_game_evidence->may_need_game_evidence": 3,
+            "short->short": 24
+          },
+          "1.25": {
+            "clears->clears": 20,
+            "game_count_decides->game_count_decides": 9,
+            "may_need_game_evidence->may_need_game_evidence": 5,
+            "short->short": 30
+          }
+        }
+      },
+      "unproven_with_tighter_fixed_count_decisions": {
+        "league": {
+          "0.75": 1,
+          "1.0": 0,
+          "1.25": 0
+        },
+        "listed_teams": {
+          "0.75": 0,
+          "1.0": 0,
+          "1.25": 0
+        }
+      }
+    },
+    "2025": {
+      "counts": {
+        "bounded_unproven": 68,
+        "extra_player_games": 18,
+        "new_single_team_candidates": 0,
+        "newly_three": 4,
+        "players_with_extra_games": 13,
+        "previously_proven": 10
+      },
+      "direct_actor_events": 20396,
+      "direct_player_games": 650,
+      "dropbacks": 19708,
+      "evidence_cutoff": "2026-10-26T21:00:00+00:00",
+      "excluded_events": {
+        "conversion": 104,
+        "kneel": 422,
+        "spike": 79
+      },
+      "games": 272,
+      "metadata": {
+        "game_cohort_cutoff": "2026-10-22T00:14:02.583978+00:00",
+        "offensive": "97363672ae959a88782a4fd459e5711eabfd1cccdcf9a83dae11047579b5e293",
+        "roster_integrity_policy": "upstream-sha256-source-receipt-v1",
+        "roster_retrieval": {
+          "data": "2026-10-26T20:49:45.882775+00:00",
+          "license": "2026-10-26T20:49:46.970669+00:00",
+          "metadata": "2026-10-26T20:49:45.668629+00:00"
+        },
+        "source_attribution": {
+          "pbp": {
+            "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          },
+          "schedules": {
+            "attribution": "Lee Sharpe (nfldata) via nflverse",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          },
+          "weekly_rosters": {
+            "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          }
+        },
+        "source_receipts": {
+          "pbp": "916108b2e4268a0b4c30bb9b4276248c975e58272d20a520b2d85604428b96f7",
+          "schedules": "dbd0b44edb05ad2f64496059f9b394a934afc952ffb2cc549473f5325b9f672b"
+        },
+        "weekly_rosters": "6d3845dabb7e41a567115c47c2648b2ca4f4145fb970935aa3a35ed0fa9d9835"
+      },
+      "new_game_channels": {
+        "kneel": 18
+      },
+      "players": 78,
+      "rejected": {
+        "ineligible_type": 3,
+        "outside_clean_cohort_join": 35
+      },
+      "season": 2025,
+      "unproven_transitions": {
+        "league": {
+          "0.75": {
+            "game_count_decides->game_count_decides": 6,
+            "may_need_game_evidence->game_count_decides": 2,
+            "may_need_game_evidence->may_need_game_evidence": 41,
+            "short->short": 19
+          },
+          "1.0": {
+            "game_count_decides->game_count_decides": 3,
+            "game_count_decides->short": 2,
+            "may_need_game_evidence->may_need_game_evidence": 41,
+            "may_need_game_evidence->short": 2,
+            "short->short": 20
+          },
+          "1.25": {
+            "game_count_decides->game_count_decides": 9,
+            "may_need_game_evidence->may_need_game_evidence": 33,
+            "short->short": 26
+          }
+        },
+        "listed_teams": {
+          "0.75": {
+            "clears->clears": 31,
+            "game_count_decides->game_count_decides": 15,
+            "may_need_game_evidence->game_count_decides": 1,
+            "may_need_game_evidence->may_need_game_evidence": 2,
+            "short->short": 19
+          },
+          "1.0": {
+            "clears->clears": 27,
+            "game_count_decides->game_count_decides": 14,
+            "game_count_decides->short": 3,
+            "may_need_game_evidence->may_need_game_evidence": 3,
+            "may_need_game_evidence->short": 1,
+            "short->short": 20
+          },
+          "1.25": {
+            "clears->clears": 20,
+            "game_count_decides->game_count_decides": 19,
+            "may_need_game_evidence->may_need_game_evidence": 3,
+            "short->short": 26
+          }
+        }
+      },
+      "unproven_with_tighter_fixed_count_decisions": {
+        "league": {
+          "0.75": 3,
+          "1.0": 1,
+          "1.25": 0
+        },
+        "listed_teams": {
+          "0.75": 1,
+          "1.0": 0,
+          "1.25": 0
+        }
+      }
+    },
+    "2026": {
+      "counts": {
+        "bounded_unproven": 34,
+        "extra_player_games": 3,
+        "new_single_team_candidates": 0,
+        "newly_three": 1,
+        "players_with_extra_games": 3,
+        "previously_proven": 23
+      },
+      "direct_actor_events": 9255,
+      "direct_player_games": 272,
+      "dropbacks": 8996,
+      "evidence_cutoff": "2026-11-08T02:47:32.067979+00:00",
+      "excluded_events": {
+        "conversion": 52,
+        "kneel": 173,
+        "spike": 45
+      },
+      "games": 122,
+      "metadata": {
+        "game_cohort_cutoff": "2026-11-08T01:41:17.891273+00:00",
+        "offensive": "7deaba0748cafefb7f74aab5e64f72758f1623287e958e4e2d00a764a6bba608",
+        "roster_integrity_policy": "upstream-sha256-source-receipt-v1",
+        "roster_retrieval": {
+          "data": "2026-11-08T02:43:38.393326+00:00",
+          "license": "2026-11-08T02:43:38.669743+00:00",
+          "metadata": "2026-11-08T02:43:38.053864+00:00"
+        },
+        "source_attribution": {
+          "pbp": {
+            "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          },
+          "schedules": {
+            "attribution": "Lee Sharpe (nfldata) via nflverse",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          },
+          "weekly_rosters": {
+            "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+            "license_id": "CC-BY-4.0",
+            "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+          }
+        },
+        "source_receipts": {
+          "pbp": "d44259bc0a7eb99c4a25f8f8585fafca3159292a9330d7ae95733ce569488510",
+          "schedules": "efb6387ff638d527066b0104964b39d754c16419ef812d34aeb215c10b043db5"
+        },
+        "weekly_rosters": "3b4dd39a5fb8d1e9b8b7fd8d33b3e961e3100fa69d6ab0a9d0db93fc3ae6b238"
+      },
+      "new_game_channels": {
+        "kneel": 3
+      },
+      "players": 57,
+      "rejected": {
+        "outside_clean_cohort_join": 16
+      },
+      "season": 2026,
+      "unproven_transitions": {
+        "league": {
+          "0.75": {
+            "game_count_decides->game_count_decides": 1,
+            "may_need_game_evidence->may_need_game_evidence": 21,
+            "short->short": 12
+          },
+          "1.0": {
+            "game_count_decides->game_count_decides": 3,
+            "may_need_game_evidence->may_need_game_evidence": 16,
+            "short->short": 15
+          },
+          "1.25": {
+            "game_count_decides->game_count_decides": 4,
+            "may_need_game_evidence->may_need_game_evidence": 9,
+            "short->short": 21
+          }
+        },
+        "listed_teams": {
+          "0.75": {
+            "clears->clears": 12,
+            "game_count_decides->game_count_decides": 3,
+            "may_need_game_evidence->may_need_game_evidence": 7,
+            "short->short": 12
+          },
+          "1.0": {
+            "clears->clears": 11,
+            "game_count_decides->game_count_decides": 4,
+            "may_need_game_evidence->may_need_game_evidence": 4,
+            "short->short": 15
+          },
+          "1.25": {
+            "clears->clears": 7,
+            "game_count_decides->game_count_decides": 6,
+            "short->short": 21
+          }
+        }
+      },
+      "unproven_with_tighter_fixed_count_decisions": {
+        "league": {
+          "0.75": 1,
+          "1.0": 0,
+          "1.25": 0
+        },
+        "listed_teams": {
+          "0.75": 0,
+          "1.0": 0,
+          "1.25": 0
+        }
+      }
+    }
+  }
+}
