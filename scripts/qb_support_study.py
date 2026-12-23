@@ -13,11 +13,13 @@ from nfl_value.ingestion import SnapshotStore, json_bytes, sha256
 from nfl_value.multiseason_math import contrast, design
 from nfl_value.powered_reference import forbid_network
 from nfl_value.qb_math import row_digest
+from scripts.qb_components import incidence
 from scripts.qb_support import inclusion, support
 
 
 PLAN = Path("config/continuous-variance-v1.json")
 DESIGN = Path("docs/QB_SUPPORT_DESIGN.md")
+CHECK = Path("docs/QB_COMPONENT_CHECK.md")
 BENCHMARKS = ("first_unit", "equal_player", "opportunity_weighted")
 
 
@@ -83,7 +85,7 @@ def summaries(values, counts, *, valid=None):
     }
 
 
-def study(prepared, matrix, counts, precision):
+def study(prepared, matrix, counts, precision, graph):
     result = support(prepared, matrix, precision)
     current = result.repeated[1]
     diagnostics = {
@@ -113,6 +115,7 @@ def study(prepared, matrix, counts, precision):
             "oracle_over_floor": summaries({"ratio": ratios}, counts, valid=positive),
         }
     return {
+        "incidence_check": graph.verify(result, precision),
         "projected_rank": result.rank,
         "oracle_rank": result.oracle_rank,
         "max_solver_error_over_prior": result.solver_error,
@@ -125,6 +128,8 @@ def run():
     plan_bytes = PLAN.read_bytes()
     if (
         sha256(plan_bytes) != "c3c344da3f999af64240fc69bb085ea49fc7aacfc43d9eefb25ebbf77d0da869"
+        or sha256(CHECK.read_bytes())
+        != "e79630d2363b7902f7108e5e517db93b366bbaf4db0db697126278ccf8870ff0"
         or sha256(DESIGN.read_bytes())
         != "d08ec2985f4811b8ac59c88cd36ba30b98a087b8173c69c846fb470a655da041"
     ):
@@ -137,10 +142,12 @@ def run():
         plan,
     )
     prepared, matrix, counts = contrasts(ctx)
+    graph = incidence(ctx["rows"], prepared.names, matrix)
     return {
         "experiment": "qb-support-v1",
         "ranking_ready": False,
         "scope": "Consumed design only. Conditional Gaussian variance ratios and analytical marginal coverage.",
+        "component_check_sha256": sha256(CHECK.read_bytes()),
         "design_sha256": sha256(DESIGN.read_bytes()),
         "plan_sha256": sha256(plan_bytes),
         "parent_report": plan["parent_report"],
@@ -148,7 +155,7 @@ def run():
         "weights_sha256": sha256(json_bytes(ctx["parent"]["season"]["benchmark_weights"])),
         "scripts": {
             name: sha256(Path("scripts", name).read_bytes())
-            for name in ("qb_support.py", "qb_support_study.py")
+            for name in ("qb_support.py", "qb_components.py", "qb_support_study.py")
         },
         "environment": {"numpy": np.__version__, "scipy": scipy.__version__},
         "rows": int(prepared.x.shape[0]),
@@ -161,7 +168,7 @@ def run():
         "median_opportunities": float(np.median(counts)),
         "summary_order": ["min", "median", "mean", "max"],
         "assumed_qb_precision": {
-            str(p): study(prepared, matrix, counts, p) for p in (400, 100, 1600)
+            str(p): study(prepared, matrix, counts, p, graph) for p in (400, 100, 1600)
         },
     }
 

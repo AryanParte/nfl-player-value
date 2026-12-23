@@ -9,6 +9,7 @@ import numpy as np
 
 from nfl_value.variance_mixture import system
 from scripts import qb_support as audit
+from scripts.qb_components import incidence
 from scripts.qb_support_study import summaries
 
 
@@ -141,6 +142,39 @@ class SupportTest(unittest.TestCase):
         result = audit.support(paired(), matrix, 400)
         with self.assertRaisesRegex(ValueError, "matched"):
             audit.inclusion(replace(result, repeated={1: result.repeated[1] * 0.8}))
+
+    def test_component_shifts_connect_only_by_team_season_and_keep_cold_years(self):
+        names = [
+            "qb/a",
+            "qb/b",
+            "qb/c",
+            "innovation/2025/a",
+            "innovation/2026/a",
+            "innovation/2026/b",
+            "innovation/2026/c",
+            "offense/2025/x",
+            "offense/2026/y",
+            "offense/2026/z",
+        ]
+        matrix = np.array(
+            [[1, -1, 0, 0, 1, -1, 0, 0, 0, 0], [1, 0, -1, 0, 1, 0, -1, 0, 0, 0]], dtype=float
+        )
+
+        def play(year, player, team):
+            return {"qb": player, "game_id": f"{year}_01", "offense_team": team}
+
+        rows = [play(2025, "a", "x"), play(2026, "a", "y"), play(2026, "b", "z")]
+        graph = incidence(rows, names, matrix)
+        self.assertEqual((graph.rank, graph.current_components), (3, 3))
+        # Conditioning a on last year's observed sum leaves 2 - 1/3 = 5/3
+        # prior units this year, then 5/8 after observing the new sum.
+        np.testing.assert_allclose(graph.variances(400), [(5 / 8 + 2 / 3) / 400, (5 / 8 + 2) / 400])
+        linked = incidence(rows + [play(2026, "a", "z")], names, matrix)
+        self.assertEqual((linked.rank, linked.current_components), (4, 2))
+        self.assertEqual(linked.variances(400)[0], 0)
+        matrix[0, 0] = 0
+        with self.assertRaisesRegex(ValueError, "combined"):
+            incidence(rows, names, matrix)
 
     def test_groups_do_not_move_when_oracle_ratio_is_undefined(self):
         counts = np.array([1, 2, 3, 3, 5])
