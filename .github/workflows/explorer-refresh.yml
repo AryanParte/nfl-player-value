@@ -25,7 +25,9 @@ jobs:
   build:
     if: github.repository == 'AryanParte/nfl-player-value' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Run 51174565575 reached replay at 25m53s and timed out at 30m.
+    # Leave time for replay, Chromium and artifact handoff on slower runners.
+    timeout-minutes: 45
     outputs:
       sha256: ${{ steps.build.outputs.sha256 }}
     steps:

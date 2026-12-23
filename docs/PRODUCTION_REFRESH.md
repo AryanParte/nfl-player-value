@@ -237,7 +237,7 @@ release packages must remain retained. The current archive bound is 128 MiB;
 growth must fail explicitly before adopting a reviewed larger/chunked format.
 
 No new Python/npm dependency is required. The hosted run adds one Python 3.13
-validation/build job and a stdlib-only publishing job with 30/30-minute limits.
+validation/build job and a stdlib-only publishing job with 45/30-minute limits.
 There is no purchase, paid upgrade or deployment credential. Public-repository
 standard runners and Pages target zero recurring cost; monitor retention growth
 and account limits, and never opt into paid capacity automatically.
@@ -269,3 +269,27 @@ concrete operational repair alongside model work, not a scoring-policy change.
 Offline production regressions protect the existing ordering; success under the
 new cap still requires an owner-merged main run and its hosted deployment result.
 Do not bypass freshness or claim the retained candidate is the live site.
+
+## December 23 review of the December 22 build timeout
+
+[Run 51174565575](https://github.com/AryanParte/nfl-player-value/actions/runs/51174565575)
+hit the build job's 30-minute limit during replay. Its annotation
+confirms the timeout. Offline regression took 848 seconds, previous
+release restore 186 seconds and capture 498 seconds. The runner entered
+verification at 25m53s. Browser testing and handoff never ran, and the
+publisher was skipped. The last successful scheduled deployment remains
+[December 18](https://github.com/AryanParte/nfl-player-value/actions/runs/50382611979).
+
+Allow 45 minutes for the build. The preceding four successful scheduled
+builds used 878–1,304 seconds overall. Each needed under six minutes
+after entering verification. The new bound leaves about 19 minutes
+at the failed run's observed start of replay, enough for three times
+that six-minute allowance. This is a budget for runner variation.
+The build still fails on replay, browser or freshness errors. No
+publisher timeout, production schedule, permissions, credentials,
+archive format or scoring behavior changed.
+
+Review and merge separately from modeling. Verify the next owner-approved
+or scheduled main run through the real browser check, independent replay
+and Pages activation. Keep bootstrap off. A passing PR does not prove
+that a new site was deployed.
