@@ -1,0 +1,185 @@
+{
+  "attribution": "Archived NFL play-by-play, rosters and depth charts via nflverse. See 2026-11-08-multiseason.json for source receipts.",
+  "code_revision": "b8ffa24cd4bf2f6d0bce2a46195fcbb545d67c47",
+  "component_check_sha256": "e79630d2363b7902f7108e5e517db93b366bbaf4db0db697126278ccf8870ff0",
+  "current_games": 122,
+  "current_opportunities": 8996,
+  "decision": "Structural ambiguity remains. Reject matched-law robustness. No scoring, calibration or admission decision authorized.",
+  "design_sha256": "d08ec2985f4811b8ac59c88cd36ba30b98a087b8173c69c846fb470a655da041",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "experiment": "qb-support-v1",
+  "first_unit_400_all": {
+    "coverage_matched": [
+      0.95,
+      0.95,
+      0.95,
+      0.95
+    ],
+    "coverage_offense_x0.25": [
+      0.9500390093,
+      0.9578093439,
+      0.9575575706,
+      0.9655110874
+    ],
+    "coverage_offense_x4": [
+      0.8830905356,
+      0.9171262678,
+      0.9177690411,
+      0.9498439071
+    ],
+    "coverage_qb_pair_x0.25": [
+      0.9888810123,
+      0.9925116869,
+      0.9940894618,
+      0.99985389
+    ],
+    "coverage_qb_pair_x4": [
+      0.6768970052,
+      0.7542256117,
+      0.7377933143,
+      0.7743829753
+    ],
+    "current_over_prior": [
+      0.4792840458,
+      0.5636797934,
+      0.6448871671,
+      0.9765379341
+    ],
+    "defense_over_current": [
+      8.86894e-05,
+      0.0072296775,
+      0.0060357742,
+      0.011875595
+    ],
+    "floor_over_current": [
+      0.1511514314,
+      0.329287619,
+      0.3880602639,
+      0.6550540742
+    ],
+    "floor_over_prior": [
+      0.1385331004,
+      0.2187831969,
+      0.2287737462,
+      0.3313963762
+    ],
+    "game_over_current": [
+      0.0002429435,
+      0.0186632496,
+      0.0144699365,
+      0.0232785861
+    ],
+    "innovation_over_current": [
+      0.3489924509,
+      0.4406331938,
+      0.4607488284,
+      0.6760535294
+    ],
+    "n": 57,
+    "noise_over_current": [
+      0.0210367046,
+      0.233052548,
+      0.1951502451,
+      0.2790091655
+    ],
+    "offense_over_current": [
+      0.0004540898,
+      0.0924135853,
+      0.0904877749,
+      0.187561508
+    ],
+    "qb_over_current": [
+      0.1294029584,
+      0.1886118368,
+      0.2331074408,
+      0.4873297004
+    ],
+    "tenfold_over_prior": [
+      0.2930945946,
+      0.3495701498,
+      0.4247468536,
+      0.8377683608
+    ],
+    "twice_over_prior": [
+      0.4050116098,
+      0.4615231997,
+      0.5687261032,
+      0.9570749584
+    ]
+  },
+  "first_unit_400_oracle_over_floor": {
+    "n": 57,
+    "ratio": [
+      0.9229072196,
+      0.9489924831,
+      0.945744554,
+      0.9594151991
+    ]
+  },
+  "fixed_context_columns": 19,
+  "games": 666,
+  "median_opportunities": 178.0,
+  "parent_report": "2e6708b65c30b2da606859aa14726228238082d887d05d76ed870606ef7180e6",
+  "plan_sha256": "c3c344da3f999af64240fc69bb085ea49fc7aacfc43d9eefb25ebbf77d0da869",
+  "players": 57,
+  "random_columns": 1172,
+  "ranking_ready": false,
+  "report_bytes": 92833,
+  "report_sha256": "0468e104e971c0c03ed68e3ab54efd8e25846fed309812683ca79d376eb64b0f",
+  "rows": 48776,
+  "scope": "Consumed design only. Conditional Gaussian variance ratios and analytical marginal coverage.",
+  "scripts": {
+    "qb_components.py": "6256d1b216ffdf6988db087ddd8d6aae1414b90b5ba5055c93232370e5270799",
+    "qb_support.py": "20c07e48a1ed5cfc3f9677e8af36e5ed7c3ff0224e518ee33ddf4f89daccbeca",
+    "qb_support_study.py": "8c9544e9362591349124f3174281c18f5b095347ab093045efedca0ce29cb5fa"
+  },
+  "summary_order": [
+    "min",
+    "median",
+    "mean",
+    "max"
+  ],
+  "training_rows_sha256": "b6e47dd0da8a259f94bbfef85273ee9035227b02fe04373687489d83041791db",
+  "verification_by_qb_precision": {
+    "100": {
+      "incidence_check": {
+        "components_all_years": 94,
+        "current_components_including_cold": 32,
+        "max_error_over_prior": 4.348037926728475e-15,
+        "spanning_contrasts": 171
+      },
+      "max_decomposition_error_over_prior": 5.47367211080539e-15,
+      "max_solver_error_over_prior": 1.5206069920612466e-15,
+      "oracle_rank": 214,
+      "projected_rank": 874
+    },
+    "1600": {
+      "incidence_check": {
+        "components_all_years": 94,
+        "current_components_including_cold": 32,
+        "max_error_over_prior": 4.524607994818972e-14,
+        "spanning_contrasts": 171
+      },
+      "max_decomposition_error_over_prior": 3.814968076900692e-15,
+      "max_solver_error_over_prior": 2.0962409944301298e-15,
+      "oracle_rank": 214,
+      "projected_rank": 874
+    },
+    "400": {
+      "incidence_check": {
+        "components_all_years": 94,
+        "current_components_including_cold": 32,
+        "max_error_over_prior": 6.179952383167375e-15,
+        "spanning_contrasts": 171
+      },
+      "max_decomposition_error_over_prior": 3.4604613241386286e-15,
+      "max_solver_error_over_prior": 1.8927711445625356e-15,
+      "oracle_rank": 214,
+      "projected_rank": 874
+    }
+  },
+  "weights_sha256": "e3566b96506ea9d3238338b57fecda7c1cf996925ec77a264828f329a9b2966d"
+}
