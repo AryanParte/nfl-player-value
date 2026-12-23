@@ -1,5 +1,26 @@
 # Project status
 
+## December 23 — QB allocation remains sensitive to assumptions
+
+The [archived study](docs/QB_SUPPORT_RESULTS.md) reproduced exactly.
+Under central fixed variances, unlimited repetitions leave a median
+32.93% of current first-unit variance. All 171 comparisons cross
+disconnected groups. A separate calculation confirmed the idealized
+bound. Fourfold true QB variance reduces median nominal 95% coverage
+to 75.42% for this fixed estimator. This is a stress counterexample,
+not an estimate of the integrated model's football coverage.
+No scoring, interval, cohort, admission or publication change.
+
+[Receipts](docs/audits/gradient-confirmation-v1.jsonl) now cover
+1,280 of 7,168 blinded trials. Verify the prefix and resume at
+batch 20. This branch follows [#62](https://github.com/AryanParte/nfl-player-value/pull/62)
+and [#63](https://github.com/AryanParte/nfl-player-value/pull/63).
+The [December 22 refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/51174565575)
+timed out in replay. Publication was skipped. The independent
+[build timeout repair](https://github.com/AryanParte/nfl-player-value/pull/64)
+passed hosted PR checks. Live recovery remains unverified.
+See the [learning report](docs/learning/2026-12-23.md).
+
 ## December 22 — same-game evidence can hide identity gaps
 
 The [confirmation](docs/GRADIENT_CONFIRMATION_DESIGN.md) has 1,152

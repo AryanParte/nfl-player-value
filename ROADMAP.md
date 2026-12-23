@@ -2,6 +2,22 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 23 — distinguish numerical accuracy from QB allocation
+
+1. Verify the 20 [receipts](docs/audits/gradient-confirmation-v1.jsonl).
+   Resume at batch 20 when resources permit. Keep every case blinded
+   until the final 112-batch audit. Only a pass opens a separately
+   frozen archived transfer, then 192 fits and observational review.
+2. Carry the [fixed-law failure](docs/QB_SUPPORT_RESULTS.md) into the
+   integrated-model review. Before new outcomes, specify how to report
+   allocation sensitivity alongside numerical and calibration error.
+   Retain the league benchmark, signed season totals and current gates.
+   Resolve dated QB stints and disputed defensive identities independently.
+3. Review [#64](https://github.com/AryanParte/nfl-player-value/pull/64)
+   against main outside the research stack. Verify independent replay,
+   Chromium and publication after owner approval. Keep the last valid
+   Explorer and withhold ranks, history and explanations until admission.
+
 ## December 22 — validate actor identity before using lineup evidence
 
 1. Verify the [receipt history](docs/audits/gradient-confirmation-v1.jsonl)
