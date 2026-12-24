@@ -1,5 +1,14 @@
 # Evaluation and release gates
 
+The [finite-model stress](QB_ALLOCATION_RESULTS.md) found that single
+QB/team group shifts could reverse 12 first-unit signs across scenarios,
+at most one in any single scenario. When assessing an integrated model,
+verify the benchmark covariance, zero movement on the original plays,
+joint cost, scale moments, and numerical error of the added sensitivity
+functionals before reporting them. A pass for the original integrals
+does not automatically cover another functional. Preserve all calibration,
+transfer and position requirements. The sensitivity budget is diagnostic.
+
 The [QB uncertainty audit](QB_SUPPORT_RESULTS.md) checks the math of
 a fixed-variance model using consumed covariates. Even exact matched
 coverage misses a large error when the true QB variance differs.

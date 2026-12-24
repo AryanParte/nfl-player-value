@@ -2,6 +2,23 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Sensitivity of cumulative QB comparisons
+
+The [allocation study](QB_ALLOCATION_RESULTS.md) holds fitted plays
+fixed and varies how the prior divides credit between a QB and
+his offense. For a pair, difference the complete benchmark contrasts
+before computing the bound. A common baseline movement affects
+season totals in proportion to opportunities and cancels from a
+pair only at equal volume. Report separately which comparisons
+could reverse under individually chosen assumptions and which
+reverse together under one shared scenario. Do not sort a collection
+of separately optimized extremes into a standings table.
+
+This sensitivity describes the support for an observational allocation.
+Its EP scale measures how far a mean could move under a defined change.
+Keep it separate from interval coverage, numerical error and observed
+season points. Never add an allocation bound to a score or interval.
+
 ## What the archived QB design can separate
 
 The [fixed-design study](QB_SUPPORT_RESULTS.md) shows that even
