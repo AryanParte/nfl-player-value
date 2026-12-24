@@ -1,16 +1,16 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 23.
-The [frozen confirmation](GRADIENT_CONFIRMATION_DESIGN.md) has 1,280
-recorded identities. The [QB study](QB_SUPPORT_RESULTS.md) isolates
-the part of the uncertainty that repeated measurements cannot remove.
+remain separate. No project completion percentage is justified. Updated December 24.
+The [frozen confirmation](GRADIENT_CONFIRMATION_DESIGN.md) has 1,408
+recorded identities. The [allocation study](QB_ALLOCATION_RESULTS.md)
+separates individual worst cases from jointly possible changes.
 All 17 scoring modules remain unavailable.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Blinded confirmation, variance decomposition and independent team-link calculation | Batches 0–19 replayed exactly. Both floor calculations agree on all 171 comparisons at all three precisions. | Confirmation remains blinded. Median fixed-law coverage falls to 75.42% under fourfold QB variance. | Verify the prefix and resume at batch 20. Require the full verdict before transfer, then assess integrated-model allocation sensitivity. |
+| M2: Attribution and uncertainty | Blinded confirmation, joint allocation bounds and 64 local scenarios | Batches 0–21 replayed exactly. All 171 archived means matched. Graph and coefficient calculations agree. | 12 first-unit signs and 450 pair orders are individually sensitive in the finite model. Continuous coverage remains blinded. | Verify the prefix and resume batch 22. Keep numerical transfer, new sensitivity functionals and player calibration distinct. |
 | M3: Participation and qualification | Single-team proofs, conditional bounds and [positive appearance sensitivity](QB_APPEARANCE_RESULTS.md) | Three more archived 2026 QB game appearances, no change to opportunities or the 23/57 proven counts. | All 34 unproven histories still lack exact stints. | Seek dated transitions and independent participation records. Preserve the cohort and all benchmark memberships. |
 | M4: Defense and comparability | Historical information-loss study, Defense Explorer and same-play event checks | 131 training games and 15,803 plays. Half-sack credits reconcile. | Six unresolved sacks and three resolved defensive identity disagreements. Historical design rank dropped from 856 to 193. | Review disputed identities and secure permitted lineup and role evidence before comparing player effects. |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |

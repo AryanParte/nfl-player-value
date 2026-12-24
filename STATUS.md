@@ -1,5 +1,25 @@
 # Project status
 
+## December 24 — same fitted plays can support opposite QB comparisons
+
+The [allocation audit](docs/QB_ALLOCATION_RESULTS.md) reproduced the
+November 7 finite-model archive. Reassigning credit without changing
+fitted plays could reverse 12/57 first-unit signs and 450/1,596 pair
+orders when targeting each separately. Across 64 single-group changes,
+at most one sign and 32 orders flipped in a single scenario. These
+counts describe a sensitivity family on previously examined data.
+All 17 scoring modules remain unavailable.
+
+[Blinded receipts](docs/audits/gradient-confirmation-v1.jsonl) cover
+1,408/7,168 trials. Verify the prefix before batch 22. No interim
+performance, continuous transfer or reserved scoring evaluation was used.
+Review [#62](https://github.com/AryanParte/nfl-player-value/pull/62),
+[#63](https://github.com/AryanParte/nfl-player-value/pull/63) and
+[#65](https://github.com/AryanParte/nfl-player-value/pull/65) before
+this branch. [#64](https://github.com/AryanParte/nfl-player-value/pull/64)
+remains an independent Explorer repair. See the
+[learning report](docs/learning/2026-12-24.md).
+
 ## December 23 — QB allocation remains sensitive to assumptions
 
 The [archived study](docs/QB_SUPPORT_RESULTS.md) reproduced exactly.
