@@ -1,18 +1,16 @@
 """Separate local team/QB allocation changes from common benchmark effects."""
 
-import json
+from pathlib import Path
 import socket
 
 import numpy as np
 from scipy.sparse.csgraph import connected_components
 
-from nfl_value.continuous_cli import load_context
-from nfl_value.ingestion import SnapshotStore, json_bytes, sha256
+from nfl_value.ingestion import json_bytes, sha256
 from nfl_value.powered_reference import forbid_network
 from scripts.qb_allocation import TOL, check, distribution, scale_moments, stress
-from scripts.qb_allocation_study import pinned, reconstruct
-from scripts.qb_components import incidence
-from scripts.qb_support_study import BENCHMARKS, PLAN, contrasts
+from scripts.qb_allocation_study import archive, pinned
+from scripts.qb_support_study import BENCHMARKS
 
 
 def translations(d, matrix, counts, graph):
@@ -105,6 +103,7 @@ def diagnose(mean, bound, offsets, involved):
         "via_both": int((own & peer).sum()),
         "distributed_only": int((possible & ~local).sum()),
         "simultaneous": distribution(flips.sum(axis=0)),
+        "scenario_ties": int(np.sum(abs(mean[:, None] + scenarios) <= TOL)),
     }
 
 
@@ -135,33 +134,18 @@ def run():
         "docs/QB_COMPONENT_STRESS.md",
         "e82ad19f89e573c0903ad703e6bdb6b430bd7f5dc960f6584ac8753f2c9c351b",
     )
-    wrapper = json.loads(
-        pinned(PLAN, "c3c344da3f999af64240fc69bb085ea49fc7aacfc43d9eefb25ebbf77d0da869")
-    )
-    plan = json.loads(
-        pinned(
-            "config/multiseason-v1.json",
-            "2a79a33c04e9f193b8891bf289aca71abd6c79d9ca8fec6999ea347f815edd55",
-        )
-    )
-    ctx = load_context(
-        SnapshotStore("data/raw/source-snapshots"),
-        SnapshotStore("data/derived/offensive-inputs"),
-        SnapshotStore("data/derived/multiseason"),
-        wrapper,
-    )
-    d, matrix, counts = contrasts(ctx)
-    graph = incidence(ctx["rows"], d.names, matrix)
-    fit, cells, _ = reconstruct(ctx, d, matrix, plan)
+    data, provenance = archive()
+    graph = data[3]
     return {
         "study": "qb-local-shift-v1",
         "ranking_ready": False,
         "design_sha256": sha256(design),
-        "parent_report": wrapper["parent_report"],
+        **provenance,
+        "script_sha256": sha256(Path(__file__).read_bytes()),
         "groups": graph.current_components,
         "scenarios": 2 * graph.current_components,
         "summary_order": ["min", "median", "mean", "max"],
-        "benchmarks": evaluate(d, matrix, counts, graph, fit, cells),
+        "benchmarks": evaluate(*data),
     }
 
 

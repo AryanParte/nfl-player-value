@@ -191,6 +191,8 @@ def report(mean, bound, shift):
         "radius_to_zero": distribution(np.abs(mean[movable]) / bound[movable]),
         "finite_radii": int(movable.sum()),
         "unit_boundary": int(np.sum(baseline & (abs(margin) <= TOL))),
+        "shared_plus_ties": int(np.sum(abs(mean + shift) <= TOL)),
+        "shared_minus_ties": int(np.sum(abs(mean - shift) <= TOL)),
         "individual_reversals": int(np.sum(baseline & (margin < -TOL))),
         "shared_plus_reversals": reversals(shift),
         "shared_minus_reversals": reversals(-shift),

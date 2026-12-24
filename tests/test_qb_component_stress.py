@@ -40,6 +40,7 @@ class LocalChanges(unittest.TestCase):
         self.assertEqual(result["via_both"], 1)
         self.assertEqual(result["distributed_only"], 1)
         self.assertEqual(result["baseline_ties"], 1)
+        self.assertEqual(result["scenario_ties"], 3)
         self.assertEqual(result["simultaneous"], [0, 0.5, 0.75, 2])
 
     def test_reject_wrong_order_and_impossible_local_changes(self):

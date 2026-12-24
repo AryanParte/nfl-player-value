@@ -93,11 +93,8 @@ def analyze(prepared, matrix, counts, graph, fit, cells):
     return benchmarks, result.max_play_change
 
 
-def run():
-    design = pinned(
-        "docs/QB_ALLOCATION_DESIGN.md",
-        "739451f79b108acf0674a4fb686e85c2d694b8f435766a534701d0b4a8b84d7e",
-    )
+def archive():
+    """Use one set of pinned inputs and precision settings for both analyses."""
     original = pinned(
         "config/multiseason-v1.json",
         "2a79a33c04e9f193b8891bf289aca71abd6c79d9ca8fec6999ea347f815edd55",
@@ -116,15 +113,32 @@ def run():
     prepared, matrix, counts = contrasts(ctx)
     graph = incidence(ctx["rows"], prepared.names, matrix)
     fit, cells, error = reconstruct(ctx, prepared, matrix, json.loads(original))
-    results, movement = analyze(prepared, matrix, counts, graph, fit, cells)
+    provenance = {
+        "finite_plan_sha256": sha256(original),
+        "parent_report": wrapper["parent_report"],
+        "training_rows_sha256": ctx["models"]["evolving"]["training_rows_sha256"],
+        "games": ctx["parent"]["season"]["games"],
+        "opportunities": int(counts.sum()),
+        "players": len(counts),
+        "cells": len(cells),
+        "max_archived_mean_error_ep": error,
+    }
+    return (prepared, matrix, counts, graph, fit, cells), provenance
+
+
+def run():
+    design = pinned(
+        "docs/QB_ALLOCATION_DESIGN.md",
+        "739451f79b108acf0674a4fb686e85c2d694b8f435766a534701d0b4a8b84d7e",
+    )
+    data, provenance = archive()
+    results, movement = analyze(*data)
     return {
         "study": "qb-allocation-sensitivity-v1",
         "scope": "Consumed finite-grid QB design through November 7. No continuous-model transfer or admission.",
         "ranking_ready": False,
         "design_sha256": sha256(design),
-        "finite_plan_sha256": sha256(original),
-        "parent_report": wrapper["parent_report"],
-        "training_rows_sha256": ctx["models"]["evolving"]["training_rows_sha256"],
+        **provenance,
         "scripts": {
             name: sha256(Path("scripts", name).read_bytes())
             for name in (
@@ -135,12 +149,7 @@ def run():
             )
         },
         "environment": {"numpy": np.__version__, "scipy": scipy.__version__},
-        "cells": len(cells),
-        "max_archived_mean_error_ep": error,
         "max_anchor_play_change_per_sigma": movement,
-        "games": ctx["parent"]["season"]["games"],
-        "opportunities": int(counts.sum()),
-        "players": len(counts),
         "summary_order": ["min", "median", "mean", "max"],
         "benchmarks": results,
     }
