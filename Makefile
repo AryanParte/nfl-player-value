@@ -111,7 +111,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/lineup_roster_check.py tests/test_lineup_roster_check.py \
  scripts/qb_components.py scripts/qb_support.py scripts/qb_support_study.py tests/test_qb_support.py \
  scripts/qb_allocation.py scripts/qb_allocation_study.py tests/test_qb_allocation.py \
- scripts/qb_component_stress.py tests/test_qb_component_stress.py
+ scripts/qb_component_stress.py tests/test_qb_component_stress.py \
+ scripts/continuous_allocation.py scripts/continuous_allocation_check.py tests/test_continuous_allocation.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
