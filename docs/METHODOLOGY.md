@@ -19,6 +19,16 @@ Its EP scale measures how far a mean could move under a defined change.
 Keep it separate from interval coverage, numerical error and observed
 season points. Never add an allocation bound to a score or interval.
 
+In the [continuous calculation](QB_CONTINUOUS_CHECK_RESULTS.md),
+a unit conditional joint cost permits a shift D = σ sqrt(h K⁻¹ hᵀ)
+in the direction of one complete, workload-weighted contrast h.
+Integrate E[D] for the largest mean movement and E[D²] for the
+allocation contribution to variance. A setting with a large D has
+disproportionate influence on the latter. Using its square root to
+test sign reversals can reverse the scientific conclusion. Retain
+the variance from first-unit members with no observed plays and
+their links to earlier seasons. Keep qualification out of h.
+
 ## What the archived QB design can separate
 
 The [fixed-design study](QB_SUPPORT_RESULTS.md) shows that even
