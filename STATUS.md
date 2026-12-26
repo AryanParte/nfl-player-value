@@ -1,5 +1,26 @@
 # Project status
 
+## December 22 — same-game evidence can hide identity gaps
+
+The [confirmation](docs/GRADIENT_CONFIRMATION_DESIGN.md) has 1,152
+of 7,168 recorded trial identities after batches 10–17 reproduced
+exactly. Verify [receipts](docs/audits/gradient-confirmation-v1.jsonl)
+and resume with batch 18. No interim coverage review or transfer.
+No module is admitted.
+
+The [appearance audit](docs/QB_APPEARANCE_RESULTS.md) found three more
+QB game appearances in the November 7 archive. None resolved the
+denominator for another QB. Keep the 23 existing proofs and 34
+unproven cases separate. All 47 historical QB actor disagreements
+came from one player-game. Historical defensive credits also disagreed
+with some lineups. Weekly listings can guide review but cannot establish
+the right identity. No automatic correction, new game, rank or eligibility
+change entered the scoring pipeline.
+
+This work builds on [PR #62](https://github.com/AryanParte/nfl-player-value/pull/62)
+for the frozen workload bounds and first ten receipts. Review that
+prerequisite first. See the [December 22 report](docs/learning/2026-12-22.md).
+
 ## December 21 — QB evidence needs narrowed, scoring remains gated
 
 The [frozen confirmation](docs/GRADIENT_CONFIRMATION_DESIGN.md) has

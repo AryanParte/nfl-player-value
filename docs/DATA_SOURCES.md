@@ -1,5 +1,12 @@
 # Data sources and provenance
 
+The [December 22 QB and defense audit](QB_APPEARANCE_RESULTS.md)
+reuses the November 7 archive, retrospective weekly rosters and the
+October defensive training split. The [receipt](audits/2026-12-22-qb-appearances.json)
+retains input references and replay digests. Historical lineup
+comparisons use FTN Data via nflverse under CC BY-SA 4.0. Joined
+objects remain local. No new feed or public export was added.
+
 November 17 [participation-release metadata audit](audits/2026-11-17-defense-availability.json):
 the public `pbp_participation` release still lists no 2026 asset. This check
 retrieved metadata only; no reserved game outcomes were downloaded. It does not

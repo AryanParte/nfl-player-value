@@ -2,6 +2,22 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 22 — validate actor identity before using lineup evidence
+
+1. Verify the [receipt history](docs/audits/gradient-confirmation-v1.jsonl)
+   and resume at batch 18. Keep the original sample, gates and
+   blinding through all 112 batches. A pass only permits a separately
+   frozen archived transfer. Keep the 192-fit calibration and
+   observational review ahead of admission.
+2. Keep the [appearance findings](docs/QB_APPEARANCE_RESULTS.md)
+   separate from signed contributions and benchmark selection. Resolve
+   team stints with dated evidence. Seek independent support for
+   conflicting identities before relying on lineup checks. Any proposed
+   roster screen requires a separate evaluation on uninspected games.
+3. Preserve Explorer event labels and independent refresh. Require
+   defensive role and lineup evidence before comparability testing,
+   and admitted estimates before publishing explanations and history.
+
 ## December 21 — confirm numerical coverage and establish QB stints
 
 1. Verify the [10 receipts](docs/audits/gradient-confirmation-v1.jsonl)
