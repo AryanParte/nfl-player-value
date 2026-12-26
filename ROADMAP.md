@@ -2,6 +2,22 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 26 — distinguish reconstructed and known pregame roles
+
+1. Verify the 32 [receipts](docs/audits/gradient-confirmation-v1.jsonl)
+   and local evidence before batch 32. Continue the 112-batch commitment
+   without inspecting interim results. Only a passing verdict permits
+   a separately frozen transfer. Include numerical checks on new
+   integrals, then the 192-fit calibration and attribution review.
+2. Keep the [chart reconstruction](docs/QB_CHART_TIMING_RESULTS.md)
+   explicitly retrospective. Identify prospective pregame chart receipts
+   and dated stint evidence. Test completeness and identity before
+   using either in qualification or a historical availability claim.
+   Preserve the three benchmark populations and original cutoff.
+3. Resolve defensive role and event conflicts before estimating defender
+   value. Check independent Explorer refresh after the owner merged #64.
+   Preserve coverage checks and the last valid site.
+
 ## December 25 — verify sensitivity under continuous uncertainty
 
 1. Authenticate [batches 0–29](docs/audits/gradient-confirmation-v1.jsonl)
