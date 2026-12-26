@@ -1,0 +1,170 @@
+{
+  "allocation_sha256": "f0624d842922ef595e47382f9dc48d49a94eddfbf7ed450073d8744c9eceac97",
+  "attribution": "nflverse sources, upstream credits and terms in 2026-11-08-multiseason.json",
+  "cells": 625,
+  "code_revision": "e87cc1d5114dc0d9c883072e1bcc0673aeca6da3",
+  "decision": "Sensitivity counterexample on consumed finite-grid evidence. No admission or transfer.",
+  "design_sha256": "739451f79b108acf0674a4fb686e85c2d694b8f435766a534701d0b4a8b84d7e",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "finite_plan_sha256": "2a79a33c04e9f193b8891bf289aca71abd6c79d9ca8fec6999ea347f815edd55",
+  "first_unit": {
+    "pairs": {
+      "baseline_ties": 0,
+      "bound_ep": [
+        0.0629397066284083,
+        8.463330876376045,
+        7.483377888822292,
+        14.822937908127207
+      ],
+      "finite_radii": 1596,
+      "individual_reversals": 450,
+      "invariant": 0,
+      "radius_to_zero": [
+        0.001892280192588191,
+        1.8989074059242124,
+        2.15606754989387,
+        44.45963226284262
+      ],
+      "shared_minus_reversals": 4,
+      "shared_minus_ties": 0,
+      "shared_plus_reversals": 15,
+      "shared_plus_ties": 0,
+      "targets": 1596,
+      "unit_boundary": 0
+    },
+    "same_component_equal_volume": 0,
+    "same_component_pairs": {
+      "baseline_ties": 0,
+      "bound_ep": [
+        0.2892883462651015,
+        3.4515982299214047,
+        4.0226204400936805,
+        9.019962847594483
+      ],
+      "finite_radii": 33,
+      "individual_reversals": 6,
+      "invariant": 0,
+      "radius_to_zero": [
+        0.22162189283057412,
+        3.237207771524285,
+        5.155742219683438,
+        44.45963226284262
+      ],
+      "shared_minus_reversals": 0,
+      "shared_minus_ties": 0,
+      "shared_plus_reversals": 0,
+      "shared_plus_ties": 0,
+      "targets": 33,
+      "unit_boundary": 0
+    },
+    "signed": {
+      "baseline_ties": 0,
+      "bound_ep": [
+        0.02608077588519636,
+        4.668458883450146,
+        4.616733757261468,
+        10.320432367550776
+      ],
+      "finite_radii": 57,
+      "individual_reversals": 12,
+      "invariant": 0,
+      "radius_to_zero": [
+        0.06699870471541197,
+        1.9387840267155227,
+        2.2580717647336592,
+        7.782138082044106
+      ],
+      "shared_minus_reversals": 0,
+      "shared_minus_ties": 0,
+      "shared_plus_reversals": 0,
+      "shared_plus_ties": 0,
+      "targets": 57,
+      "unit_boundary": 0
+    },
+    "variance_shares": {
+      "allocation": [
+        0.06679878704169889,
+        0.15042849444673395,
+        0.17107142341679318,
+        0.29550963782808787
+      ],
+      "between_settings": [
+        0.00023697390232916792,
+        0.003226281432913251,
+        0.007938918854130088,
+        0.05558165186546651
+      ],
+      "other_conditional": [
+        0.692794504657726,
+        0.8425193612498486,
+        0.8209896577290767,
+        0.9311318659694914
+      ]
+    }
+  },
+  "first_unit_local": {
+    "pairs": {
+      "any_local": 391,
+      "baseline_ties": 0,
+      "distributed_only": 59,
+      "scenario_ties": 0,
+      "simultaneous": [
+        2.0,
+        8.5,
+        11.21875,
+        32.0
+      ],
+      "targeted": 450,
+      "targets": 1596,
+      "via_both": 7,
+      "via_other_group": 7,
+      "via_own_group": 391
+    },
+    "signed": {
+      "any_local": 12,
+      "baseline_ties": 0,
+      "distributed_only": 0,
+      "scenario_ties": 0,
+      "simultaneous": [
+        0.0,
+        0.0,
+        0.1875,
+        1.0
+      ],
+      "targeted": 12,
+      "targets": 57,
+      "via_both": 0,
+      "via_other_group": 0,
+      "via_own_group": 12
+    }
+  },
+  "games": 122,
+  "local_design_sha256": "e82ad19f89e573c0903ad703e6bdb6b430bd7f5dc960f6584ac8753f2c9c351b",
+  "local_scenarios": 64,
+  "local_script_sha256": "8b679141cec403974df623942f6ade8e4dc8270f7e8ff15a28ea03fae6e9da84",
+  "local_sha256": "f12e675f4b54460f61878405148e9179615691f6a141cc96d7541c75a2b96356",
+  "max_anchor_play_change_per_sigma": 1.193587329667567e-14,
+  "max_archived_mean_error_ep": 0.0,
+  "opportunities": 8996,
+  "parent_report": "2e6708b65c30b2da606859aa14726228238082d887d05d76ed870606ef7180e6",
+  "players": 57,
+  "ranking_ready": false,
+  "scope": "Consumed finite-grid QB design through November 7. No continuous-model transfer or admission.",
+  "scripts": {
+    "qb_allocation.py": "4e2fa1d79c38855c6a07c6d6ca2bfefb06860c8209e590f4c91b504100a7cfd1",
+    "qb_allocation_study.py": "d4ae065b61a2fb92667c6729270a85d5f25c0adc3dd430ebbf8d0ca6eec80ee2",
+    "qb_components.py": "6256d1b216ffdf6988db087ddd8d6aae1414b90b5ba5055c93232370e5270799",
+    "qb_support_study.py": "8c9544e9362591349124f3174281c18f5b095347ab093045efedca0ce29cb5fa"
+  },
+  "study": "qb-allocation-sensitivity-v1",
+  "summary_order": [
+    "min",
+    "median",
+    "mean",
+    "max"
+  ],
+  "training_rows_sha256": "b6e47dd0da8a259f94bbfef85273ee9035227b02fe04373687489d83041791db"
+}
