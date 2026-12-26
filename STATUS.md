@@ -1,5 +1,22 @@
 # Project status
 
+## December 25 — verified QB sensitivity calculations on controls
+
+The [continuous check](docs/QB_CONTINUOUS_CHECK_RESULTS.md) separates
+the maximum movement in a mean from the variance of the credit split.
+In a synthetic season the first-unit A minus C gap was 0.456 EP. Its
+largest movement was 0.349 EP. Substituting 0.548 EP from the variance
+would incorrectly suggest a reversal. Both control reports replayed
+exactly. All 17 modules remain unavailable. No NFL transfer or score
+release took place.
+
+[Blinded receipts](docs/audits/gradient-confirmation-v1.jsonl) now cover
+1,920/7,168 trials. Verify batches 0–29 before resuming at 30.
+This branch builds on [#66](https://github.com/AryanParte/nfl-player-value/pull/66) for the
+component geometry and earlier receipts. [#64](https://github.com/AryanParte/nfl-player-value/pull/64)
+remains an independent Explorer repair after the December 22 timeout.
+See the [learning report](docs/learning/2026-12-25.md).
+
 ## December 24 — same fitted plays can support opposite QB comparisons
 
 The [allocation audit](docs/QB_ALLOCATION_RESULTS.md) reproduced the

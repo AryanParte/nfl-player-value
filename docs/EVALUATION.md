@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+The [continuous allocation checks](QB_CONTINUOUS_CHECK_RESULTS.md)
+compare two prior calculations on archived inputs and two posterior
+calculations on a fictional season. Preserve the A minus C counterexample
+as a regression test. Check each moment with its own reference, including
+shared benchmark terms, before interpreting it. The blinded numerical
+confirmation tests the original functionals. Neither its eventual
+verdict nor these controls certify the new integrals for a real NFL
+posterior. Require a separate error check at transfer, plus the
+existing player calibration and admission evidence.
+
 The [finite-model stress](QB_ALLOCATION_RESULTS.md) found that single
 QB/team group shifts could reverse 12 first-unit signs across scenarios,
 at most one in any single scenario. When assessing an integrated model,

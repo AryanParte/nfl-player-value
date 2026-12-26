@@ -1,0 +1,230 @@
+{
+  "attribution": "nflverse sources, upstream credits and terms in 2026-11-08-multiseason.json",
+  "central_first_unit_synthetic": {
+    "pairs": {
+      "allocation_variance_ep2": [
+        0.199503916100157,
+        0.3000890449402483,
+        0.4051692589207487
+      ],
+      "bound_ep": [
+        0.2792007571342327,
+        0.348547750305629,
+        0.3944110385242339
+      ],
+      "correct": {
+        "below": 2,
+        "ties": 0
+      },
+      "mean_ep": [
+        0.10874743034886021,
+        0.45575879519520324,
+        0.3470113648463429
+      ],
+      "rms_control": {
+        "below": 3,
+        "ties": 0
+      }
+    },
+    "signed": {
+      "allocation_variance_ep2": [
+        0.08359921039225712,
+        0.13938801060928055,
+        0.24780090774983207
+      ],
+      "bound_ep": [
+        0.18802585191805737,
+        0.24219235942768,
+        0.32292314590357357
+      ],
+      "correct": {
+        "below": 3,
+        "ties": 0
+      },
+      "mean_ep": [
+        0.17282003765571716,
+        0.06407260730685693,
+        -0.28293875753948605
+      ],
+      "rms_control": {
+        "below": 3,
+        "ties": 0
+      }
+    }
+  },
+  "code_revision": "561f2ec99ad269731453cc583bfdbe669d401709",
+  "design_sha256": "c2e4e33cf4dab755a0e15c5cd0981e6e79650a20045df33cf6eba3ff8b3b6479",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "max_grid_relative_error": 4.3205371291906e-15,
+  "max_scaled_dense_error": 3.774758283725532e-15,
+  "normalized_tail_bound": 7.638059214207761e-33,
+  "parent_report": "2e6708b65c30b2da606859aa14726228238082d887d05d76ed870606ef7180e6",
+  "prior_sha256": "f0b42021154ece613c2d973da44beaeef82353457783234c1199b40c7c05b38b",
+  "ranking_ready": false,
+  "results": [
+    {
+      "benchmarks": {
+        "equal_player": {
+          "pairs": {
+            "median_prior_ratio": 2.024350693905193,
+            "synthetic_below_bound": 2,
+            "synthetic_below_rms": 3
+          },
+          "signed": {
+            "median_prior_ratio": 2.02514790358932,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 3
+          }
+        },
+        "first_unit": {
+          "pairs": {
+            "median_prior_ratio": 2.0243312475517525,
+            "synthetic_below_bound": 2,
+            "synthetic_below_rms": 3
+          },
+          "signed": {
+            "median_prior_ratio": 2.025041408524013,
+            "synthetic_below_bound": 3,
+            "synthetic_below_rms": 3
+          }
+        },
+        "opportunity_weighted": {
+          "pairs": {
+            "median_prior_ratio": 2.024332066906034,
+            "synthetic_below_bound": 2,
+            "synthetic_below_rms": 3
+          },
+          "signed": {
+            "median_prior_ratio": 2.0250620564771338,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 3
+          }
+        }
+      },
+      "max_reference_error": 5.551115123125783e-16,
+      "max_resolution_error": 1.7208456881689926e-15,
+      "max_sign_error": 0.0,
+      "prior_errors": {
+        "direct": 4.161270333090628e-16,
+        "direct_relative": 2.4234973298038964e-15,
+        "resolution": 1.0831331549385479e-14
+      },
+      "shift": 0.0
+    },
+    {
+      "benchmarks": {
+        "equal_player": {
+          "pairs": {
+            "median_prior_ratio": 2.036380564736607,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 2
+          },
+          "signed": {
+            "median_prior_ratio": 2.034517235471208,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 2
+          }
+        },
+        "first_unit": {
+          "pairs": {
+            "median_prior_ratio": 2.0365970934108972,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 2
+          },
+          "signed": {
+            "median_prior_ratio": 2.0346591630163804,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 3
+          }
+        },
+        "opportunity_weighted": {
+          "pairs": {
+            "median_prior_ratio": 2.0365874076385673,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 2
+          },
+          "signed": {
+            "median_prior_ratio": 2.0346614773767144,
+            "synthetic_below_bound": 1,
+            "synthetic_below_rms": 3
+          }
+        }
+      },
+      "max_reference_error": 6.661338147750939e-16,
+      "max_resolution_error": 1.9984014443252818e-15,
+      "max_sign_error": 0.0,
+      "prior_errors": {
+        "direct": 2.838420859200591e-16,
+        "direct_relative": 2.60351436909515e-15,
+        "resolution": 1.8087004201426824e-14
+      },
+      "shift": -1.3862943611198906
+    },
+    {
+      "benchmarks": {
+        "equal_player": {
+          "pairs": {
+            "median_prior_ratio": 2.042730872178765,
+            "synthetic_below_bound": 2,
+            "synthetic_below_rms": 3
+          },
+          "signed": {
+            "median_prior_ratio": 2.0451014847308486,
+            "synthetic_below_bound": 3,
+            "synthetic_below_rms": 3
+          }
+        },
+        "first_unit": {
+          "pairs": {
+            "median_prior_ratio": 2.0424034803564255,
+            "synthetic_below_bound": 3,
+            "synthetic_below_rms": 3
+          },
+          "signed": {
+            "median_prior_ratio": 2.0444330534114616,
+            "synthetic_below_bound": 3,
+            "synthetic_below_rms": 3
+          }
+        },
+        "opportunity_weighted": {
+          "pairs": {
+            "median_prior_ratio": 2.042418341595918,
+            "synthetic_below_bound": 2,
+            "synthetic_below_rms": 3
+          },
+          "signed": {
+            "median_prior_ratio": 2.0445054769330335,
+            "synthetic_below_bound": 3,
+            "synthetic_below_rms": 3
+          }
+        }
+      },
+      "max_reference_error": 1.6653345369377348e-16,
+      "max_resolution_error": 7.216449660063518e-16,
+      "max_sign_error": 0.0,
+      "prior_errors": {
+        "direct": 5.151517616899802e-16,
+        "direct_relative": 2.7339452185751688e-15,
+        "resolution": 3.276981864339317e-14
+      },
+      "shift": 1.3862943611198906
+    }
+  ],
+  "scope": "Numerical controls only. Prior on archived geometry and separate synthetic posterior. No real player estimates or transfer.",
+  "scripts": {
+    "continuous_allocation.py": "768097c525dbe0b427e0eff65004fedef530945afce1b1eed4b3fb7414f50717",
+    "continuous_allocation_check.py": "52b2ef5873cbde8d2ebdc8fcf3b7a466537a1ba9896bf6ac6b4f5cf4f4d32e90",
+    "qb_allocation.py": "4e2fa1d79c38855c6a07c6d6ca2bfefb06860c8209e590f4c91b504100a7cfd1",
+    "qb_allocation_study.py": "d4ae065b61a2fb92667c6729270a85d5f25c0adc3dd430ebbf8d0ca6eec80ee2",
+    "qb_components.py": "6256d1b216ffdf6988db087ddd8d6aae1414b90b5ba5055c93232370e5270799",
+    "qb_support_study.py": "8c9544e9362591349124f3174281c18f5b095347ab093045efedca0ce29cb5fa"
+  },
+  "synthetic_design_sha256": "b688e1d6889fe68953398219d948bdae88291b799a07b51802e8ebe6fbd4b842",
+  "synthetic_script_sha256": "cb24e992f9f94528672918b50483b758ea95c49d0443cc6fea45abb13d8d2c29",
+  "synthetic_sha256": "1fc65976d09b13d6ada58fe916071e4c9575e2a63f678b1a3604431cb4f596b4",
+  "targets": 4959,
+  "training_rows_sha256": "b6e47dd0da8a259f94bbfef85273ee9035227b02fe04373687489d83041791db"
+}
