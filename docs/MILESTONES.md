@@ -1,20 +1,20 @@
 # Product milestone backlog
 
 The November 7 target was missed. Implementation, scientific evidence and blockers
-remain separate. No project completion percentage is justified. Updated December 22.
-The [frozen confirmation](GRADIENT_CONFIRMATION_DESIGN.md) has 1,152
-recorded identities. The [appearance study](QB_APPEARANCE_RESULTS.md)
-found discrepancies concentrated within games. All 17 scoring modules
-remain unavailable.
+remain separate. No project completion percentage is justified. Updated December 23.
+The [frozen confirmation](GRADIENT_CONFIRMATION_DESIGN.md) has 1,280
+recorded identities. The [QB study](QB_SUPPORT_RESULTS.md) isolates
+the part of the uncertainty that repeated measurements cannot remove.
+All 17 scoring modules remain unavailable.
 
 | Milestone | Implemented | Passing evidence | Blocked / unfinished | Next concrete action |
 | --- | --- | --- | --- | --- |
 | M1: Scoring and benchmarks | Continuous QB model, signed ledger, first-unit and both sensitivities | Original model/prediction hashes verified unchanged; archived 57 QBs / 122 games / 8,996 dropbacks through November 7 | All 17 modules unadmitted; no current ranking | Verify numerical coverage and archived transfer, then test player calibration and observational admission |
-| M2: Attribution and uncertainty | Four-fit estimator, eight-case confirmation and historical actor audit | Batches 0–17 replayed exactly. All 47 QB identity discrepancies in the selected training sample were in one player-game. | Coverage remains blinded. The roster check is descriptive and cannot assign a correct identity. | Verify the prefix and resume at batch 18. At 112 batches reconstruct the verdict before any transfer. |
+| M2: Attribution and uncertainty | Blinded confirmation, variance decomposition and independent team-link calculation | Batches 0–19 replayed exactly. Both floor calculations agree on all 171 comparisons at all three precisions. | Confirmation remains blinded. Median fixed-law coverage falls to 75.42% under fourfold QB variance. | Verify the prefix and resume at batch 20. Require the full verdict before transfer, then assess integrated-model allocation sensitivity. |
 | M3: Participation and qualification | Single-team proofs, conditional bounds and [positive appearance sensitivity](QB_APPEARANCE_RESULTS.md) | Three more archived 2026 QB game appearances, no change to opportunities or the 23/57 proven counts. | All 34 unproven histories still lack exact stints. | Seek dated transitions and independent participation records. Preserve the cohort and all benchmark memberships. |
 | M4: Defense and comparability | Historical information-loss study, Defense Explorer and same-play event checks | 131 training games and 15,803 plays. Half-sack credits reconcile. | Six unresolved sacks and three resolved defensive identity disagreements. Historical design rank dropped from 856 to 193. | Review disputed identities and secure permitted lineup and role evidence before comparing player effects. |
 | M5: Leaderboard, explanations and history | Live React/TypeScript Explorer, availability, detail/provenance views | Nov 30 live inspection passes; Dec 5 separate local refresh: Week 13, 180 games / 621 players; pointers preserved | All 17 modules explicitly unavailable; no admitted leaderboard or ranked history; local refresh is not hosted deployment | Consume only validated module estimates, scope, uncertainty and all benchmark comparisons |
-| M6: Deployment and independent refresh | Live Explorer, immutable retention and owner-merged publisher timeout repair | Dec 18 [scheduled refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/50382611979) passed both build and publish on main | Validated ranked publication remains unfinished; Explorer deployment is not scoring admission | Maintain independent refresh and last-valid-site safeguards; publish rankings only after model/position gates pass |
+| M6: Deployment and independent refresh | Live Explorer, immutable retention and owner-merged publisher timeout repair | Dec 18 [scheduled refresh](https://github.com/AryanParte/nfl-player-value/actions/runs/50382611979) passed both build and publish on main | Dec 22 build timed out during replay. Publication skipped. Rankings remain gated. | Review [#64](https://github.com/AryanParte/nfl-player-value/pull/64) separately and verify the next main refresh through activation. |
 
 M1/M2 remain critical; optional infrastructure is paused. Defense is mandatory
 and the intermediate QB module does not replace cross-position goals. See

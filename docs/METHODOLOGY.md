@@ -2,6 +2,18 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## What the archived QB design can separate
+
+The [fixed-design study](QB_SUPPORT_RESULTS.md) shows that even
+arbitrarily precise play outcomes leave uncertainty about how to
+divide value between QB and offense. The [team links](QB_COMPONENT_CHECK.md)
+give an independent calculation of the part that remains when other
+offsets are known. Each comparison crosses groups without enough
+observed lineup changes to fix the common shifts. The hierarchy
+allocates them through assumptions. Report that dependence separately
+from play noise and numerical error. These conditional variance ratios
+cannot be used as contribution weights or player intervals.
+
 ## Estimand and units
 
 For player `i` and completed games through cutoff `W`, estimate:

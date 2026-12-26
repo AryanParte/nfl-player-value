@@ -1,5 +1,13 @@
 # Evaluation and release gates
 
+The [QB uncertainty audit](QB_SUPPORT_RESULTS.md) checks the math of
+a fixed-variance model using consumed covariates. Even exact matched
+coverage misses a large error when the true QB variance differs.
+Report separate evidence for numerical accuracy, sensitivity to
+allocation assumptions, player calibration and prospective prediction.
+Retain all required gates. Shared benchmark errors are correlated.
+Never count the three comparisons per player as independent validation.
+
 The [exact-play audit](QB_APPEARANCE_RESULTS.md) found clustered
 identity disagreements in the historical training split. Report
 both player-plays and distinct affected player-games. Preserve
