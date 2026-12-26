@@ -1,5 +1,23 @@
 # Project status
 
+## December 21 — QB evidence needs narrowed, scoring remains gated
+
+The [frozen confirmation](docs/GRADIENT_CONFIRMATION_DESIGN.md) has
+640 of 7,168 trial identities after batches 2–9 reproduced exactly.
+[Receipts](docs/audits/gradient-confirmation-v1.jsonl) and local evidence
+agree. Resume with batch 10 after prefix and resource checks. Interim
+performance stays blinded. No archived transfer, 192-fit player
+calibration or module admission followed. All 17 scoring modules remain unavailable.
+
+The [archived workload study](docs/QB_WORKLOAD_RESULTS.md) retained
+the 57 QBs and 23 verified game denominators from November 7. Among
+the other 34, the default rule remains out of reach for 15 under
+the study assumptions. An exact team-game count would settle the
+workload question for three. Sixteen could still need specific evidence
+about appearances or plays. No eligibility, benchmark or ledger changes.
+The deployed Defense Explorer remains separate from a ranked product.
+See the [milestone backlog](docs/MILESTONES.md).
+
 ## December 20 — two batches verified, uncertainty still unresolved
 
 The [second batch](docs/audits/gradient-confirmation-v1.jsonl) reproduced

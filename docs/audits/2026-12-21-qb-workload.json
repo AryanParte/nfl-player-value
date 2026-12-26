@@ -1,0 +1,1037 @@
+{
+  "code": {
+    "qb_bounds_study.py": "c0d064c092bd9acab2eed6136e971ed07678cd713cb898ecab96c93fc3105ab2",
+    "qb_game_counts.py": "4af4c4b8f00c74a1bd6a442c0d0ee22e691cd39592f7bea93418900bbdfe3c0e",
+    "qb_workload.py": "0864ae2615ef323759fe004786bdde0334f07e9de37f6723490431a935255c59"
+  },
+  "design": "59027bf51b9ec0eeeb1f7f34168c35b651d8c55c6d70cb8a22ec07e40640d272",
+  "evidence_cutoff": "2026-11-08T02:47:32.067979+00:00",
+  "followup_design": "82f74ca1a3abc1707f8df97a49988ae06a8ea0dbe5c0b5c9ab5e47326bf9cec0",
+  "full_sha256": "18ab74869116a6ce94e4110b783689163615c155cc72b91107c95fae099d7f38",
+  "ledger_changed": false,
+  "parent": "f53411d6685ddc9eced484db196fca69dc4aef2f0524273c736f933ec3eb254c",
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "scope": "retrospective_qb_workload_bounds_v1",
+  "sources": {
+    "current": {
+      "game_cohort_cutoff": "2026-11-08T01:41:17.891273+00:00",
+      "offensive": "7deaba0748cafefb7f74aab5e64f72758f1623287e958e4e2d00a764a6bba608",
+      "roster_integrity_policy": "upstream-sha256-source-receipt-v1",
+      "roster_retrieval": {
+        "data": "2026-11-08T02:43:38.393326+00:00",
+        "license": "2026-11-08T02:43:38.669743+00:00",
+        "metadata": "2026-11-08T02:43:38.053864+00:00"
+      },
+      "source_attribution": {
+        "pbp": {
+          "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+          "license_id": "CC-BY-4.0",
+          "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+        },
+        "schedules": {
+          "attribution": "Lee Sharpe (nfldata) via nflverse",
+          "license_id": "CC-BY-4.0",
+          "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+        },
+        "weekly_rosters": {
+          "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+          "license_id": "CC-BY-4.0",
+          "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+        }
+      },
+      "source_receipts": {
+        "pbp": "d44259bc0a7eb99c4a25f8f8585fafca3159292a9330d7ae95733ce569488510",
+        "schedules": "efb6387ff638d527066b0104964b39d754c16419ef812d34aeb215c10b043db5"
+      },
+      "weekly_rosters": "3b4dd39a5fb8d1e9b8b7fd8d33b3e961e3100fa69d6ab0a9d0db93fc3ae6b238"
+    },
+    "historical": {
+      "game_cohort_cutoff": "2026-11-08T02:47:26.367479+00:00",
+      "offensive": "ec01a8b923a756585025fbe3f7080eeb61c7a42dd6377e40781bae58afb9201d",
+      "roster_integrity_policy": "retrospective-2024-weekly-roster-local-hash-v1",
+      "roster_retrieval": {
+        "after": "2026-11-08T02:43:36.729160+00:00",
+        "before": "2026-11-08T02:43:36.136466+00:00",
+        "data": "2026-11-08T02:43:36.533455+00:00",
+        "license": "2026-11-08T02:43:37.349842+00:00"
+      },
+      "source_attribution": {
+        "pbp": {
+          "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+          "license_id": "CC-BY-4.0",
+          "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+        },
+        "schedules": {
+          "attribution": "Lee Sharpe (nfldata) via nflverse",
+          "license_id": "CC-BY-4.0",
+          "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+        },
+        "weekly_rosters": {
+          "attribution": "nflverse contributors; source-specific upstream credits retained with source metadata",
+          "license_id": "CC-BY-4.0",
+          "license_url": "https://raw.githubusercontent.com/nflverse/nflverse-data/main/LICENSE.md"
+        }
+      },
+      "source_receipts": {
+        "pbp": "114f88bc9bf7c5990eb2fb1b885a2bbf230b54f66adbe0e509381379dc07b97d",
+        "schedules": "19dfe7aefa63c1b36628fa61b663cf896f930178c04da3b4c92d07e4ce84c492"
+      },
+      "weekly_rosters": "d284c552293c1bc76a89d5ad69b3f7c828026f469f04cae6c481dea461d4f426"
+    }
+  },
+  "windows": {
+    "2024-12": {
+      "ambiguous": 76,
+      "dropbacks": 13119,
+      "games": 179,
+      "groups": {
+        "proven": {
+          "players": 18,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "may_need_game_evidence": 18
+              },
+              "1.0": {
+                "may_need_game_evidence": 18
+              },
+              "1.25": {
+                "may_need_game_evidence": 18
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 18
+              },
+              "1.0": {
+                "already_bounded": 18
+              },
+              "1.25": {
+                "already_bounded": 18
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 18
+              },
+              "1.0": {
+                "unresolved": 18
+              },
+              "1.25": {
+                "unresolved": 18
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 18
+              },
+              "1.0": {
+                "clears": 18
+              },
+              "1.25": {
+                "clears": 18
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 46,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 16,
+                "may_need_game_evidence": 30
+              },
+              "1.0": {
+                "already_bounded": 20,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 23
+              },
+              "1.25": {
+                "already_bounded": 21,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 22
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 39,
+                "game_count_decides": 2,
+                "may_need_game_evidence": 5
+              },
+              "1.0": {
+                "already_bounded": 40,
+                "game_count_decides": 6
+              },
+              "1.25": {
+                "already_bounded": 36,
+                "game_count_decides": 8,
+                "may_need_game_evidence": 2
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 16,
+                "unresolved": 30
+              },
+              "1.0": {
+                "short": 20,
+                "unresolved": 26
+              },
+              "1.25": {
+                "short": 21,
+                "unresolved": 25
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 22,
+                "short": 17,
+                "unresolved": 7
+              },
+              "1.0": {
+                "clears": 20,
+                "short": 20,
+                "unresolved": 6
+              },
+              "1.25": {
+                "clears": 15,
+                "short": 21,
+                "unresolved": 10
+              }
+            }
+          }
+        }
+      },
+      "players": 64,
+      "proven": 18,
+      "rows_sha256": "497f5c509fb7dd6707f464a0947b93049979436ff653161c5ee467c2e9ad4111",
+      "season": 2024,
+      "team_games": 358,
+      "through_week": 12
+    },
+    "2024-18": {
+      "ambiguous": 111,
+      "dropbacks": 20072,
+      "games": 272,
+      "groups": {
+        "proven": {
+          "players": 13,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "may_need_game_evidence": 13
+              },
+              "1.0": {
+                "may_need_game_evidence": 13
+              },
+              "1.25": {
+                "may_need_game_evidence": 13
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 13
+              },
+              "1.0": {
+                "already_bounded": 13
+              },
+              "1.25": {
+                "already_bounded": 13
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 13
+              },
+              "1.0": {
+                "unresolved": 13
+              },
+              "1.25": {
+                "unresolved": 13
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 13
+              },
+              "1.0": {
+                "clears": 13
+              },
+              "1.25": {
+                "clears": 13
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 64,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 18,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 43
+              },
+              "1.0": {
+                "already_bounded": 23,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 38
+              },
+              "1.25": {
+                "already_bounded": 30,
+                "game_count_decides": 2,
+                "may_need_game_evidence": 32
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 48,
+                "game_count_decides": 5,
+                "may_need_game_evidence": 11
+              },
+              "1.0": {
+                "already_bounded": 50,
+                "game_count_decides": 11,
+                "may_need_game_evidence": 3
+              },
+              "1.25": {
+                "already_bounded": 50,
+                "game_count_decides": 9,
+                "may_need_game_evidence": 5
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 18,
+                "unresolved": 46
+              },
+              "1.0": {
+                "short": 23,
+                "unresolved": 41
+              },
+              "1.25": {
+                "short": 30,
+                "unresolved": 34
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 29,
+                "short": 19,
+                "unresolved": 16
+              },
+              "1.0": {
+                "clears": 26,
+                "short": 24,
+                "unresolved": 14
+              },
+              "1.25": {
+                "clears": 20,
+                "short": 30,
+                "unresolved": 14
+              }
+            }
+          }
+        }
+      },
+      "players": 77,
+      "proven": 13,
+      "rows_sha256": "61694fed611018b3ed299f66e96156217b437cc118655e73fa41b350781b0b38",
+      "season": 2024,
+      "team_games": 544,
+      "through_week": 18
+    },
+    "2024-4": {
+      "ambiguous": 20,
+      "dropbacks": 4560,
+      "games": 64,
+      "groups": {
+        "proven": {
+          "players": 29,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "game_count_decides": 1,
+                "may_need_game_evidence": 28
+              },
+              "1.0": {
+                "game_count_decides": 8,
+                "may_need_game_evidence": 21
+              },
+              "1.25": {
+                "game_count_decides": 19,
+                "may_need_game_evidence": 10
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 29
+              },
+              "1.0": {
+                "already_bounded": 29
+              },
+              "1.25": {
+                "already_bounded": 29
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 29
+              },
+              "1.0": {
+                "unresolved": 29
+              },
+              "1.25": {
+                "unresolved": 29
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 29
+              },
+              "1.0": {
+                "clears": 29
+              },
+              "1.25": {
+                "clears": 29
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 20,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 14,
+                "may_need_game_evidence": 6
+              },
+              "1.0": {
+                "already_bounded": 15,
+                "game_count_decides": 1,
+                "may_need_game_evidence": 4
+              },
+              "1.25": {
+                "already_bounded": 16,
+                "game_count_decides": 1,
+                "may_need_game_evidence": 3
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 16,
+                "may_need_game_evidence": 4
+              },
+              "1.0": {
+                "already_bounded": 16,
+                "game_count_decides": 1,
+                "may_need_game_evidence": 3
+              },
+              "1.25": {
+                "already_bounded": 17,
+                "may_need_game_evidence": 3
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 14,
+                "unresolved": 6
+              },
+              "1.0": {
+                "short": 15,
+                "unresolved": 5
+              },
+              "1.25": {
+                "short": 16,
+                "unresolved": 4
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 2,
+                "short": 14,
+                "unresolved": 4
+              },
+              "1.0": {
+                "clears": 1,
+                "short": 15,
+                "unresolved": 4
+              },
+              "1.25": {
+                "clears": 1,
+                "short": 16,
+                "unresolved": 3
+              }
+            }
+          }
+        }
+      },
+      "players": 49,
+      "proven": 29,
+      "rows_sha256": "945724c7a39a4599b75fb7a8eaccc9e86022ea38023e6479f064a515742c56eb",
+      "season": 2024,
+      "team_games": 128,
+      "through_week": 4
+    },
+    "2024-8": {
+      "ambiguous": 45,
+      "dropbacks": 8942,
+      "games": 123,
+      "groups": {
+        "proven": {
+          "players": 22,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "may_need_game_evidence": 22
+              },
+              "1.0": {
+                "may_need_game_evidence": 22
+              },
+              "1.25": {
+                "game_count_decides": 2,
+                "may_need_game_evidence": 20
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 22
+              },
+              "1.0": {
+                "already_bounded": 22
+              },
+              "1.25": {
+                "already_bounded": 22
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 22
+              },
+              "1.0": {
+                "unresolved": 22
+              },
+              "1.25": {
+                "unresolved": 22
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 22
+              },
+              "1.0": {
+                "clears": 22
+              },
+              "1.25": {
+                "clears": 22
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 38,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 16,
+                "game_count_decides": 2,
+                "may_need_game_evidence": 20
+              },
+              "1.0": {
+                "already_bounded": 19,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 16
+              },
+              "1.25": {
+                "already_bounded": 20,
+                "game_count_decides": 6,
+                "may_need_game_evidence": 12
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 32,
+                "game_count_decides": 2,
+                "may_need_game_evidence": 4
+              },
+              "1.0": {
+                "already_bounded": 33,
+                "game_count_decides": 4,
+                "may_need_game_evidence": 1
+              },
+              "1.25": {
+                "already_bounded": 29,
+                "game_count_decides": 7,
+                "may_need_game_evidence": 2
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 16,
+                "unresolved": 22
+              },
+              "1.0": {
+                "short": 19,
+                "unresolved": 19
+              },
+              "1.25": {
+                "short": 20,
+                "unresolved": 18
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 16,
+                "short": 16,
+                "unresolved": 6
+              },
+              "1.0": {
+                "clears": 14,
+                "short": 19,
+                "unresolved": 5
+              },
+              "1.25": {
+                "clears": 9,
+                "short": 20,
+                "unresolved": 9
+              }
+            }
+          }
+        }
+      },
+      "players": 60,
+      "proven": 22,
+      "rows_sha256": "60706ad49e0b052e209903823147be9d199d00042ea562d399bad8f8d1bda84e",
+      "season": 2024,
+      "team_games": 246,
+      "through_week": 8
+    },
+    "2026-4": {
+      "ambiguous": 19,
+      "dropbacks": 4711,
+      "games": 64,
+      "groups": {
+        "proven": {
+          "players": 25,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "game_count_decides": 8,
+                "may_need_game_evidence": 17
+              },
+              "1.0": {
+                "game_count_decides": 12,
+                "may_need_game_evidence": 13
+              },
+              "1.25": {
+                "game_count_decides": 16,
+                "may_need_game_evidence": 9
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 25
+              },
+              "1.0": {
+                "already_bounded": 25
+              },
+              "1.25": {
+                "already_bounded": 25
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 25
+              },
+              "1.0": {
+                "unresolved": 25
+              },
+              "1.25": {
+                "unresolved": 25
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 25
+              },
+              "1.0": {
+                "clears": 25
+              },
+              "1.25": {
+                "clears": 25
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 24,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 8,
+                "game_count_decides": 2,
+                "may_need_game_evidence": 14
+              },
+              "1.0": {
+                "already_bounded": 15,
+                "game_count_decides": 4,
+                "may_need_game_evidence": 5
+              },
+              "1.25": {
+                "already_bounded": 18,
+                "game_count_decides": 2,
+                "may_need_game_evidence": 4
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 14,
+                "may_need_game_evidence": 10
+              },
+              "1.0": {
+                "already_bounded": 20,
+                "may_need_game_evidence": 4
+              },
+              "1.25": {
+                "already_bounded": 22,
+                "may_need_game_evidence": 2
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 8,
+                "unresolved": 16
+              },
+              "1.0": {
+                "short": 15,
+                "unresolved": 9
+              },
+              "1.25": {
+                "short": 18,
+                "unresolved": 6
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 5,
+                "short": 9,
+                "unresolved": 10
+              },
+              "1.0": {
+                "clears": 5,
+                "short": 15,
+                "unresolved": 4
+              },
+              "1.25": {
+                "clears": 4,
+                "short": 18,
+                "unresolved": 2
+              }
+            }
+          }
+        }
+      },
+      "players": 49,
+      "proven": 25,
+      "rows_sha256": "48ce207f6fe197c51eca38b14dd7d787eef9f7ac4d4805ddf94acc521de28039",
+      "season": 2026,
+      "team_games": 128,
+      "through_week": 4
+    },
+    "2026-8": {
+      "ambiguous": 35,
+      "dropbacks": 8950,
+      "games": 121,
+      "groups": {
+        "proven": {
+          "players": 23,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "may_need_game_evidence": 23
+              },
+              "1.0": {
+                "may_need_game_evidence": 23
+              },
+              "1.25": {
+                "game_count_decides": 8,
+                "may_need_game_evidence": 15
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 23
+              },
+              "1.0": {
+                "already_bounded": 23
+              },
+              "1.25": {
+                "already_bounded": 23
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 23
+              },
+              "1.0": {
+                "unresolved": 23
+              },
+              "1.25": {
+                "unresolved": 23
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 23
+              },
+              "1.0": {
+                "clears": 23
+              },
+              "1.25": {
+                "clears": 23
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 34,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 13,
+                "game_count_decides": 1,
+                "may_need_game_evidence": 20
+              },
+              "1.0": {
+                "already_bounded": 16,
+                "game_count_decides": 6,
+                "may_need_game_evidence": 12
+              },
+              "1.25": {
+                "already_bounded": 21,
+                "game_count_decides": 6,
+                "may_need_game_evidence": 7
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 25,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 6
+              },
+              "1.0": {
+                "already_bounded": 28,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 3
+              },
+              "1.25": {
+                "already_bounded": 28,
+                "game_count_decides": 6
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 13,
+                "unresolved": 21
+              },
+              "1.0": {
+                "short": 16,
+                "unresolved": 18
+              },
+              "1.25": {
+                "short": 21,
+                "unresolved": 13
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 12,
+                "short": 13,
+                "unresolved": 9
+              },
+              "1.0": {
+                "clears": 12,
+                "short": 16,
+                "unresolved": 6
+              },
+              "1.25": {
+                "clears": 7,
+                "short": 21,
+                "unresolved": 6
+              }
+            }
+          }
+        }
+      },
+      "players": 57,
+      "proven": 23,
+      "rows_sha256": "4d20acbbfd3cac8d7f5e81f2a169da2c9f7a9c85d0849aa6bf3627a40cc576cc",
+      "season": 2026,
+      "team_games": 242,
+      "through_week": 8
+    },
+    "2026-archive": {
+      "ambiguous": 37,
+      "dropbacks": 8996,
+      "games": 122,
+      "groups": {
+        "proven": {
+          "players": 23,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "may_need_game_evidence": 23
+              },
+              "1.0": {
+                "game_count_decides": 1,
+                "may_need_game_evidence": 22
+              },
+              "1.25": {
+                "game_count_decides": 8,
+                "may_need_game_evidence": 15
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 23
+              },
+              "1.0": {
+                "already_bounded": 23
+              },
+              "1.25": {
+                "already_bounded": 23
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "unresolved": 23
+              },
+              "1.0": {
+                "unresolved": 23
+              },
+              "1.25": {
+                "unresolved": 23
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 23
+              },
+              "1.0": {
+                "clears": 23
+              },
+              "1.25": {
+                "clears": 23
+              }
+            }
+          }
+        },
+        "unproven": {
+          "players": 34,
+          "requirements": {
+            "league": {
+              "0.75": {
+                "already_bounded": 12,
+                "game_count_decides": 1,
+                "may_need_game_evidence": 21
+              },
+              "1.0": {
+                "already_bounded": 15,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 16
+              },
+              "1.25": {
+                "already_bounded": 21,
+                "game_count_decides": 4,
+                "may_need_game_evidence": 9
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "already_bounded": 24,
+                "game_count_decides": 3,
+                "may_need_game_evidence": 7
+              },
+              "1.0": {
+                "already_bounded": 26,
+                "game_count_decides": 4,
+                "may_need_game_evidence": 4
+              },
+              "1.25": {
+                "already_bounded": 28,
+                "game_count_decides": 6
+              }
+            }
+          },
+          "scenarios": {
+            "league": {
+              "0.75": {
+                "short": 12,
+                "unresolved": 22
+              },
+              "1.0": {
+                "short": 15,
+                "unresolved": 19
+              },
+              "1.25": {
+                "short": 21,
+                "unresolved": 13
+              }
+            },
+            "listed_teams": {
+              "0.75": {
+                "clears": 12,
+                "short": 12,
+                "unresolved": 10
+              },
+              "1.0": {
+                "clears": 11,
+                "short": 15,
+                "unresolved": 8
+              },
+              "1.25": {
+                "clears": 7,
+                "short": 21,
+                "unresolved": 6
+              }
+            }
+          }
+        }
+      },
+      "players": 57,
+      "proven": 23,
+      "rows_sha256": "95741cd11d42f1451221e041e7391f4f79248dee41ce39d00706683c3ec626b0",
+      "season": 2026,
+      "team_games": 244,
+      "through_week": 9
+    }
+  }
+}
