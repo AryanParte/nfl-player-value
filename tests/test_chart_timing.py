@@ -5,6 +5,7 @@ from datetime import timedelta
 import unittest
 
 from scripts import chart_timing as timing
+from scripts.chart_hourly import verify_reversals
 from scripts.chart_sensitivity import changes, evaluate
 from test_pregame_inputs import chart, game, CUTOFF
 
@@ -140,6 +141,14 @@ class ChartTimingTests(unittest.TestCase):
         self.assertEqual(r["signed"]["reversals"], 1)
         self.assertEqual(r["signed"]["min_change_ep"], -4.5)
         self.assertEqual(r["pairs"]["min_change_ep"], -3)
+        sets = verify_reversals(ctx, alt, games, r)
+        self.assertEqual(sets["signed"], {0})
+        with self.assertRaisesRegex(ValueError, "different reversal counts"):
+            verify_reversals(ctx, alt, games, dict(r, signed=dict(r["signed"], reversals=0)))
+        model = ctx["models"]["evolving"]
+        model["names"][-1] = "unrelated"
+        self.assertEqual(run(alt), {"complete": False, "blockers": {"missing_coefficient": 1}})
+        model["names"][-1] = "innovation/2026/" + c
         evidence["player_games"].pop()
         self.assertFalse(run(alt)["complete"])
         alt[away] = timing.Cell(None, (), ("no_prior_receipt",))
