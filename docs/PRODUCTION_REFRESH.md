@@ -293,3 +293,20 @@ Review and merge separately from modeling. Verify the next owner-approved
 or scheduled main run through the real browser check, independent replay
 and Pages activation. Keep bootstrap off. A passing PR does not prove
 that a new site was deployed.
+
+## December 26 review of the December 25 source block
+
+[Run 51849603378](https://github.com/AryanParte/nfl-player-value/actions/runs/51849603378) used `602b3e2`, before the
+[timeout repair](https://github.com/AryanParte/nfl-player-value/pull/64)
+merged in `64b22b6`. Previous release restore succeeded. Capture
+stopped on incomplete game coverage at 2026-12-25 21:28:37 UTC.
+225 games matched and `2026_16_GB_CHI` lacked play-by-play. The
+publisher was skipped. This is a different failure from December 22.
+
+The 7,801-byte GitHub diagnostic artifact 17873871576 matched SHA-256
+`f06f953f560cc555e3bb07ad78c7125728a37bf1809ab8f603edfc977b344138`.
+This confirms the readiness decision at that cutoff. It cannot
+establish when the game ended or when complete evidence arrived.
+Keep the existing source check, the last valid site and the independent
+schedule. Verify the next main run through activation. No manual
+deployment or change to publication controls was made.

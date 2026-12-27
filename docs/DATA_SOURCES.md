@@ -1,5 +1,14 @@
 # Data sources and provenance
 
+The [December 26 timing audit](QB_CHART_TIMING_RESULTS.md) uses six
+archived [nflverse depth-chart captures](https://github.com/nflverse/nflverse-data/releases/tag/depth_charts)
+through November 7. Data credit goes to nflverse contributors under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with upstream
+credits in the source metadata. We compared formation membership across
+cutoffs and aggregated the changes. The [audit](audits/2026-12-26-chart-timing.json)
+retains the receipt IDs and retrieval times. No additional NFL feed,
+game window or raw redistribution was used.
+
 The [December 22 QB and defense audit](QB_APPEARANCE_RESULTS.md)
 reuses the November 7 archive, retrospective weekly rosters and the
 October defensive training split. The [receipt](audits/2026-12-22-qb-appearances.json)

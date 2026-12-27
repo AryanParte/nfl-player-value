@@ -82,6 +82,14 @@ Three populations are distinct:
 
 Leaderboard qualification never defines who is allowed to inform the model or the benchmark. A first-unit member with zero observed opportunities remains in the primary benchmark when a valid model prediction exists; membership weights reflect the declared pregame role rather than realized usage. Such a prediction may rely heavily on partial pooling and must carry its uncertainty.
 
+The [chart timing audit](QB_CHART_TIMING_RESULTS.md) distinguishes
+a source-dated pregame role reconstructed later from a role evidenced
+by bytes held before kickoff. Keep both timestamps. A complete
+retrospective chart cannot by itself establish what was known at the
+time. Earlier decision cutoffs still require freshness at scheduled
+kickoff. Never replace a selected incomplete snapshot with another
+timestamp or normalize over just the observed team-games.
+
 ## Required benchmark sensitivities
 
 - **Equal-player:** equal weight to each player with at least one valid observed role-specific opportunity in the declared positional population. Include one-opportunity reserves; exclude zero-opportunity predictions from this sensitivity population. Sparse samples are partially pooled rather than treated as precise estimates.

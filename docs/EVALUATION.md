@@ -1,5 +1,14 @@
 # Evaluation and release gates
 
+The [timing audit](QB_CHART_TIMING_RESULTS.md) holds the player
+coefficients fixed while changing the chart boundary. Report missing
+mass against the complete team-game universe and withhold comparisons
+on any incomplete window. Reconcile full signed contrasts, game sums
+and pair identities. Equal-volume pair differences must be invariant
+to a common additive benchmark shift. The retrospective and pregame
+receipt checks answer separate questions. Neither validates player
+calibration or defensive attribution.
+
 The [continuous allocation checks](QB_CONTINUOUS_CHECK_RESULTS.md)
 compare two prior calculations on archived inputs and two posterior
 calculations on a fictional season. Preserve the A minus C counterexample

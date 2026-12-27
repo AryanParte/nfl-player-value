@@ -1,5 +1,22 @@
 # Project status
 
+## December 26 — the QB benchmark is retrospective
+
+The [chart audit](docs/QB_CHART_TIMING_RESULTS.md) reconstructed all
+244 QB team-games. Only four had timely supporting charts in the six
+historical receipts. One snapshot lacked the offensive formation
+and blocked all 16 integer cutoffs from 15 through 30 hours. In 33
+complete settings, four of 1,596 pairs changed order and none of 57
+signs changed. These are fixed finite-model sensitivities. All 17
+scoring modules remain unavailable.
+
+[Blinded receipts](docs/audits/gradient-confirmation-v1.jsonl) now
+cover 2,048 of 7,168 trials. Verify the prefix before batch 32.
+PRs #62–67 merged on main. The [December 25 Explorer build](https://github.com/AryanParte/nfl-player-value/actions/runs/51849603378)
+stopped on missing GB–CHI play-by-play before #64 merged. Publication
+was skipped. Verify the next independent refresh. See the
+[learning report](docs/learning/2026-12-26.md).
+
 ## December 25 — verified QB sensitivity calculations on controls
 
 The [continuous check](docs/QB_CONTINUOUS_CHECK_RESULTS.md) separates
