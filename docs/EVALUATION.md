@@ -1,5 +1,14 @@
 # Evaluation and release gates
 
+The [pregame audit](PREGAME_LOCK_RESULTS.md) requires complete
+verified coverage for a full first-unit comparison. Separate
+unresolved sides from disagreements with later chart versions.
+Check source chronology, exact saved membership, stale ages,
+aggregate weight bounds and offline replay. A recorded schedule
+cannot establish a completed game or a player's participation.
+Require an independent reconciliation before evaluating the
+December 27–28 cohort. Leave the original lock intact.
+
 The [timing audit](QB_CHART_TIMING_RESULTS.md) holds the player
 coefficients fixed while changing the chart boundary. Report missing
 mass against the complete team-game universe and withhold comparisons

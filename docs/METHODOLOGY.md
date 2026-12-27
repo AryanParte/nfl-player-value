@@ -2,6 +2,23 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Availability of first-unit evidence
+
+A chart timestamp can precede kickoff even when we only retrieved
+the file later. The [pregame study](PREGAME_LOCK_RESULTS.md)
+records both times and retains unresolved weight in the full
+team-balanced denominator. This timing check leaves the positional
+estimand, alternative benchmarks and qualification rules unchanged.
+
+Let p contain the known pregame weights with missing mass u. Let
+q be a complete retrospective comparison on the same universe.
+The aggregate total variation after assigning u must be at least
+the sum of positive parts of p−q and at most that sum plus u.
+The overlap already present cannot decrease. These limits allow
+arbitrary missing assignments. Only the upper bound translates
+to a worst-case change in a bounded fixed-rate mean. It supplies
+no estimate of attribution error or sampling uncertainty.
+
 ## Sensitivity of cumulative QB comparisons
 
 The [allocation study](QB_ALLOCATION_RESULTS.md) holds fitted plays

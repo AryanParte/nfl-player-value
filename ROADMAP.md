@@ -2,6 +2,23 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 27 — verify prospective roles and continue numerical confirmation
+
+1. Recheck all 40 [receipts](docs/audits/gradient-confirmation-v1.jsonl)
+   against local evidence before batch 40. Remain blinded through
+   all 112 batches. An eventual pass would permit a separate frozen
+   transfer. Require accuracy checks for new integrals, the 192-fit
+   calibration and attribution review before using player estimates.
+2. Replay the [December 27 lock](docs/PREGAME_LOCK_RESULTS.md)
+   unchanged. After the cohort finishes, reconcile kickoffs, all ten
+   completions and subsequent chart revisions separately. Do not
+   replace the prospective rows or patch the November 7 benchmark.
+   Seek timely captures for late games and independent QB stint proof.
+3. Obtain an authoritative Pittsburgh nose tackle identity and reconcile
+   defensive events before any comparison with offense. Keep the
+   public Explorer descriptive. Verify the next independent refresh
+   through archive replay, browser checks and activation.
+
 ## December 26 — distinguish reconstructed and known pregame roles
 
 1. Verify the 32 [receipts](docs/audits/gradient-confirmation-v1.jsonl)
