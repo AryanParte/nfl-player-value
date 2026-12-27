@@ -1,5 +1,28 @@
 # Project status
 
+## December 27 — first-unit evidence before kickoff
+
+We [recorded](docs/PREGAME_LOCK_RESULTS.md) all 20 QB listings
+for ten scheduled December 27–28 games before the first kickoff.
+One of 20 defensive interior listings lacks a valid GSIS ID.
+These are chart assignments. Game completion, participation and
+player value remain unverified.
+
+Seven public archives covered 86 of 90 scheduled sides in Weeks
+13–15. A separate December 5 capture raised coverage to 88. For
+NE–KC the latest retained release was already 76.25 hours old at
+kickoff. Keep the 72-hour rule. One valid QB listing differs from
+the later record. The aggregate QB weight discrepancy lies
+between 1/96 and 1/32 with the local evidence included.
+No EP change has been estimated. All 17 modules remain unavailable.
+
+[Blinded receipts](docs/audits/gradient-confirmation-v1.jsonl)
+cover 2,560 of 7,168 trials. Authenticate the prefix before
+batch 40. This work builds on [#68](https://github.com/AryanParte/nfl-player-value/pull/68)
+for timing code and earlier receipts.
+The [learning report](docs/learning/2026-12-27.md) separates
+the pending numerical decision from the chart evidence.
+
 ## December 26 — the QB benchmark is retrospective
 
 The [chart audit](docs/QB_CHART_TIMING_RESULTS.md) reconstructed all
