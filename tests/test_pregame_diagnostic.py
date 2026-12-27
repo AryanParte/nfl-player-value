@@ -47,12 +47,16 @@ class DiagnosticTests(unittest.TestCase):
         self.assertIsNone(envelope(games, "QB", make("ABB"), ref))
 
     def test_changes_with_unmatched_time_and_multiple_members(self):
-        first = {KEY: Cell(KICK - timedelta(hours=2), ("X", "Y", "Z"))}
-        other = {KEY: Cell(KICK - timedelta(hours=1), ("Y", "Z"))}
-        result = envelope([SIDE], "QB", first, other)
+        key = SIDE.team_id, GID, "LB"
+        first = {key: Cell(KICK - timedelta(hours=2), ("X", "Y", "Z"))}
+        other = {key: Cell(KICK - timedelta(hours=1), ("Y", "Z"))}
+        result = envelope([SIDE], "LB", first, other)
         self.assertEqual(result["changes"], {"different_time": 1})
         for v in result["aggregate_tv"]:
             self.assertAlmostEqual(v, 1 / 3)
+
+        revised = {key: replace(other[key], time=first[key].time)}
+        self.assertEqual(envelope([SIDE], "LB", first, revised)["changes"], {"same_time": 1})
 
     def test_split_freshness_at_exact_deadline(self):
         stamp = KICK - timedelta(hours=74)

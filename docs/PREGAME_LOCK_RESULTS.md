@@ -84,6 +84,8 @@ are 90 sides. The four gaps in releases alone account for 4.6875%.
 | LB | 88 / 85 | 1.215–5.903% | 1.215–3.299% |
 | S | 88 / 88 | 0–4.688% | 0–2.083% |
 
+The percentages are rounded. The QB bounds with December 5 included
+are exactly 1/96 and 1/32 under the specified weights.
 TV is the share of aggregate player weight that must move between
 two distributions. Each range allows the unresolved weight to go
 anywhere. It is a deterministic bound on membership differences,
