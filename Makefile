@@ -117,7 +117,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/chart_timing.py scripts/chart_sensitivity.py scripts/chart_timing_study.py tests/test_chart_timing.py \
  scripts/chart_hourly.py tests/test_chart_hourly.py \
  scripts/pregame_releases.py scripts/pregame_pairs.py scripts/pregame_evidence.py \
- scripts/pregame_study.py tests/test_pregame_evidence.py
+ scripts/pregame_study.py tests/test_pregame_evidence.py \
+ scripts/pregame_diagnostic.py tests/test_pregame_diagnostic.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
