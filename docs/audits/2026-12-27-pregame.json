@@ -1,0 +1,427 @@
+{
+  "archive_downloads": {
+    "5fd406e4e771fb0acb854098d61f528155c3f91fd21fa3192d745b7899b34779": {
+      "asset_id": 834464289,
+      "asset_updated_at": "2026-12-04T23:45:05Z",
+      "fetched_at": "2026-12-27T10:04:43.300449+00:00",
+      "published_at": "2026-12-04T23:50:26Z",
+      "receipt": "b1a6ecd2f93f2dcfbeaed279e3dd2013ba81aa16cfc9eded7bb1483dff93b31c",
+      "size": 101898434
+    },
+    "6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94": {
+      "asset_id": 814519805,
+      "asset_updated_at": "2026-11-30T21:27:33Z",
+      "fetched_at": "2026-12-27T10:04:38.437360+00:00",
+      "published_at": "2026-11-30T21:30:41Z",
+      "receipt": "b7877f6bddb579cdbbe254d2a8d31ef2d4ebbf8937ca379c1714ef2a0c8d82dc",
+      "size": 51536247
+    },
+    "8bd03f1eebf1036063f08303dcc44d9a7035685d4edf3ed0be7ea3584e971742": {
+      "asset_id": 822581156,
+      "asset_updated_at": "2026-12-02T14:21:36Z",
+      "fetched_at": "2026-12-27T10:04:40.840125+00:00",
+      "published_at": "2026-12-02T14:26:25Z",
+      "receipt": "5288ced11800f3adba32fb08fba4331ba02ac49a2d659981a3ff6c589e8ad639",
+      "size": 101369418
+    },
+    "a73619eecf2da5962e964be55b326376401f5cd46aa0fc7717d50c0ae5154a5a": {
+      "asset_id": 902978902,
+      "asset_updated_at": "2026-12-18T20:56:26Z",
+      "fetched_at": "2026-12-27T10:04:53.894100+00:00",
+      "published_at": "2026-12-18T20:59:58Z",
+      "receipt": "db72652b8fe2d830f7154b87aff58cea22207022655c34bbfac55e55b92306d8",
+      "size": 113726603
+    },
+    "ccdcff867252c730ca36814dd944cc8e73bec02fff91e54f7c185f662afd42f4": {
+      "asset_id": 853298061,
+      "asset_updated_at": "2026-12-09T02:17:49Z",
+      "fetched_at": "2026-12-27T10:04:46.079625+00:00",
+      "published_at": "2026-12-09T02:23:29Z",
+      "receipt": "db8ad0a5e0766bb449bd6a0daa50e446e524a2380323cafc8674134c0f01ba53",
+      "size": 104603599
+    },
+    "d196da4d09f3d257eb51e4cc6777a38746a2af25e8b7f9661d84e3058c70cd09": {
+      "asset_id": 889395870,
+      "asset_updated_at": "2026-12-16T08:11:59Z",
+      "fetched_at": "2026-12-27T10:04:50.980821+00:00",
+      "published_at": "2026-12-16T08:15:49Z",
+      "receipt": "87cc910527bbc5c298378277c23318fa76530984f4e7c5a79246c447d4feb9bd",
+      "size": 110788562
+    },
+    "ff41e12167d2b1c407c994af294b0399e7ede424b2e1f643e45d49029a028195": {
+      "asset_id": 869282542,
+      "asset_updated_at": "2026-12-12T08:36:13Z",
+      "fetched_at": "2026-12-27T10:04:48.494721+00:00",
+      "published_at": "2026-12-12T08:40:01Z",
+      "receipt": "f757e38250a1dac97f96893c33275936f05d74924582d898aa5c96071aaed387",
+      "size": 107425318
+    }
+  },
+  "diagnostic": {
+    "design_sha256": "1d75eb781ac8bc0bc22ce60be9d14e4820882545c4380d864d123e5f87a95024",
+    "history_sha256": "9526ad70569bc9e6e9903093ec13f479be2fd8f12cf855de24c575d87bf7d9d7",
+    "idl_gaps": [
+      {
+        "failed": [
+          "gsis_id"
+        ],
+        "game_id": "2026_16_CAR_PIT",
+        "position": "NT",
+        "reason": "unresolved_player_identity",
+        "role": "IDL",
+        "slot": 2,
+        "team_id": "PIT"
+      }
+    ],
+    "prospective_sha256": "cf793729dda5ab0104e3ff4c4327853021ce8402ca2179df5a48b820380d3611",
+    "ranking_ready": false,
+    "results": {
+      "plus_local": {
+        "roles": {
+          "CB": {
+            "aggregate_tv": [
+              0.003472222222222222,
+              0.024305555555555552
+            ],
+            "changes": {
+              "different_time": 1
+            }
+          },
+          "EDGE": {
+            "aggregate_tv": [
+              0.013020833333333332,
+              0.033854166666666664
+            ],
+            "changes": {
+              "different_time": 2
+            }
+          },
+          "IDL": {
+            "aggregate_tv": [
+              0.003472222222222222,
+              0.024305555555555552
+            ],
+            "changes": {
+              "different_time": 1
+            }
+          },
+          "LB": {
+            "aggregate_tv": [
+              0.012152777777777776,
+              0.032986111111111105
+            ],
+            "changes": {
+              "different_time": 3
+            }
+          },
+          "QB": {
+            "aggregate_tv": [
+              0.010416666666666668,
+              0.03125
+            ],
+            "changes": {
+              "different_time": 1
+            }
+          },
+          "S": {
+            "aggregate_tv": [
+              0.0,
+              0.020833333333333332
+            ],
+            "changes": {}
+          }
+        },
+        "stale": [
+          {
+            "availability_alone_too_old": true,
+            "game": "2026_15_NE_KC",
+            "seconds_to_availability": 1151.227227,
+            "seconds_to_kickoff": 274502.0,
+            "seconds_to_retrieval": 13165.772773,
+            "source": "a73619eecf2da5962e964be55b326376401f5cd46aa0fc7717d50c0ae5154a5a",
+            "team": "NE"
+          },
+          {
+            "availability_alone_too_old": true,
+            "game": "2026_15_NE_KC",
+            "seconds_to_availability": 1151.227227,
+            "seconds_to_kickoff": 274502.0,
+            "seconds_to_retrieval": 13165.772773,
+            "source": "a73619eecf2da5962e964be55b326376401f5cd46aa0fc7717d50c0ae5154a5a",
+            "team": "KC"
+          }
+        ]
+      },
+      "releases": {
+        "roles": {
+          "CB": {
+            "aggregate_tv": [
+              0.003472222222222222,
+              0.050347222222222224
+            ],
+            "changes": {
+              "different_time": 1
+            }
+          },
+          "EDGE": {
+            "aggregate_tv": [
+              0.013020833333333332,
+              0.05989583333333333
+            ],
+            "changes": {
+              "different_time": 2
+            }
+          },
+          "IDL": {
+            "aggregate_tv": [
+              0.003472222222222222,
+              0.050347222222222224
+            ],
+            "changes": {
+              "different_time": 1
+            }
+          },
+          "LB": {
+            "aggregate_tv": [
+              0.012152777777777776,
+              0.059027777777777776
+            ],
+            "changes": {
+              "different_time": 3
+            }
+          },
+          "QB": {
+            "aggregate_tv": [
+              0.010416666666666668,
+              0.05729166666666667
+            ],
+            "changes": {
+              "different_time": 1
+            }
+          },
+          "S": {
+            "aggregate_tv": [
+              0.0,
+              0.046875
+            ],
+            "changes": {}
+          }
+        },
+        "stale": [
+          {
+            "availability_alone_too_old": true,
+            "game": "2026_13_DAL_SEA",
+            "seconds_to_availability": 1579.418646,
+            "seconds_to_kickoff": 264274.0,
+            "seconds_to_retrieval": 58986.581354,
+            "source": "5fd406e4e771fb0acb854098d61f528155c3f91fd21fa3192d745b7899b34779",
+            "team": "DAL"
+          },
+          {
+            "availability_alone_too_old": true,
+            "game": "2026_13_DAL_SEA",
+            "seconds_to_availability": 1579.418646,
+            "seconds_to_kickoff": 264274.0,
+            "seconds_to_retrieval": 58986.581354,
+            "source": "5fd406e4e771fb0acb854098d61f528155c3f91fd21fa3192d745b7899b34779",
+            "team": "SEA"
+          },
+          {
+            "availability_alone_too_old": true,
+            "game": "2026_15_NE_KC",
+            "seconds_to_availability": 1151.227227,
+            "seconds_to_kickoff": 274502.0,
+            "seconds_to_retrieval": 13165.772773,
+            "source": "a73619eecf2da5962e964be55b326376401f5cd46aa0fc7717d50c0ae5154a5a",
+            "team": "NE"
+          },
+          {
+            "availability_alone_too_old": true,
+            "game": "2026_15_NE_KC",
+            "seconds_to_availability": 1151.227227,
+            "seconds_to_kickoff": 274502.0,
+            "seconds_to_retrieval": 13165.772773,
+            "source": "a73619eecf2da5962e964be55b326376401f5cd46aa0fc7717d50c0ae5154a5a",
+            "team": "KC"
+          }
+        ]
+      }
+    },
+    "script_sha256": "147a48f055e3c5d25f5f7f9843696f58ffa85ac365269bddbc056810eaddef64",
+    "transitions": {
+      "CB": {
+        "both_missing": 2,
+        "gained": 2,
+        "same": 86
+      },
+      "EDGE": {
+        "both_missing": 2,
+        "gained": 2,
+        "same": 86
+      },
+      "IDL": {
+        "both_missing": 2,
+        "gained": 2,
+        "same": 86
+      },
+      "LB": {
+        "both_missing": 2,
+        "gained": 2,
+        "same": 86
+      },
+      "QB": {
+        "both_missing": 2,
+        "gained": 2,
+        "same": 86
+      },
+      "S": {
+        "both_missing": 2,
+        "gained": 2,
+        "same": 86
+      }
+    }
+  },
+  "diagnostic_sha256": "096ea70cc4ac22d0dca079af2c01b32dec155f58bfe594b20c282d4aa8f07516",
+  "historical_receipts": {
+    "5fd406e4e771fb0acb854098d61f528155c3f91fd21fa3192d745b7899b34779": {
+      "available": "2026-12-04T23:50:26+00:00",
+      "depth_charts": "fc205410e23a6f0b5da3dad425f26cd6ba77deb8294dc4eabd7933d7c1547a33",
+      "schedules": "a4f42a1d6fc67925f7d43bae26929aa6c70048d26262b551119b644f710c14f4"
+    },
+    "6d796f46de6cfc46d012cb3f2488d5637b019e27c007d6e2c23f4e7de27e2b94": {
+      "available": "2026-11-30T21:30:41+00:00",
+      "depth_charts": "99549c1414770bd3865ebf77d126a91cfb87dc0df4ae8c47611ea34c2e59dddc",
+      "schedules": "c3def6e36b884afa5686f8d0738e82d9be80a39644d1da07927d9725a9af3ae4"
+    },
+    "8bd03f1eebf1036063f08303dcc44d9a7035685d4edf3ed0be7ea3584e971742": {
+      "available": "2026-12-02T14:26:25+00:00",
+      "depth_charts": "8855b320be66012ecdb15ec38ffe391846a88f986d34e220a23e004f8dcc661f",
+      "schedules": "2435eaa90e7b57a0e4b5b06b9ea488978e90ce8e5dfe3ba230a3647a04dbfc35"
+    },
+    "a73619eecf2da5962e964be55b326376401f5cd46aa0fc7717d50c0ae5154a5a": {
+      "available": "2026-12-18T20:59:58+00:00",
+      "depth_charts": "38a76734306f4ed153da1c4742fb6eca89bd1af23a102b2e90dec2e0b6da9458",
+      "schedules": "3d2acf1943d7bcf817b05ae42d638ca664f64f99bd9126346df93e199fb63357"
+    },
+    "ccdcff867252c730ca36814dd944cc8e73bec02fff91e54f7c185f662afd42f4": {
+      "available": "2026-12-09T02:23:29+00:00",
+      "depth_charts": "ac4a8a33b09adb93fcc5ecdb743e24446525b20d9ca6b66382dd2326dff2610e",
+      "schedules": "a929e58afb1327d0165ce43580c47b285a47e5325267c4b0d71cf99018f8c752"
+    },
+    "d196da4d09f3d257eb51e4cc6777a38746a2af25e8b7f9661d84e3058c70cd09": {
+      "available": "2026-12-16T08:15:49+00:00",
+      "depth_charts": "510fa2b9e905267282b2d1b278ba9d6a49735fe2eb7ed5599291f5e775f2a76a",
+      "schedules": "93f96ede5c673e19566d16b03dec1c677d801f2defff6c3b243dc719ad9d4dcf"
+    },
+    "dec05": {
+      "available": "2026-12-05T23:34:10.074976+00:00",
+      "depth_charts": "b0af3dae42c708056897e3c69502e1e696e1210255fd8f3166476f8335bbafeb",
+      "schedules": "82d047afbfe48c59010151773ebdf5e6f8447513028b884945bf5f50a6453f9e"
+    },
+    "ff41e12167d2b1c407c994af294b0399e7ede424b2e1f643e45d49029a028195": {
+      "available": "2026-12-12T08:40:01+00:00",
+      "depth_charts": "c3b967b718d2868665a252b1198b267682d078b90665754e2f5f1596205797bc",
+      "schedules": "1c0c57397bce460972cb472134c980c3162667c206b563048b1452472b189901"
+    }
+  },
+  "kind": "2026-12-27-pregame-membership-evidence",
+  "prospective": {
+    "code": {
+      "chart_timing.py": "109f54d00c2e60be9bc724081cf7a323a17c5c52d3393c87c9387443a4bea038",
+      "pregame_evidence.py": "cfea5c01543f08a74a9fd6f10f06a2a2bf422e406fe2634b592d8db37321ba19",
+      "pregame_pairs.py": "8ccfaabdcdf0617ba4d54c9464f36862d0788c6f3d1dbedb26d9c99783c5c0bb",
+      "pregame_releases.py": "8203b025a8efb889dcdf88d4e21527fea49b0ff92e9d58fcbe980292726b11ba",
+      "pregame_study.py": "60468a374f4806a9fe35937893d1f45efde48e389ea990b4a32d97ca07f8bda9"
+    },
+    "completion_verified": false,
+    "dates": [
+      "2026-12-27",
+      "2026-12-28"
+    ],
+    "design_sha256": "5205734a0ccdca2c32add47145f1982efd4ef40a79e0ef31edb4108a399ae9f5",
+    "kind": "scheduled-first-units-v1",
+    "lock_sha256": "558e5824d1a1eed33ff86dcf78cda090d2694ff0769dfbd3f6f5acbec9185a29",
+    "qualification_granted": false,
+    "ranking_ready": false,
+    "roles": {
+      "CB": {
+        "complete": true,
+        "issues": {},
+        "unresolved": 0,
+        "unresolved_mass": 0.0,
+        "valid": 20
+      },
+      "EDGE": {
+        "complete": true,
+        "issues": {},
+        "unresolved": 0,
+        "unresolved_mass": 0.0,
+        "valid": 20
+      },
+      "IDL": {
+        "complete": false,
+        "issues": {
+          "unresolved_player_identity": 1
+        },
+        "unresolved": 1,
+        "unresolved_mass": 0.05,
+        "valid": 19
+      },
+      "LB": {
+        "complete": true,
+        "issues": {},
+        "unresolved": 0,
+        "unresolved_mass": 0.0,
+        "valid": 20
+      },
+      "QB": {
+        "complete": true,
+        "issues": {},
+        "unresolved": 0,
+        "unresolved_mass": 0.0,
+        "valid": 20
+      },
+      "S": {
+        "complete": true,
+        "issues": {},
+        "unresolved": 0,
+        "unresolved_mass": 0.0,
+        "valid": 20
+      }
+    },
+    "source": {
+      "available": "2026-12-27T10:03:59.490133+00:00",
+      "depth_charts": {
+        "raw": "bdd84375990b5787f0b8a816de6c0ab32fc215a3e56ae09f915b5eba9d056be3",
+        "receipt": "ff3ae87ce0dd16677b67f844da00c5a2a28d4af3578a67a9860d67b221286eff",
+        "retrieval": {
+          "data": "2026-12-27T10:03:53.179586+00:00",
+          "license": "2026-12-27T10:03:59.490133+00:00",
+          "metadata": "2026-12-27T10:03:52.620453+00:00"
+        },
+        "revision": "a14e18e27c0f9a8fde25085d2c4dce1e423a014c",
+        "updated": "2026-12-27T07:01:26Z"
+      },
+      "schedules": {
+        "raw": "1333c1a87918cab9a58add98d83cad11e5970956897941607df2345c19808c70",
+        "receipt": "a771fd90ed2f109dc31b5ba5475ba12dd6fa8a95cef9d8a3bec75ea96f7989d4",
+        "retrieval": {
+          "data": "2026-12-27T10:03:51.623974+00:00",
+          "license": "2026-12-27T10:03:51.897597+00:00",
+          "metadata": "2026-12-27T10:03:51.311867+00:00"
+        },
+        "revision": "a14e18e27c0f9a8fde25085d2c4dce1e423a014c",
+        "updated": "2026-12-27T09:46:13Z"
+      }
+    },
+    "team_games": 20
+  },
+  "prospective_kickoff_range": [
+    "2026-12-27T18:00:00+00:00",
+    "2026-12-29T01:15:00+00:00"
+  ],
+  "prospective_snapshot_times": [
+    "2026-12-27T07:01:06+00:00"
+  ],
+  "study_revision": "02d4c0a5a805756cc2483eaf207967b4ddcf56b5"
+}

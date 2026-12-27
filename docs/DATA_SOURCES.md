@@ -1,5 +1,21 @@
 # Data sources and provenance
 
+The [December 27 study](PREGAME_LOCK_RESULTS.md) projects schedule
+and chart evidence from seven retained [Explorer releases](https://github.com/AryanParte/nfl-player-value/releases)
+and two local captures. Schedule credit goes to Lee Sharpe
+([nfldata](https://github.com/nflverse/nfldata)) via nflverse.
+[Depth chart](https://github.com/nflverse/nflverse-data/releases/tag/depth_charts)
+credit goes to nflverse contributors, with upstream credits retained
+in source metadata. Both sources use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+We selected scheduled game sides, validated chart slots and IDs,
+and summarized timing and membership differences. The
+[audit](audits/2026-12-27-pregame.json) preserves source and archive
+pins separately from the local raw objects and prospective list.
+An archive downloaded December 27 provides earlier public evidence
+via its pinned release and recorded publication time. It does not
+establish earlier local possession. Future archive retention is
+not guaranteed.
+
 The [December 26 timing audit](QB_CHART_TIMING_RESULTS.md) uses six
 archived [nflverse depth-chart captures](https://github.com/nflverse/nflverse-data/releases/tag/depth_charts)
 through November 7. Data credit goes to nflverse contributors under
