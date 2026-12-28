@@ -34,6 +34,16 @@ checks and versions. This addresses a measured completion/diagnostic-retention
 failure, not a scientific budget or coverage relaxation. The cancelled run is
 not reported as green; inspect the follow-up PR's hosted result separately.
 
+On December 28, [run 52355969365](https://github.com/AryanParte/nfl-player-value/actions/runs/52355969365)
+timed out on Python 3.12. All 874 tests passed in 1,161 seconds.
+Coverage reporting, syntax checks and the artifact upload succeeded,
+but GitHub cancelled the job at the 20-minute boundary. The preceding
+[PR run](https://github.com/AryanParte/nfl-player-value/actions/runs/52097746787)
+took 19 minutes 18 seconds on 3.12. The shared Python job now allows
+25 minutes for runner variation and finalization. The dashboard cap
+remains ten minutes. Every check, scientific budget and coverage
+setting stays in place.
+
 ## Local checks and diagnostics
 
 ```sh
