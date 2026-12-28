@@ -1,5 +1,22 @@
 # Project status
 
+## December 28 — nine confirmed games, ten retained
+
+The [follow-up](docs/PREGAME_FOLLOWUP_RESULTS.md) verified nine
+games at the 14:03 UTC checkpoint. NYG–DET was still upcoming.
+Both chart versions agreed on all 18 confirmed QB listings. Of
+650 dropbacks, 581 linked to the listed QB and 69 to other QBs.
+The full 20-side equal-team share is bounded at 79.03–89.03%
+conditional on the captured evidence. The unresolved PIT nose
+tackle had no roster link. No season weighting or eligibility
+rule changed. All 17 scoring modules remain unavailable.
+
+The [blinded study](docs/GRADIENT_CONFIRMATION_DESIGN.md) has
+2,688 of 7,168 trials recorded. Verify the prefix before batch 42.
+PRs #68 and #69 merged. This new observation is local. Preserve
+the independent Explorer release. See the
+[learning report](docs/learning/2026-12-28.md).
+
 ## December 27 — first-unit evidence before kickoff
 
 We [recorded](docs/PREGAME_LOCK_RESULTS.md) all 20 QB listings
