@@ -2,6 +2,24 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Chart membership and opportunity support
+
+A first-unit chart and the distribution of recorded dropbacks answer
+different questions. A listed QB with zero linked opportunities keeps
+his primary weight. Compare distinct positive actors and opportunity
+weights separately. An [equal-team diagnostic](PREGAME_FOLLOWUP_RESULTS.md)
+also divides each team's weight in proportion to its players' recorded
+dropbacks. This helps separate rotation from unequal team volume.
+It does not change any of the three season benchmarks.
+
+For a verified side, let N be flagged opportunities after exclusions,
+k those linked to the listing and m those without a reliable actor.
+The conditional linked fraction lies in [k/N, (k+m)/N]. Use [0,1]
+when the game, listing or denominator cannot be verified. Average
+over the full scheduled cohort. Do not pool these bounds with
+uncertainty about performance, or treat a different recorded actor
+as evidence that the listed player was absent.
+
 ## Availability of first-unit evidence
 
 A chart timestamp can precede kickoff even when we only retrieved

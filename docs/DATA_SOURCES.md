@@ -1,5 +1,20 @@
 # Data sources and provenance
 
+The [December 28 checkpoint](PREGAME_FOLLOWUP_RESULTS.md) uses
+[nflverse play-by-play](https://github.com/nflverse/nflverse-data/releases/tag/pbp),
+[charts](https://github.com/nflverse/nflverse-data/releases/tag/depth_charts)
+and [rosters](https://github.com/nflverse/nflverse-data/releases/tag/rosters)
+credited to nflverse contributors. Schedule credit goes to Lee Sharpe
+(nfldata) via nflverse. All four receipts record
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with upstream
+credits retained in source metadata. We reconciled game clocks and
+terminal scores, checked chart and roster links and aggregated
+dropback actors for a fixed cohort. The [audit](audits/2026-12-28-pregame-followup.json)
+preserves version, retrieval and raw-object IDs. Its cutoff is the
+last receipt time, including license retrieval. All game and chart
+checks use the underlying data retrieval times too. No new local
+receipt establishes earlier chart availability or a verified stint.
+
 The [December 27 study](PREGAME_LOCK_RESULTS.md) projects schedule
 and chart evidence from seven retained [Explorer releases](https://github.com/AryanParte/nfl-player-value/releases)
 and two local captures. Schedule credit goes to Lee Sharpe
