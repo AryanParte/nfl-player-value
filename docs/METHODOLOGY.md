@@ -2,6 +2,23 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Separating a QB from his offense
+
+The [ten-game check](TEN_GAME_SUPPORT_RESULTS.md) holds other play
+offsets fixed. Moving every observed QB on one team up by the same
+rate and that team down by the rate leaves all fitted plays unchanged.
+Treat a listed QB with no dropbacks as independent of the observed
+team shift. For any alternative, sum its differences from first-unit
+weight within each group. All group sums must vanish for the benchmark
+difference to survive every such reallocation. Evaluate cumulative
+player comparisons separately, multiplying each rate contrast by
+that player's own workload before differencing totals.
+
+This check diagnoses dependence on assumptions in this cohort. It
+does not rate players, set prior widths, or estimate uncertainty.
+Keep the full signed 2026 ledger and the role of first-unit, equal-player
+and opportunity-weighted benchmarks unchanged.
+
 ## Chart membership and opportunity support
 
 A first-unit chart and the distribution of recorded dropbacks answer
