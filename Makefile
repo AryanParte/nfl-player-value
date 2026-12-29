@@ -121,7 +121,9 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/pregame_diagnostic.py tests/test_pregame_diagnostic.py \
  scripts/dropback_support.py scripts/pregame_followup.py \
  scripts/pregame_identity.py tests/test_pregame_followup.py \
- scripts/qb_weight_support.py tests/test_qb_weight_support.py
+ scripts/qb_weight_support.py tests/test_qb_weight_support.py \
+ scripts/qb_group_shifts.py scripts/pregame_revisions.py scripts/ten_game_support.py \
+ tests/test_ten_game_support.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
