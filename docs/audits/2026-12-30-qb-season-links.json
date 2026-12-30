@@ -1,0 +1,222 @@
+{
+  "code": {
+    "pregame_revisions.py": "4a8f12452e2e830f579803abbb00a5d085933b97989e22b24867c1f3db86da2f",
+    "qb_season_evidence.py": "691d6711f4ae628469cc7794807093e058d5212124eb1ea7eb75dbab3be71d8f",
+    "qb_season_graph.py": "88af690d958a09be49152802eaa8f821c17f4e8fa341171d6c3c8db5fc13cb23",
+    "qb_season_links.py": "7ce3f363434343ab1a7c1242cab34c31d07cb6079ca3c3b20a68b9de49697dd9",
+    "ten_game_support.py": "41803ee40d56a45ede28e6e8009f4f34aff19f4e05ec12735a6b3fde4b7a48cc"
+  },
+  "completed_games": 240,
+  "completion_policy": "clock-marker-schedule-v2",
+  "design_sha256": "9889fd3202e21842fd22ce36e826289454124af079c624fc08379213f33674ba",
+  "game_cutoff": "2026-12-29T14:01:26.888481+00:00",
+  "games_by_week": {
+    "1": 16,
+    "10": 14,
+    "11": 13,
+    "12": 16,
+    "13": 14,
+    "14": 15,
+    "15": 16,
+    "16": 16,
+    "2": 16,
+    "3": 16,
+    "4": 16,
+    "5": 15,
+    "6": 14,
+    "7": 14,
+    "8": 14,
+    "9": 15
+  },
+  "games_sha256": "855aa2471099f0acd49bf544fcaad3c15b0d69795e267ffd26e3eea52dbe3069",
+  "kind": "qb-season-links-v1",
+  "observation_sha256": "7dc0f4fd34ab086e8eafd54356b9767152914a95b010343ba58544e17a71a591",
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "reconciled_links": 721,
+  "results": {
+    "all_named": {
+      "actors": 104,
+      "components": 28,
+      "links_needed": 27,
+      "multi_team": 4,
+      "size_histogram": {
+        "1": 25,
+        "2": 2,
+        "3": 1
+      },
+      "supported_team_pairs": 5,
+      "team_pairs": 496,
+      "team_rank": 4
+    },
+    "ambiguous_player_weeks": 0,
+    "chart": {
+      "cells": {
+        "supported": 480
+      },
+      "chart_reasons": {},
+      "listed_qbs": 49,
+      "supported_mass": "1"
+    },
+    "conflicting_events": 0,
+    "contrasts": {
+      "actors": 80,
+      "equal_positive": {
+        "invariant_pairs": [
+          0,
+          0
+        ],
+        "invariant_totals": [
+          0,
+          0
+        ]
+      },
+      "first": {
+        "invariant_pairs": [
+          0,
+          0
+        ],
+        "invariant_totals": [
+          0,
+          0
+        ]
+      },
+      "isolated_listings": 0,
+      "known_groups": 28,
+      "missing_first_mass": "0",
+      "opportunity": {
+        "invariant_pairs": [
+          0,
+          0
+        ],
+        "invariant_totals": [
+          0,
+          0
+        ]
+      },
+      "pairs": 3160
+    },
+    "flagged": 17545,
+    "minimum_components_with_unknowns": 27,
+    "named": {
+      "actors": {
+        "non_qb": 24,
+        "qb": 80
+      },
+      "events": {
+        "non_qb": 28,
+        "qb": 17516
+      }
+    },
+    "primary": {
+      "actors": 80,
+      "components": 28,
+      "links_needed": 27,
+      "multi_team": 4,
+      "size_histogram": {
+        "1": 25,
+        "2": 2,
+        "3": 1
+      },
+      "supported_team_pairs": 5,
+      "team_pairs": 496,
+      "team_rank": 4
+    },
+    "roster_movers_by_supported_teams": {
+      "multiple": 4,
+      "one": 5,
+      "zero": 7
+    },
+    "roster_only": {
+      "actors": 124,
+      "components": 15,
+      "links_needed": 14,
+      "multi_team": 16,
+      "size_histogram": {
+        "1": 12,
+        "10": 1,
+        "2": 1,
+        "8": 1
+      },
+      "supported_team_pairs": 74,
+      "team_pairs": 496,
+      "team_rank": 17
+    },
+    "stress": {
+      "remove_game": {
+        "deletions": 240,
+        "rank_losses": 2,
+        "worst_loss": 1
+      },
+      "remove_qb": {
+        "deletions": 80,
+        "rank_losses": 4,
+        "worst_loss": 1
+      },
+      "team_specific_qb": {
+        "actors": 84,
+        "components": 32,
+        "links_needed": 31,
+        "multi_team": 0,
+        "size_histogram": {
+          "1": 32
+        },
+        "supported_team_pairs": 0,
+        "team_pairs": 496,
+        "team_rank": 0
+      }
+    },
+    "unknown_flags": 0,
+    "unresolved_links": 1
+  },
+  "retrospective": true,
+  "season": 2026,
+  "sources": {
+    "depth_charts": {
+      "raw": "8f2c1ffd5cbc3887fbba24d24c69cf1d63c3206744351ff633a1fc71ae160e44",
+      "receipt": "f871b0c66eae986d359e8bc8098e804309a60177e3310ca4596dae63d2198a02",
+      "retrieval": {
+        "data": "2026-12-29T13:49:48.957868+00:00",
+        "license": "2026-12-29T14:01:26.888481+00:00",
+        "metadata": "2026-12-29T13:49:47.545647+00:00"
+      },
+      "revision": "05bc9ba6c4f9d9233960f3fb59a3b1c4e8ef74b8",
+      "updated": "2026-12-29T07:01:40Z"
+    },
+    "pbp": {
+      "raw": "6a37f1510522eebcc18cca30ab9dcd9c0c88cd9d089feacfefe41812871105e8",
+      "receipt": "3aacffe6318519400bd406d9c7e82d9eb9cb4e54e2b9526945744a8d0bf9803e",
+      "retrieval": {
+        "data": "2026-12-29T13:49:47.344000+00:00",
+        "license": "2026-12-29T13:49:49.006833+00:00",
+        "metadata": "2026-12-29T13:49:46.286981+00:00"
+      },
+      "revision": "05bc9ba6c4f9d9233960f3fb59a3b1c4e8ef74b8",
+      "updated": "2026-12-29T10:01:25Z"
+    },
+    "schedules": {
+      "raw": "e74c93879787fc407d80e6bca90d8fb3c68bedb34f14b97cec908e29d4b1fd0b",
+      "receipt": "e70b58f3e7ad52cf347845d42a145d11caa24b5acff710f40dabc7422e150653",
+      "retrieval": {
+        "data": "2026-12-29T13:33:34.339565+00:00",
+        "license": "2026-12-29T13:33:34.686048+00:00",
+        "metadata": "2026-12-29T13:33:33.848314+00:00"
+      },
+      "revision": "05bc9ba6c4f9d9233960f3fb59a3b1c4e8ef74b8",
+      "updated": "2026-12-29T13:16:03Z"
+    },
+    "weekly_rosters": {
+      "raw": "dbfc66aa53d106c9c97e388bf8b446f51dc0357c514a48656348599cabefe092",
+      "receipt": "80aecc5ea929ab7c7e25fd89e87a2b5263fe6b031c6582bdb25da6617555b6c3",
+      "retrieval": {
+        "data": "2026-12-30T14:47:56.257679+00:00",
+        "license": "2026-12-30T14:47:56.835025+00:00",
+        "metadata": "2026-12-30T14:47:55.912768+00:00"
+      },
+      "revision": "9b5bc0d51153257926a150f01b43d27770f11f5d",
+      "updated": "2026-12-30T07:04:11Z"
+    }
+  },
+  "team_games": 480,
+  "through_week": 16
+}
