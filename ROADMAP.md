@@ -2,6 +2,22 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 30 — assess whether QB estimates travel to a new team
+
+1. Verify all [48 receipts](docs/audits/gradient-confirmation-v1.jsonl)
+   and persisted objects before batch 48. Continue the blinded
+   confirmation within capacity. Require a full pass before a
+   separately frozen transfer, further numerical checks and calibration.
+2. The [season check](docs/QB_SEASON_LINKS_RESULTS.md) found only
+   four cross-team QBs with recorded plays. Before inspecting historical
+   moves, freeze seasons, chronology, independent units and a feasibility
+   decision for a historical comparison of a pre-move QB signal against
+   a team/context control. Count eligible moves and clusters first.
+   Keep Week 10 scoring sealed. Prediction cannot identify causal credit.
+3. Seek independent stint and defensive assignment evidence. Reconcile
+   nine unallocated sacks in the deployed Week 16 view. Keep the last
+   valid publication and scoring gates intact across independent refreshes.
+
 ## December 29 — test what evidence separates QB and team credit
 
 1. Recheck the [45 receipts](docs/audits/gradient-confirmation-v1.jsonl)

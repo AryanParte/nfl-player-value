@@ -9,7 +9,22 @@ are unchanged. A successful deployment cannot substitute for attribution evidenc
 
 ## Activation and access
 
-**December 2 current state: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
+**December 30 verification.** The [December 29 scheduled run](https://github.com/AryanParte/nfl-player-value/actions/runs/52625273589)
+on main `c1e97cb` passed restore, real-release Chromium, remote
+retention, independent download and replay, and Pages publication.
+The [retained release](https://github.com/AryanParte/nfl-player-value/releases/tag/explorer-2026-49b00963a1ea2d2081798350f67d630c51f820998719036e38bda4cdccffd587)
+and the live Explorer snapshot have distinct identifiers.
+
+We downloaded [the live pointer](https://aryanparte.github.io/nfl-player-value/data/latest.json)
+and verified the SHA-256 of the referenced bytes against
+`6a1842ab673ef403bab02ee4ca744c9ab6fa5e4e7ad586320421efb597a6df31`.
+The snapshot at 22:26:01 UTC December 29 covers Week 16, 240 games
+and 660 player rows. All rows have null CAVAA and ranking readiness
+is false. Nine flagged sacks remain unallocated. The independent
+refresh recovered after the December 25 source gap. No manual
+deployment or schedule change was needed.
+
+**December 2 verification: the [Defense Explorer is live](https://aryanparte.github.io/nfl-player-value/).**
 [Scheduled run 46896576991](https://github.com/AryanParte/nfl-player-value/actions/runs/46896576991)
 succeeds on main `e24b0b3`. Its build restores the previous retained candidate and
 passes real-release Chromium tests; publication passes readiness, immutable remote
