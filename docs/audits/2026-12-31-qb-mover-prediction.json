@@ -1,0 +1,549 @@
+{
+  "code": {
+    "qb_math.py": "41646fd632160990d179e86f2ee96d4c5b605c85028d96fa3a5b776008a29588",
+    "qb_mover_study.py": "e989b1f21120311cb4335a0080e02988b50afb981b4c6be62a136bbadf5131f4",
+    "qb_recovery.py": "cea1e73e4257cdb8de4cd111be1a3b7cf505ed11c49ae773a5ce8662d0c6991e"
+  },
+  "counts_sha256": "336d2a23169d3ec4757f44e395820e19506c4f2aa467e7927d51f50e69815a95",
+  "kind": "qb-mover-prediction-v1",
+  "primary_window": "2026",
+  "ranking_ready": false,
+  "recovery_settings_sha256": "308911003cb9faa21f2d347cb7526dde3faa3575efc8356138f063f8e0659cb8",
+  "retrospective": true,
+  "uncertainty_calibrated": false,
+  "versions": {
+    "numpy": "2.2.6",
+    "python": "3.13.2",
+    "scipy": "1.15.3"
+  },
+  "windows": {
+    "2025": {
+      "delete_one": {
+        "block": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.07208401694928757
+            ],
+            "maximum": -0.0007506310118622747,
+            "minimum": -0.07208401694928757,
+            "nonnegative": 0
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              -0.015831975000028864
+            ],
+            "maximum": 0.002320939425639462,
+            "minimum": -0.015831975000028864,
+            "nonnegative": 1
+          },
+          "units": 2
+        },
+        "destination": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.009918099195054996
+            ],
+            "maximum": -0.003315167069297294,
+            "minimum": -0.02077641806317599,
+            "nonnegative": 0
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              0.00022531113285932566
+            ],
+            "maximum": 0.003173362073167115,
+            "minimum": -0.0061141482655768615,
+            "nonnegative": 9
+          },
+          "units": 14
+        },
+        "game": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.00924727794004359
+            ],
+            "maximum": -0.0028453683672529668,
+            "minimum": -0.02077641806317599,
+            "nonnegative": 0
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              0.000717938650120143
+            ],
+            "maximum": 0.0033096339779281232,
+            "minimum": -0.0061141482655768615,
+            "nonnegative": 24
+          },
+          "units": 39
+        },
+        "qb": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.009918099195054996
+            ],
+            "maximum": -0.003315167069297294,
+            "minimum": -0.02077641806317599,
+            "nonnegative": 0
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              0.00022531113285932566
+            ],
+            "maximum": 0.003173362073167115,
+            "minimum": -0.0061141482655768615,
+            "nonnegative": 10
+          },
+          "units": 16
+        }
+      },
+      "fits": {
+        "joint": {
+          "boundary_groups": [],
+          "model_sha256": "7223ae0d06ee98e948d65b7523aff46bfaa9af17d61ac39770ddae4ba7840af9",
+          "optimizer_attempts": [
+            {
+              "converged": true,
+              "iterations": 19,
+              "objective": 18041.322666216776,
+              "start": 10.0
+            },
+            {
+              "converged": true,
+              "iterations": 24,
+              "objective": 18041.196104959246,
+              "start": 100.0
+            },
+            {
+              "converged": true,
+              "iterations": 10,
+              "objective": 18041.196104936447,
+              "start": 1000.0
+            }
+          ],
+          "predictions_sha256": "5f8b621e9bc99db95c4346b6116bc5b97bfbfd431e07a533f67c34e8aa5af44d",
+          "unseen": {
+            "game": 6559,
+            "qb": 1183
+          },
+          "variance_ratios": {
+            "defense": 5892.7107906820265,
+            "game": 877.9729912664585,
+            "offense": 379.50143338356395,
+            "qb": 387.9214937340927
+          }
+        },
+        "team": {
+          "boundary_groups": [],
+          "model_sha256": "3b34a14701e6276fb3d08e8ea49fa198b36c3f5588200372f0b024d5dbcd6b29",
+          "optimizer_attempts": [
+            {
+              "converged": true,
+              "iterations": 18,
+              "objective": 18043.930204585755,
+              "start": 10.0
+            },
+            {
+              "converged": true,
+              "iterations": 24,
+              "objective": 18043.930204564764,
+              "start": 100.0
+            },
+            {
+              "converged": true,
+              "iterations": 9,
+              "objective": 18043.9302045727,
+              "start": 1000.0
+            }
+          ],
+          "predictions_sha256": "5372205927136b54ec6233267fb1f9f60169999d04820c03dd8cdd81d1a63e16",
+          "unseen": {
+            "game": 6559
+          },
+          "variance_ratios": {
+            "defense": 4506.914318735722,
+            "game": 704.5331387927347,
+            "offense": 251.22395464847386
+          }
+        }
+      },
+      "mover_qb_expansion": {
+        "mean_squared_qb_shift": 0.0006456680951362483,
+        "twice_mean_shift_times_residual": 0.0005938429727054516
+      },
+      "stable_descriptive_gain": false,
+      "strata": {
+        "mover": {
+          "equal_qb_mse": {
+            "joint": 2.827215035605474,
+            "team": 2.836882339859514,
+            "without_qb": 2.8271632104830426
+          },
+          "equal_qb_mse_delta": {
+            "joint_minus_team": -0.009667304254040436,
+            "joint_minus_without_qb": 5.182512243092144e-05,
+            "without_qb_minus_team": -0.009719129376471358
+          },
+          "equal_qb_rmse": {
+            "joint": 1.6814324356350077,
+            "team": 1.6843047051705087,
+            "without_qb": 1.6814170245608442
+          },
+          "joint_vs": {
+            "team": {
+              "higher": 8,
+              "lower": 8,
+              "tied": 0
+            },
+            "without_qb": {
+              "higher": 8,
+              "lower": 8,
+              "tied": 0
+            }
+          },
+          "plays": 1226,
+          "pooled_rmse": {
+            "joint": 1.6209642918793958,
+            "team": 1.6225756281529422,
+            "without_qb": 1.621121546296668
+          },
+          "qbs": 16
+        },
+        "returning": {
+          "equal_qb_mse": {
+            "joint": 2.3366818630588413,
+            "team": 2.335425921090325,
+            "without_qb": 2.3331907612913723
+          },
+          "equal_qb_mse_delta": {
+            "joint_minus_team": 0.001255941968515906,
+            "joint_minus_without_qb": 0.0034911017674685322,
+            "without_qb_minus_team": -0.002235159798952626
+          },
+          "equal_qb_rmse": {
+            "joint": 1.5286209023361028,
+            "team": 1.5282100382769135,
+            "without_qb": 1.5274785632837444
+          },
+          "joint_vs": {
+            "team": {
+              "higher": 19,
+              "lower": 10,
+              "tied": 0
+            },
+            "without_qb": {
+              "higher": 17,
+              "lower": 12,
+              "tied": 0
+            }
+          },
+          "plays": 4150,
+          "pooled_rmse": {
+            "joint": 1.5862236440833068,
+            "team": 1.5860307193843663,
+            "without_qb": 1.5844090282845
+          },
+          "qbs": 29
+        },
+        "unseen": {
+          "equal_qb_mse": {
+            "joint": 3.9183641498922426,
+            "team": 3.9226939970709642,
+            "without_qb": 3.9183641498922426
+          },
+          "equal_qb_mse_delta": {
+            "joint_minus_team": -0.004329847178721583,
+            "joint_minus_without_qb": 0.0,
+            "without_qb_minus_team": -0.004329847178721583
+          },
+          "equal_qb_rmse": {
+            "joint": 1.979485829677051,
+            "team": 1.9805792074721384,
+            "without_qb": 1.979485829677051
+          },
+          "joint_vs": {
+            "team": {
+              "higher": 9,
+              "lower": 6,
+              "tied": 0
+            },
+            "without_qb": {
+              "higher": 0,
+              "lower": 0,
+              "tied": 15
+            }
+          },
+          "plays": 1183,
+          "pooled_rmse": {
+            "joint": 1.6372007481269524,
+            "team": 1.6368708478065093,
+            "without_qb": 1.6372007481269524
+          },
+          "qbs": 15
+        }
+      },
+      "test_sha256": "f0f73d9eb0c3e1f11e54261de4b1e3185e0b9068d330cc0fd044dcc330f96574",
+      "training_sha256": "821d8a215a6809e5ddd73fc1811238ef93db7a94a85f630a31ea6f7dc7ee294a"
+    },
+    "2026": {
+      "delete_one": {
+        "block": {
+          "empty": 1,
+          "joint_minus_team": null,
+          "joint_minus_without_qb": null,
+          "units": 1
+        },
+        "destination": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.008307740819307102
+            ],
+            "maximum": 0.008013664012416257,
+            "minimum": -0.0195183155616651,
+            "nonnegative": 1
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              -0.004180362480456325
+            ],
+            "maximum": 0.002504678659009061,
+            "minimum": -0.007232230997158559,
+            "nonnegative": 1
+          },
+          "units": 12
+        },
+        "game": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.007531119843328489
+            ],
+            "maximum": 0.00898868062989469,
+            "minimum": -0.019732097896242057,
+            "nonnegative": 1
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              -0.0038176760373253016
+            ],
+            "maximum": 0.002504678659009061,
+            "minimum": -0.006598884639356521,
+            "nonnegative": 1
+          },
+          "units": 37
+        },
+        "qb": {
+          "empty": 0,
+          "joint_minus_team": {
+            "after_largest_exposure": [
+              -0.008307740819307102
+            ],
+            "maximum": 0.008013664012416257,
+            "minimum": -0.0195183155616651,
+            "nonnegative": 1
+          },
+          "joint_minus_without_qb": {
+            "after_largest_exposure": [
+              -0.004180362480456325
+            ],
+            "maximum": 0.002504678659009061,
+            "minimum": -0.006598884639356521,
+            "nonnegative": 1
+          },
+          "units": 13
+        }
+      },
+      "fits": {
+        "joint": {
+          "boundary_groups": [],
+          "model_sha256": "d8b329606d1922cc564fc4a9965f51718d792cf8a206ff9a5099378cda0ece1b",
+          "optimizer_attempts": [
+            {
+              "converged": true,
+              "iterations": 23,
+              "objective": 18095.45784091759,
+              "start": 10.0
+            },
+            {
+              "converged": true,
+              "iterations": 13,
+              "objective": 18095.457840917792,
+              "start": 100.0
+            },
+            {
+              "converged": true,
+              "iterations": 11,
+              "objective": 18095.45784091748,
+              "start": 1000.0
+            }
+          ],
+          "predictions_sha256": "b8984741c5953f2d195c96f332e4002b0713de76c4a1f9ef3b59a5b9c01e0856",
+          "unseen": {
+            "game": 6441,
+            "qb": 702
+          },
+          "variance_ratios": {
+            "defense": 309.4418651195616,
+            "game": 495.09030404899136,
+            "offense": 334.9136791573927,
+            "qb": 338.9742308645283
+          }
+        },
+        "team": {
+          "boundary_groups": [],
+          "model_sha256": "c25e31149dcf77f1212d106b4fb8fafc6dc5eed6ab9335de80b4d9b37d0b9384",
+          "optimizer_attempts": [
+            {
+              "converged": true,
+              "iterations": 17,
+              "objective": 18097.52551475545,
+              "start": 10.0
+            },
+            {
+              "converged": true,
+              "iterations": 11,
+              "objective": 18097.525514770867,
+              "start": 100.0
+            },
+            {
+              "converged": true,
+              "iterations": 9,
+              "objective": 18097.525514755464,
+              "start": 1000.0
+            }
+          ],
+          "predictions_sha256": "ccba8e3e0e4246edb372dc75a68e265de747b1ec8052e1e73e2d6e1ac57edf51",
+          "unseen": {
+            "game": 6441
+          },
+          "variance_ratios": {
+            "defense": 318.3512288830891,
+            "game": 449.96036589976353,
+            "offense": 241.5824125804921
+          }
+        }
+      },
+      "mover_qb_expansion": {
+        "mean_squared_qb_shift": 0.0010933300823294423,
+        "twice_mean_shift_times_residual": 0.00494007166523824
+      },
+      "stable_descriptive_gain": false,
+      "strata": {
+        "mover": {
+          "equal_qb_mse": {
+            "joint": 1.5789765163728762,
+            "team": 1.5865185403711168,
+            "without_qb": 1.582823257955785
+          },
+          "equal_qb_mse_delta": {
+            "joint_minus_team": -0.007542023998240879,
+            "joint_minus_without_qb": -0.003846741582908815,
+            "without_qb_minus_team": -0.003695282415332064
+          },
+          "equal_qb_rmse": {
+            "joint": 1.2565733231184228,
+            "team": 1.259570776245272,
+            "without_qb": 1.2581030394827704
+          },
+          "joint_vs": {
+            "team": {
+              "higher": 8,
+              "lower": 5,
+              "tied": 0
+            },
+            "without_qb": {
+              "higher": 7,
+              "lower": 6,
+              "tied": 0
+            }
+          },
+          "plays": 1172,
+          "pooled_rmse": {
+            "joint": 1.286108138402242,
+            "team": 1.2850033234929277,
+            "without_qb": 1.2845401494407869
+          },
+          "qbs": 13
+        },
+        "returning": {
+          "equal_qb_mse": {
+            "joint": 1.7012735104245893,
+            "team": 1.6981451351772718,
+            "without_qb": 1.6970561368329962
+          },
+          "equal_qb_mse_delta": {
+            "joint_minus_team": 0.0031283752473173975,
+            "joint_minus_without_qb": 0.0042173735915931355,
+            "without_qb_minus_team": -0.0010889983442757378
+          },
+          "equal_qb_rmse": {
+            "joint": 1.3043287585668688,
+            "team": 1.3031289787190183,
+            "without_qb": 1.3027110718931485
+          },
+          "joint_vs": {
+            "team": {
+              "higher": 20,
+              "lower": 15,
+              "tied": 0
+            },
+            "without_qb": {
+              "higher": 18,
+              "lower": 17,
+              "tied": 0
+            }
+          },
+          "plays": 4567,
+          "pooled_rmse": {
+            "joint": 1.2765331629684216,
+            "team": 1.276193406506324,
+            "without_qb": 1.2758678683329105
+          },
+          "qbs": 35
+        },
+        "unseen": {
+          "equal_qb_mse": {
+            "joint": 1.4108435657595648,
+            "team": 1.4330463477403919,
+            "without_qb": 1.4108435657595648
+          },
+          "equal_qb_mse_delta": {
+            "joint_minus_team": -0.02220278198082706,
+            "joint_minus_without_qb": 0.0,
+            "without_qb_minus_team": -0.02220278198082706
+          },
+          "equal_qb_rmse": {
+            "joint": 1.1877893608546781,
+            "team": 1.197099138643242,
+            "without_qb": 1.1877893608546781
+          },
+          "joint_vs": {
+            "team": {
+              "higher": 4,
+              "lower": 9,
+              "tied": 0
+            },
+            "without_qb": {
+              "higher": 0,
+              "lower": 0,
+              "tied": 13
+            }
+          },
+          "plays": 702,
+          "pooled_rmse": {
+            "joint": 1.2320146521107669,
+            "team": 1.2355607333304972,
+            "without_qb": 1.2320146521107669
+          },
+          "qbs": 13
+        }
+      },
+      "test_sha256": "e4b805aacf335d76e7e54aaf71c825bd641d73938c5bd0cecd916faf84373325",
+      "training_sha256": "e3f383a7abf2c7b275a9addeee0e1f83c4c85da72a2bf1cc75f1f0c794c95546"
+    }
+  }
+}
