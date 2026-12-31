@@ -2,6 +2,19 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Cross-season QB prediction
+
+The [mover diagnostic](QB_MOVER_RESULTS.md) fixes the previous year's
+team and QB effects before prediction. A verified dropback on a team
+absent from that QB's prior dropbacks counts as a move if he had a
+prior observation elsewhere. Compare adding a QB to the fitted model
+with subtracting just his term from the joint forecast. This separates
+the direct prediction change from re-estimation of other coefficients.
+Neither quantity is a season contribution. The loss gives each mover
+equal weight, with pooled play error reported alongside it. This has
+no effect on first-unit benchmark membership, qualification or signed
+cumulative accounting.
+
 ## Cross-team evidence
 
 In the [season study](QB_SEASON_LINKS_RESULTS.md) a QB connects two

@@ -2,6 +2,21 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 31 — test recovery of cumulative credit on the actual workload structure
+
+1. Preserve the failed [prediction comparison](docs/QB_MOVER_RESULTS.md).
+   Predeclare new synthetic outcomes on the observed QB/team exposure
+   structure. Include team-only and portable QB signals, blinded seeds,
+   signed cumulative first-unit contrasts and both benchmark sensitivities.
+   Specify false-credit and contrast recovery diagnostics before fitting.
+   Do not change workload thresholds, tune on these windows or open Week 10.
+2. Verify all 51 blinded receipts before batch 51. Keep the numerical
+   verdict pending through all 112 batches. A pass would permit a
+   separately frozen archived transfer before calibration and review.
+3. Continue independent participation and defensive assignment work.
+   Keep the nine unallocated sacks visible and verify the next independent
+   refresh. No scores, player rank changes or ranked history until admission.
+
 ## December 30 — assess whether QB estimates travel to a new team
 
 1. Verify all [48 receipts](docs/audits/gradient-confirmation-v1.jsonl)
