@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 from nfl_value import qb_math
+from scripts import qb_mover_influence as influence
 from scripts import qb_mover_study as study
 from test_qb_math import plan, rows
 
@@ -111,6 +112,32 @@ class StudyTests(unittest.TestCase):
         self.assertEqual(out[0]["predicted_epa"], 0.75)
         result = study.paired(dict(r, offense_epa=-1), dict(out[0], predicted_epa=0), out[0])
         self.assertEqual(result.error_squared, dict(joint=1.75**2, without_qb=0.25**2, team=1))
+
+    def test_sparse_reversal_masks_and_signed_weighting_gap(self):
+        rare = study.paired(*observation("a", "A", "g1", 3, 0, 0, 3))
+        common = study.paired(*observation("b", "B", "g2", 0, 0, 0, 2))
+        sample = [rare] + [common] * 4
+        labels = {"a": "a", "b": "a"}
+        report = dict(strata=dict(mover=study.summary(sample)), **study.sensitivity(sample, labels))
+        info = influence.trace(sample, labels, {"a": 12, "b": 8}, report)
+        self.assertEqual(
+            info["common"], dict(plays=1, qbs=1, games=1, destinations=1, workloads=[[12, 1]])
+        )
+        self.assertEqual(info["reversals"]["qb"]["shared"], 1)
+        self.assertEqual(info["reversals"]["block"]["empty"], 1)
+        for k in study.PRIMARY:
+            self.assertAlmostEqual(info["weighting_gap"]["intersection_qbs"][k], -2.7)
+            self.assertAlmostEqual(info["weighting_gap"]["others"][k], -1.2)
+        report["delete_one"]["game"]["joint_minus_team"]["maximum"] += 0.02
+        with self.assertRaisesRegex(ValueError, "reconcile"):
+            influence.trace(sample, labels, {"a": 12, "b": 8}, report)
+
+    def test_no_reversals_do_not_create_a_spurious_common_set(self):
+        sample = [study.paired(*observation(q, q, q, 1, 0, 0, 1)) for q in ("a", "b")]
+        labels = {"a": "a", "b": "b"}
+        report = dict(strata=dict(mover=study.summary(sample)), **study.sensitivity(sample, labels))
+        info = influence.trace(sample, labels, {"a": 3, "b": 6}, report)
+        self.assertEqual(info["common"]["plays"], 0)
 
     def test_changed_counts_stop_before_fit(self):
         with (

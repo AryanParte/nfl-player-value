@@ -128,7 +128,7 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  tests/test_qb_season_links.py \
  scripts/qb_link_strength.py tests/test_qb_link_strength.py \
  scripts/qb_mover_cohort.py scripts/qb_mover_data.py tests/test_qb_mover_cohort.py \
- scripts/qb_mover_study.py tests/test_qb_mover_study.py
+ scripts/qb_mover_study.py scripts/qb_mover_influence.py tests/test_qb_mover_study.py
 
 python-quality:
 	$(PYTHON) -m ruff check src scripts tests
