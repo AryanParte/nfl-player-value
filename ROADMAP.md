@@ -2,6 +2,21 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## January 1, 2027 — test what information is available about teammates
+
+1. Retain the [negative decision](docs/QB_CREDIT_RECOVERY_RESULTS.md).
+   Freeze a structural audit of the five pregame offensive line slots
+   and weekly identities. Count changes within the same QB and offense
+   and distinguish timely evidence from reconstructed charts. Verify
+   actual participation separately before interpreting personnel as
+   protection. Do not tune on the consumed simulations or Week 10.
+2. Verify all 53 confirmation receipts before batch 53. Preserve
+   the original 112-batch requirement and archive transfer, numerical
+   validation, calibration and position gates.
+3. Continue the participation and defense workstreams. Resolve the
+   missing assignments and chart gaps in the Week 16 Explorer and
+   check the next production refresh independently of development.
+
 ## December 31 — test recovery of cumulative credit on the actual workload structure
 
 1. Preserve the failed [prediction comparison](docs/QB_MOVER_RESULTS.md).

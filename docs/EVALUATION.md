@@ -1,5 +1,16 @@
 # Evaluation and release gates
 
+The [January 1 diagnostic](QB_CREDIT_RECOVERY_RESULTS.md) requires
+paired recovery on team-only and portable QB simulations, with the
+synthetic season as the independent unit. Unrestricted offense
+intercepts fail the joint improvement rule. Report estimated and
+known-variance errors separately. Preserve failures and boundary
+estimates. The loss of coverage in the hypothetical
+contaminated measurement case calls for an explicit shared-signal
+check on proposed context features. These experiments leave the
+blinded numerical study, archived transfer, 192-fit calibration and
+individual admission requirements intact.
+
 The [mover design](QB_MOVER_DESIGN.md) tests prior-season terms
 against two comparators. Require lower equal-QB MSE against both
 overall and after every single QB, destination, game and connected

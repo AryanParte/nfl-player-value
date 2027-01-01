@@ -1,5 +1,21 @@
 # Project status
 
+## January 1, 2027 — the QB adjustment trades false credit for lost signal
+
+The [paired simulation](docs/QB_CREDIT_RECOVERY_RESULTS.md) on Week 16
+workloads found lower false-credit RMSE under unrestricted offense
+effects (6.03 to 3.78 EP) but higher error when synthetic QB value
+was present (43.53 to 65.29 EP). The direction holds across all three
+benchmarks. Adding a team measurement containing the QB signal erased
+the simulated benefit of independent evidence. Only 9,949 of 17,516
+plays had an earlier-week comparison QB on that offense.
+
+Keep all 17 modules unavailable. Next assess verified line changes
+within QB and offense. The independent Explorer remains descriptive.
+The blinded numerical study records 3,392 of 7,168 trials. Verify
+53 receipts before batch 53. See the
+[learning report](docs/learning/2027-01-01.md).
+
 ## December 31 — the QB prediction gain reverses under sparse observations
 
 The [mover study](docs/QB_MOVER_RESULTS.md) tested prior-season

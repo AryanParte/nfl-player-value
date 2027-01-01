@@ -2,6 +2,23 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## QB and offense credit under controlled outcomes
+
+The [paired diagnosis](QB_CREDIT_RECOVERY_RESULTS.md) replaces performance
+with synthetic outcomes at the observed 2026 workloads. Keep each player's
+signed cumulative contrast nᵢ(qᵢ − wᵀq), with first-unit, equal-player
+and opportunity-weighted w. Only the last rule forces the sum across
+players to zero. The benchmark component remains in the play accounting
+alongside the QB deviation, other effects and residual.
+
+A separate intercept for every offense can absorb both a constant team
+advantage and real QB performance. Any proposed team measurement must
+account for shared plays and the QB's own effect. A team average or a
+second use of other QBs' plays in the model does not provide independent
+support. Report strictly earlier observations separately from retrospective
+coverage and check that the roster or lineup evidence matches the claimed
+timing. Neither setup establishes causal attribution.
+
 ## Cross-season QB prediction
 
 The [mover diagnostic](QB_MOVER_RESULTS.md) fixes the previous year's
