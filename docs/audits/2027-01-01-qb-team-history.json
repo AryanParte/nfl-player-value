@@ -1,0 +1,115 @@
+{
+  "cells": 548,
+  "code_sha256": "da2bb1a17a667331e240f0840748645d09a7409e3f0b3f52e1e0be1a4e4b8989",
+  "credit_sha256": "c9ca4ec7853ba27acdde59bf3e2b8318cc47f4a9b9cb52c939a32b81a2eb01a8",
+  "design_sha256": "37527a345893d832423ff07f0411e756e99dd6305f8c5061c57bb6b7911ed2aa",
+  "kind": "qb-team-history-v1",
+  "plays": 17516,
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "retrospective": true,
+  "views": {
+    "all": {
+      "comparison_games": {
+        "maximum": 15,
+        "median": 5.0,
+        "minimum": 0
+      },
+      "comparison_plays": {
+        "maximum": 603,
+        "median": 141.0,
+        "minimum": 0
+      },
+      "comparison_qbs": {
+        "maximum": 5,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "focal_qbs": {
+        "all": 78,
+        "none": 2,
+        "some": 0
+      },
+      "supported": {
+        "cells": 518,
+        "plays": 16432
+      },
+      "survives_any_one_game": {
+        "cells": 428,
+        "plays": 13066
+      },
+      "survives_any_one_qb": {
+        "cells": 238,
+        "plays": 7004
+      }
+    },
+    "different_game": {
+      "comparison_games": {
+        "maximum": 14,
+        "median": 5.0,
+        "minimum": 0
+      },
+      "comparison_plays": {
+        "maximum": 566,
+        "median": 141.0,
+        "minimum": 0
+      },
+      "comparison_qbs": {
+        "maximum": 5,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "focal_qbs": {
+        "all": 72,
+        "none": 2,
+        "some": 6
+      },
+      "supported": {
+        "cells": 512,
+        "plays": 16239
+      },
+      "survives_any_one_game": {
+        "cells": 423,
+        "plays": 12918
+      },
+      "survives_any_one_qb": {
+        "cells": 233,
+        "plays": 6888
+      }
+    },
+    "earlier_week": {
+      "comparison_games": {
+        "maximum": 14,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "comparison_plays": {
+        "maximum": 559,
+        "median": 4.0,
+        "minimum": 0
+      },
+      "comparison_qbs": {
+        "maximum": 5,
+        "median": 1.0,
+        "minimum": 0
+      },
+      "focal_qbs": {
+        "all": 44,
+        "none": 6,
+        "some": 30
+      },
+      "supported": {
+        "cells": 335,
+        "plays": 9949
+      },
+      "survives_any_one_game": {
+        "cells": 241,
+        "plays": 6615
+      },
+      "survives_any_one_qb": {
+        "cells": 106,
+        "plays": 2998
+      }
+    }
+  }
+}

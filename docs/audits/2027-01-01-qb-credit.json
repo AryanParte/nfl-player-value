@@ -1,0 +1,406 @@
+{
+  "code": {
+    "qb_credit_inputs.py": "94157ee2052c8d0ccc93fde9bd7be53c06ffcc5332316509e60d418fc6e8abc9",
+    "qb_credit_math.py": "fd1d9242cea25cce1cf0611fd8e64bb87aa01b0f4102e2c938e73a3fad25416b",
+    "qb_credit_study.py": "970dab85938865cc84b1b8b40c51a29d6786ca77009dd402fbeba3c69e96e7cf"
+  },
+  "design_sha256": "88eed886b10fe87147246ee6d57f1721ab93672474ff8b333f86c4e20f9ffcc6",
+  "free_offense_promising": false,
+  "identification_stress": {
+    "benchmarks": {
+      "equal_player": {
+        "distance_ep": 44.91595453072605,
+        "worst_world_lower_bound_ep": 22.457977265363024
+      },
+      "first_unit": {
+        "distance_ep": 44.629569216902915,
+        "worst_world_lower_bound_ep": 22.314784608451458
+      },
+      "opportunity_weighted": {
+        "distance_ep": 44.612756627510315,
+        "worst_world_lower_bound_ep": 22.306378313755157
+      }
+    },
+    "components": 28
+  },
+  "kind": "synthetic-qb-credit-v1",
+  "known_variance": {
+    "free_offense": {
+      "equal_player": {
+        "components_mse": {
+          "defense": 4.334494610395163,
+          "game": 54.438402640326125,
+          "offense": 6.084901203851103e-26,
+          "play_noise": 413.99053739809517,
+          "qb": 3602.560473564322
+        },
+        "portable_rmse": 63.83826366853299,
+        "portable_zero_rmse": 75.25697200882786,
+        "team_only_rmse": 21.74312384752514
+      },
+      "first_unit": {
+        "components_mse": {
+          "defense": 4.257407558475623,
+          "game": 53.357981355792596,
+          "offense": 5.986426093812978e-26,
+          "play_noise": 403.01694282334375,
+          "qb": 3544.884353580272
+        },
+        "portable_rmse": 63.28915140304761,
+        "portable_zero_rmse": 74.56370080876225,
+        "team_only_rmse": 21.46234683667217
+      },
+      "opportunity_weighted": {
+        "components_mse": {
+          "defense": 4.245762613811002,
+          "game": 53.278949722568576,
+          "offense": 5.982615844441751e-26,
+          "play_noise": 402.40537704797345,
+          "qb": 3542.5760395515535
+        },
+        "portable_rmse": 63.26536278988611,
+        "portable_zero_rmse": 74.52425395623953,
+        "team_only_rmse": 21.44598072796749
+      }
+    },
+    "joint": {
+      "equal_player": {
+        "components_mse": {
+          "defense": 14.148407005875447,
+          "game": 91.40773479083016,
+          "offense": 697.525822342772,
+          "play_noise": 305.8969161996457,
+          "qb": 579.9874115442784
+        },
+        "portable_rmse": 41.09703507411942,
+        "portable_zero_rmse": 75.25697200882786,
+        "team_only_rmse": 33.301334512885866
+      },
+      "first_unit": {
+        "components_mse": {
+          "defense": 13.904502901552018,
+          "game": 89.45176324084676,
+          "offense": 690.5082056860413,
+          "play_noise": 294.34269796200164,
+          "qb": 553.0815332539665
+        },
+        "portable_rmse": 40.51282146486972,
+        "portable_zero_rmse": 74.56370080876225,
+        "team_only_rmse": 32.987985233876316
+      },
+      "opportunity_weighted": {
+        "components_mse": {
+          "defense": 13.890080800797705,
+          "game": 89.36997311091088,
+          "offense": 690.032290675709,
+          "play_noise": 293.9404648624563,
+          "qb": 552.709469962806
+        },
+        "portable_rmse": 40.49620080220711,
+        "portable_zero_rmse": 74.52425395623953,
+        "team_only_rmse": 32.97321351415227
+      }
+    }
+  },
+  "paired_trials": 64,
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "reestimated": {
+    "portable": {
+      "benchmarks": {
+        "equal_player": {
+          "against_zero": {
+            "free_offense": {
+              "direction": "lower",
+              "mcse": 110.79631354424023,
+              "mean_mse_difference": -1611.9393614492974
+            },
+            "joint": {
+              "direction": "lower",
+              "mcse": 163.0891237239086,
+              "mean_mse_difference": -4011.1876017562213
+            }
+          },
+          "arms": {
+            "free_offense": {
+              "coverage": 0.937109375,
+              "coverage_mcse": 0.007903579947458184,
+              "mean_successful_fit_max_absolute_error_ep": 278.9079645829736,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 65.95641468253775,
+              "successful_fits": 64,
+              "trials_sha256": "e791e015a0fd99d99f3e351a40bc8613ec42bbde2718c3b1e23660b970a05915"
+            },
+            "joint": {
+              "coverage": 0.92421875,
+              "coverage_mcse": 0.006359866442440014,
+              "mean_successful_fit_max_absolute_error_ep": 178.26774025189314,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 44.1701301500002,
+              "successful_fits": 64,
+              "trials_sha256": "543d00bb00e1174955fa38e177759ba32ee503fe681730b6bfde4f21c45b8aae"
+            }
+          },
+          "free_minus_joint": {
+            "direction": "higher",
+            "mcse": 152.28859794305438,
+            "mean_mse_difference": 2399.2482403069243
+          },
+          "zero_rmse_ep": 77.2152057513556
+        },
+        "first_unit": {
+          "against_zero": {
+            "free_offense": {
+              "direction": "lower",
+              "mcse": 108.92838705753718,
+              "mean_mse_difference": -1569.380473908598
+            },
+            "joint": {
+              "direction": "lower",
+              "mcse": 160.7336418682872,
+              "mean_mse_difference": -3937.818821092532
+            }
+          },
+          "arms": {
+            "free_offense": {
+              "coverage": 0.93671875,
+              "coverage_mcse": 0.007729594833154079,
+              "mean_successful_fit_max_absolute_error_ep": 275.3508710493411,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 65.29474417207673,
+              "successful_fits": 64,
+              "trials_sha256": "05b56118a2d83eeb71225550c49eda5388f7258a15cefa7f953798776ed06f95"
+            },
+            "joint": {
+              "coverage": 0.9205078124999999,
+              "coverage_mcse": 0.007229578279995648,
+              "mean_successful_fit_max_absolute_error_ep": 172.65839873014286,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 43.53119880399592,
+              "successful_fits": 64,
+              "trials_sha256": "aa911123f178daa8a74dbed42977579fee588b083a75f357bd76466ca720937b"
+            }
+          },
+          "free_minus_joint": {
+            "direction": "higher",
+            "mcse": 151.15113013413543,
+            "mean_mse_difference": 2368.4383471839337
+          },
+          "zero_rmse_ep": 76.37266585896782
+        },
+        "opportunity_weighted": {
+          "against_zero": {
+            "free_offense": {
+              "direction": "lower",
+              "mcse": 108.54110436047554,
+              "mean_mse_difference": -1568.3330039860043
+            },
+            "joint": {
+              "direction": "lower",
+              "mcse": 160.12163963029238,
+              "mean_mse_difference": -3935.338842623598
+            }
+          },
+          "arms": {
+            "free_offense": {
+              "coverage": 0.937109375,
+              "coverage_mcse": 0.0077350764272287225,
+              "mean_successful_fit_max_absolute_error_ep": 274.4865779578945,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 65.27933311693873,
+              "successful_fits": 64,
+              "trials_sha256": "76f53918281cdd8ee5e78964f932f494f3e166f95268275bcf8f8c01d027c288"
+            },
+            "joint": {
+              "coverage": 0.920703125,
+              "coverage_mcse": 0.007005540242623822,
+              "mean_successful_fit_max_absolute_error_ep": 172.83235289207914,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 43.524538981529254,
+              "successful_fits": 64,
+              "trials_sha256": "66af48bdf1cb88fb7066d9be9290712e0d730ff85c298a6e10f02e8936106415"
+            }
+          },
+          "free_minus_joint": {
+            "direction": "higher",
+            "mcse": 151.03937863643048,
+            "mean_mse_difference": 2367.0058386375936
+          },
+          "zero_rmse_ep": 76.35263149478384
+        }
+      },
+      "boundaries": {
+        "free_offense": {},
+        "joint": {
+          "offense": 5
+        }
+      },
+      "failures": {
+        "free_offense": [],
+        "joint": []
+      }
+    },
+    "team_only": {
+      "benchmarks": {
+        "equal_player": {
+          "against_zero": {
+            "free_offense": {
+              "direction": "higher",
+              "mcse": 3.975185625284788,
+              "mean_mse_difference": 14.789914926614006
+            },
+            "joint": {
+              "direction": "higher",
+              "mcse": 9.700308622717664,
+              "mean_mse_difference": 37.036081597585195
+            }
+          },
+          "arms": {
+            "free_offense": {
+              "coverage": 1.0,
+              "coverage_mcse": 0.0,
+              "mean_successful_fit_max_absolute_error_ep": 9.819587853599057,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 3.845765843965803,
+              "successful_fits": 64,
+              "trials_sha256": "708aefdca80612992638bb4d8209cf2496d3acd580f5077ef0d31df27fa4de57"
+            },
+            "joint": {
+              "coverage": 0.999609375,
+              "coverage_mcse": 0.00027401264625476527,
+              "mean_successful_fit_max_absolute_error_ep": 12.859016105344498,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 6.085727696634577,
+              "successful_fits": 64,
+              "trials_sha256": "7235e3663c4f9b7ae3c895c6933a217ff9a022f8bdff2a16f92cf585490e8961"
+            }
+          },
+          "free_minus_joint": {
+            "direction": "lower",
+            "mcse": 6.794915398054754,
+            "mean_mse_difference": -22.246166670971185
+          },
+          "zero_rmse_ep": 0.0
+        },
+        "first_unit": {
+          "against_zero": {
+            "free_offense": {
+              "direction": "higher",
+              "mcse": 3.8723277092303716,
+              "mean_mse_difference": 14.300165184371727
+            },
+            "joint": {
+              "direction": "higher",
+              "mcse": 9.544130914596973,
+              "mean_mse_difference": 36.4122532486903
+            }
+          },
+          "arms": {
+            "free_offense": {
+              "coverage": 1.0,
+              "coverage_mcse": 0.0,
+              "mean_successful_fit_max_absolute_error_ep": 9.414782767063336,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 3.781555921095406,
+              "successful_fits": 64,
+              "trials_sha256": "800f2c7cfb8dd8caed06c56e80d0095b3107d0b4afe260878237144b96e27534"
+            },
+            "joint": {
+              "coverage": 0.999609375,
+              "coverage_mcse": 0.00027401264625476527,
+              "mean_successful_fit_max_absolute_error_ep": 12.642449720998524,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 6.034256644251245,
+              "successful_fits": 64,
+              "trials_sha256": "c6ae8bfba494190ebffb59521bce96bbad0303b93b16b861e2a0fcf2a0f90834"
+            }
+          },
+          "free_minus_joint": {
+            "direction": "lower",
+            "mcse": 6.728422524393854,
+            "mean_mse_difference": -22.112088064318574
+          },
+          "zero_rmse_ep": 0.0
+        },
+        "opportunity_weighted": {
+          "against_zero": {
+            "free_offense": {
+              "direction": "higher",
+              "mcse": 3.8641351378068567,
+              "mean_mse_difference": 14.297832733828848
+            },
+            "joint": {
+              "direction": "higher",
+              "mcse": 9.544698363385912,
+              "mean_mse_difference": 36.414104240016144
+            }
+          },
+          "arms": {
+            "free_offense": {
+              "coverage": 1.0,
+              "coverage_mcse": 0.0,
+              "mean_successful_fit_max_absolute_error_ep": 9.480519445887662,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 3.7812475102575402,
+              "successful_fits": 64,
+              "trials_sha256": "721fed1cac4771bad2e9d9a5003d6a7a2cea65c31f5bec08ce7930bb10839183"
+            },
+            "joint": {
+              "coverage": 0.999609375,
+              "coverage_mcse": 0.00027401264625476527,
+              "mean_successful_fit_max_absolute_error_ep": 12.656279194322643,
+              "severe_undercoverage": false,
+              "successful_fit_rmse_ep": 6.034410015901815,
+              "successful_fits": 64,
+              "trials_sha256": "b0c3fe51492c7b85be41fcf90a9ce041ee882fb02c4579b00dc681f973201f7e"
+            }
+          },
+          "free_minus_joint": {
+            "direction": "lower",
+            "mcse": 6.730125264887107,
+            "mean_mse_difference": -22.116271506187296
+          },
+          "zero_rmse_ep": 0.0
+        }
+      },
+      "boundaries": {
+        "free_offense": {
+          "qb": 34
+        },
+        "joint": {
+          "qb": 35
+        }
+      },
+      "failures": {
+        "free_offense": [],
+        "joint": []
+      }
+    }
+  },
+  "season_sha256": "8bca8e84b78c9a1eef1415340aba0fcc08ea92e4e9867b512e0747d901a085f2",
+  "seed": 2027010101,
+  "settings_sha256": "308911003cb9faa21f2d347cb7526dde3faa3575efc8356138f063f8e0659cb8",
+  "solver_sha256": "41646fd632160990d179e86f2ee96d4c5b605c85028d96fa3a5b776008a29588",
+  "structure": {
+    "levels": {
+      "defense": 32,
+      "game": 240,
+      "offense": 32,
+      "qb": 80
+    },
+    "peers": {
+      "equal_player": 80,
+      "first_unit": 49,
+      "opportunity_weighted": 80
+    },
+    "player_team_games": 548,
+    "plays": 17516,
+    "sha256": "fff8e55cb7ebd795a183db1b077fd4f9d9244cc99e3e89d6a97668b80554ae61"
+  },
+  "synthetic_only": true,
+  "versions": {
+    "numpy": "2.2.6",
+    "python": "3.13.2",
+    "scipy": "1.15.3"
+  }
+}

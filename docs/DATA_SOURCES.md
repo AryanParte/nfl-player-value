@@ -1,5 +1,15 @@
 # Data sources and provenance
 
+The [January 1 credit study](QB_CREDIT_RECOVERY_RESULTS.md) reuses
+the December 29–30 [season receipts](audits/2026-12-30-qb-season-links.json)
+for 2026 Weeks 1–16. It requires the original raw snapshot store and
+reconstructs 548 verified QB/team/game workloads. Schedules are from
+Lee Sharpe (nfldata) via nflverse. The play, roster and chart files are
+credited to nflverse contributors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Team composition and earlier-week counts are retrospective. Simulated
+performance and hypothetical supporting-cast measurements have no NFL
+outcome interpretation. No external proxy or new feed was used.
+
 The [mover counts](audits/2026-12-31-qb-mover-counts.json) reuse the
 [archived 2024 and 2025 reports](../config/multiseason-inputs-v1.json)
 and December 29–30 receipts below. Credit to nflverse contributors
