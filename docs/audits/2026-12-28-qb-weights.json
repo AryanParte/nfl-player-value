@@ -1,0 +1,62 @@
+{
+  "all_actor_proxy": {
+    "first_units": 18,
+    "first_without_exposure": 1,
+    "opportunities": 650,
+    "positive_actors": 21,
+    "tv_from_first": {
+      "equal_positive": "4/21",
+      "opportunity": "57/325",
+      "within_side": "41767/342720"
+    },
+    "tv_within_to_opportunity": "9/130"
+  },
+  "by_actor_mix": {
+    "mixed": {
+      "listed": 46,
+      "other": 38,
+      "sides": 3
+    },
+    "only_listed": {
+      "listed": 535,
+      "other": 0,
+      "sides": 14
+    },
+    "only_other": {
+      "listed": 0,
+      "other": 31,
+      "sides": 1
+    }
+  },
+  "checkpoint_sha256": "a7153644a0fb701d0947651b934dbffa8734f951eea4f220ca81ba8e3856ccd4",
+  "design_sha256": "bb35d461b69cc5203cdf1283957dd783f34e071cd8b91ef55464693a141dd92a",
+  "equal_side_listed_share": "300953/342720",
+  "full_cohort": false,
+  "qb_only": {
+    "first_units": 18,
+    "first_without_exposure": 1,
+    "opportunities": 650,
+    "positive_actors": 21,
+    "tv_from_first": {
+      "equal_positive": "4/21",
+      "opportunity": "57/325",
+      "within_side": "41767/342720"
+    },
+    "tv_within_to_opportunity": "9/130"
+  },
+  "qb_only_block": null,
+  "ranking_ready": false,
+  "roster_evidence": {
+    "events": {
+      "qb": 650
+    },
+    "listed": {
+      "qb": 18
+    },
+    "other": {
+      "qb": 4
+    }
+  },
+  "script_sha256": "de6324743d50ea794003fe788971e26915e65c206da6f1dab004d682e0498cd9",
+  "sides": 18
+}

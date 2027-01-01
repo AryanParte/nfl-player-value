@@ -1,0 +1,186 @@
+{
+  "code": {
+    "dropback_support.py": "03c0a95dfd1af56b4ad1261769374b0a0a1e3fc9e0de99225ceb52cc26d8eeba",
+    "pregame_followup.py": "5c929412801f106985f0c0084849d412283f90e01cb232ce60f87f7db5db1478",
+    "pregame_identity.py": "a460dfe6668bf66a9845dd82c66d040ae95df3ef6c7c4f0b87b40066ffe3feed"
+  },
+  "completion": {
+    "complete": false,
+    "extra_games": [],
+    "games": {
+      "2026_16_ARI_NO": "confirmed",
+      "2026_16_CAR_PIT": "confirmed",
+      "2026_16_CLE_BAL": "confirmed",
+      "2026_16_JAX_DAL": "confirmed",
+      "2026_16_LAC_MIA": "confirmed",
+      "2026_16_NE_NYJ": "confirmed",
+      "2026_16_NYG_DET": "not_due",
+      "2026_16_SF_KC": "confirmed",
+      "2026_16_TB_ATL": "confirmed",
+      "2026_16_TEN_LV": "confirmed"
+    }
+  },
+  "completion_policy": "clock-marker-schedule-v2",
+  "cutoff": "2026-12-28T14:03:56.989065+00:00",
+  "design_sha256": "33f139eff07123464846c1ffba0975139b5d6adc4a3ec533b456974f0a2ba6ea",
+  "kind": "pregame-followup-v1",
+  "lock_sha256": "558e5824d1a1eed33ff86dcf78cda090d2694ff0769dfbd3f6f5acbec9185a29",
+  "pit": {
+    "original_resolved": false,
+    "status": "no_roster_link"
+  },
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "results": {
+    "confirmed_games": 9,
+    "qb": {
+      "conflicting_events": 0,
+      "flagged": 650,
+      "later": {
+        "events": {
+          "listed": 581,
+          "listing_unavailable": 0,
+          "other": 69,
+          "unresolved": 0
+        },
+        "share_bounds": [
+          0.7903177521008404,
+          0.8903177521008404
+        ],
+        "sides": {
+          "direct": 17,
+          "only_other_actors": 1,
+          "unavailable": 2
+        }
+      },
+      "original": {
+        "events": {
+          "listed": 581,
+          "listing_unavailable": 0,
+          "other": 69,
+          "unresolved": 0
+        },
+        "share_bounds": [
+          0.7903177521008404,
+          0.8903177521008404
+        ],
+        "sides": {
+          "direct": 17,
+          "only_other_actors": 1,
+          "unavailable": 2
+        }
+      },
+      "paired_events": {
+        "both": 581,
+        "neither": 69
+      },
+      "paired_sides": 18,
+      "unknown_flags": 0
+    },
+    "roles": {
+      "CB": {
+        "changed": 0,
+        "complete": false,
+        "issues": {
+          "retrospective_unconfirmed_game": 2
+        },
+        "same": 18,
+        "unresolved": 2
+      },
+      "EDGE": {
+        "changed": 0,
+        "complete": false,
+        "issues": {
+          "retrospective_unconfirmed_game": 2
+        },
+        "same": 18,
+        "unresolved": 2
+      },
+      "IDL": {
+        "changed": 1,
+        "complete": false,
+        "issues": {
+          "retrospective_unconfirmed_game": 2,
+          "retrospective_unresolved_player_identity": 1,
+          "unresolved_player_identity": 1
+        },
+        "same": 16,
+        "unresolved": 3
+      },
+      "LB": {
+        "changed": 0,
+        "complete": false,
+        "issues": {
+          "retrospective_unconfirmed_game": 2
+        },
+        "same": 18,
+        "unresolved": 2
+      },
+      "QB": {
+        "changed": 0,
+        "complete": false,
+        "issues": {
+          "retrospective_unconfirmed_game": 2
+        },
+        "same": 18,
+        "unresolved": 2
+      },
+      "S": {
+        "changed": 0,
+        "complete": false,
+        "issues": {
+          "retrospective_unconfirmed_game": 2
+        },
+        "same": 18,
+        "unresolved": 2
+      }
+    },
+    "scheduled_sides": 20
+  },
+  "sources": {
+    "depth_charts": {
+      "raw": "43c09d68b33be1eadc778f5eca549f0ae045a1bf9402753db9443c626d5a3a5a",
+      "receipt": "21a808d00f40217e22997bfc53fa7a26f3aa175795de6cb3b216f03351505326",
+      "retrieval": {
+        "data": "2026-12-28T13:47:14.789173+00:00",
+        "license": "2026-12-28T14:03:56.989065+00:00",
+        "metadata": "2026-12-28T13:47:13.897538+00:00"
+      },
+      "revision": "112907beacb3ec23bddccc21f2462359ceaa47a1",
+      "updated": "2026-12-28T07:01:15Z"
+    },
+    "pbp": {
+      "raw": "d3282e04494c4cfc9b962da310ddfc3774eef50d59f4e76fc7c8a578c0407ee8",
+      "receipt": "64c89f01ea46a9b579ea489cc2e1228c1e337c8b74738f6ae2c9d0096d031359",
+      "retrieval": {
+        "data": "2026-12-28T13:47:11.389497+00:00",
+        "license": "2026-12-28T13:47:19.256799+00:00",
+        "metadata": "2026-12-28T13:47:10.855746+00:00"
+      },
+      "revision": "112907beacb3ec23bddccc21f2462359ceaa47a1",
+      "updated": "2026-12-28T10:01:32Z"
+    },
+    "rosters": {
+      "raw": "8f2f3ae7333dbd97783c0b2a6f4ff7413814f846ff579332006b061757f45496",
+      "receipt": "1fd8f303de61cae8af9e243395b7af602eca8c6ab3cb8f8a8447704506d95abb",
+      "retrieval": {
+        "data": "2026-12-28T13:47:18.396361+00:00",
+        "license": "2026-12-28T13:47:18.772290+00:00",
+        "metadata": "2026-12-28T13:47:17.241239+00:00"
+      },
+      "revision": "112907beacb3ec23bddccc21f2462359ceaa47a1",
+      "updated": "2026-12-28T07:02:38Z"
+    },
+    "schedules": {
+      "raw": "d48e21f1c969a87cc433ec9ae025715e476f21775151a0d0efea8cffdf275d92",
+      "receipt": "77ac2ab595161d777ec9d693d987f7811fbece462ac1bad49ffc61964cc92e5f",
+      "retrieval": {
+        "data": "2026-12-28T13:47:09.095322+00:00",
+        "license": "2026-12-28T13:47:09.432612+00:00",
+        "metadata": "2026-12-28T13:47:08.692716+00:00"
+      },
+      "revision": "112907beacb3ec23bddccc21f2462359ceaa47a1",
+      "updated": "2026-12-28T13:45:57Z"
+    }
+  }
+}

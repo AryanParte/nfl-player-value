@@ -2,6 +2,21 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 28 — complete the ten-game observation and continue blinded trials
+
+1. Verify the [42 receipts](docs/audits/gradient-confirmation-v1.jsonl)
+   and original local objects before batch 42. Continue the fixed
+   study within capacity. Require a final pass before a separately
+   frozen transfer, extra numerical checks, calibration and review.
+2. At the next run after NYG–DET kickoff, capture a new schedule,
+   play-by-play, chart and roster. Run the [fixed follow-up](docs/PREGAME_FOLLOWUP_RESULTS.md)
+   against the original lock. Retain every disposition and compare
+   revisions without replacing the nine-game checkpoint. Keep QB
+   usage, role assignment and participation proof distinct.
+3. Verify the PIT identity and changed IDL membership independently.
+   Resolve event conflicts before estimating defensive value. Check
+   production refresh separately, preserving the last valid Explorer.
+
 ## December 27 — verify prospective roles and continue numerical confirmation
 
 1. Recheck all 40 [receipts](docs/audits/gradient-confirmation-v1.jsonl)

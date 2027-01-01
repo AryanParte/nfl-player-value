@@ -1,5 +1,15 @@
 # Evaluation and release gates
 
+The [December 28 checkpoint](PREGAME_FOLLOWUP_RESULTS.md) retains
+all ten frozen games. Do not report a complete comparison for any
+role while a game remains outstanding. Check schedule identity and
+both retrieval times before counting a completed game. Preserve
+unconfirmed sides and unknown actor links in support bounds.
+Synthetic controls enumerate assignments of unresolved opportunities.
+The nine-game diagnostic requires exact replay, coverage of all
+confirmed sides, unique actors per event and rational weight checks.
+It cannot certify a ten-game comparison or a season estimate.
+
 The [pregame audit](PREGAME_LOCK_RESULTS.md) requires complete
 verified coverage for a full first-unit comparison. Separate
 unresolved sides from disagreements with later chart versions.
