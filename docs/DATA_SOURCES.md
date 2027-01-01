@@ -1,5 +1,16 @@
 # Data sources and provenance
 
+The [mover counts](audits/2026-12-31-qb-mover-counts.json) reuse the
+[archived 2024 and 2025 reports](../config/multiseason-inputs-v1.json)
+and December 29–30 receipts below. Credit to nflverse contributors
+for play-by-play and weekly rosters and Lee Sharpe via nfldata for
+schedules under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The [2024 weekly roster exception](QB_RECOVERY.md) verifies a local
+digest without an upstream checksum and remains research-only.
+The 2026 game inventory covers Weeks 1–16. Only Weeks 11–16 enter
+the prediction ledger. The retrieved files are retrospective. A new
+download cannot replace a missing pinned record.
+
 The [season link study](audits/2026-12-30-qb-season-links.json) reuses
 the December 29 schedule, chart and play records and joins
 [nflverse weekly rosters](https://github.com/nflverse/nflverse-data/releases/tag/weekly_rosters)

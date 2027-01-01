@@ -1,5 +1,13 @@
 # Evaluation and release gates
 
+The [mover design](QB_MOVER_DESIGN.md) tests prior-season terms
+against two comparators. Require lower equal-QB MSE against both
+overall and after every single QB, destination, game and connected
+group deletion, with no empty remainder, for descriptive stability.
+The [results](QB_MOVER_RESULTS.md) fail in both windows. Independent
+reweighting verifies the reversals. This retrospective test cannot
+admit a position, revise the qualification rule or replace calibration.
+
 The [season link audit](QB_SEASON_LINKS_DESIGN.md) requires complete
 clock-confirmed coverage, the original ten-game play keys and exact
 agreement between observed team connectivity, independent reachability

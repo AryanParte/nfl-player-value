@@ -1,5 +1,23 @@
 # Project status
 
+## December 31 — the QB prediction gain reverses under sparse observations
+
+The [mover study](docs/QB_MOVER_RESULTS.md) tested prior-season
+coefficients against Weeks 11–16. Among 13 movers the 2026 joint
+model reduced equal-QB mean squared error by 0.007542 versus team
+and 0.003847 versus removing just the QB term. The first gain
+reversed on removing a one-play mover. The second reversed on
+removing a different two-play mover. Play-weighted error increased
+against both. Neither year met the frozen stability rule. No QB
+credit or leaderboard release follows from the prediction study.
+
+Keep all 17 modules unavailable. Next freeze a known-answer check
+of cumulative player credit under team-only and portable QB effects.
+Verify the 51 blinded receipts before batch 51. The confirmation has
+3,264 of 7,168 trials recorded and no verdict. The last verified
+Week 16 Explorer has 660 players with scores withheld. See the
+[learning report](docs/learning/2026-12-31.md).
+
 ## December 30 — cross-team QB evidence covers five team pairs
 
 The [season study](docs/QB_SEASON_LINKS_RESULTS.md) verified all

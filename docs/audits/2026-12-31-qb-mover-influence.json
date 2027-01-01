@@ -1,0 +1,113 @@
+{
+  "code_sha256": "e8f26b5e6ac2f0161f8e540799efac668af6eb3cb89ea70dcc9c8a259c72a331",
+  "design_sha256": "28d5c58e2cf1cff96e3feae20975373e95ab7cf3490eabb8d00ef8bdb6f653f2",
+  "diagnostic": {
+    "common": {
+      "destinations": 0,
+      "games": 0,
+      "plays": 0,
+      "qbs": 0,
+      "workloads": []
+    },
+    "equal": {
+      "joint_minus_team": -0.007542023998240859,
+      "joint_minus_without_qb": -0.00384674158290882
+    },
+    "pooled": {
+      "joint_minus_team": 0.002840602276610651,
+      "joint_minus_without_qb": 0.004030748139121065
+    },
+    "reversals": {
+      "block": {
+        "empty": 1,
+        "omitted": [],
+        "shared": 0
+      },
+      "destination": {
+        "empty": 0,
+        "omitted": [
+          {
+            "affected": 1,
+            "plays": 2,
+            "remaining_delta": {
+              "joint_minus_team": -0.0006423699856703408,
+              "joint_minus_without_qb": 0.0025046786590090463
+            },
+            "removed": 1
+          },
+          {
+            "affected": 1,
+            "plays": 1,
+            "remaining_delta": {
+              "joint_minus_team": 0.008013664012416252,
+              "joint_minus_without_qb": -0.0026453546049627565
+            },
+            "removed": 1
+          }
+        ],
+        "shared": 0
+      },
+      "game": {
+        "empty": 0,
+        "omitted": [
+          {
+            "affected": 2,
+            "plays": 36,
+            "remaining_delta": {
+              "joint_minus_team": 0.008988680629894715,
+              "joint_minus_without_qb": -0.0013394992598385702
+            },
+            "removed": 1
+          },
+          {
+            "affected": 1,
+            "plays": 2,
+            "remaining_delta": {
+              "joint_minus_team": -0.0006423699856703408,
+              "joint_minus_without_qb": 0.0025046786590090463
+            },
+            "removed": 1
+          }
+        ],
+        "shared": 0
+      },
+      "qb": {
+        "empty": 0,
+        "omitted": [
+          {
+            "affected": 1,
+            "plays": 1,
+            "remaining_delta": {
+              "joint_minus_team": 0.008013664012416252,
+              "joint_minus_without_qb": -0.0026453546049627565
+            },
+            "removed": 1
+          },
+          {
+            "affected": 1,
+            "plays": 2,
+            "remaining_delta": {
+              "joint_minus_team": -0.0006423699856703408,
+              "joint_minus_without_qb": 0.0025046786590090463
+            },
+            "removed": 1
+          }
+        ],
+        "shared": 0
+      }
+    },
+    "weighting_gap": {
+      "intersection_qbs": {
+        "joint_minus_team": 0.0,
+        "joint_minus_without_qb": 0.0
+      },
+      "others": {
+        "joint_minus_team": -0.010382626274851535,
+        "joint_minus_without_qb": -0.007877489722029903
+      }
+    }
+  },
+  "kind": "qb-mover-influence-v1",
+  "prediction_sha256": "85b3cbfa26d3387db0c2eb1e6211451d94306ec6fde7e20ab74becfa6e9241b2",
+  "ranking_ready": false
+}
