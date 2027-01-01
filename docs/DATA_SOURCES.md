@@ -1,5 +1,15 @@
 # Data sources and provenance
 
+The [season link study](audits/2026-12-30-qb-season-links.json) reuses
+the December 29 schedule, chart and play records and joins
+[nflverse weekly rosters](https://github.com/nflverse/nflverse-data/releases/tag/weekly_rosters)
+retrieved December 30 at 14:47:56 UTC. Credit to nflverse contributors
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The roster file includes Week 17. Only regular-season observations
+through Week 16 enter identity, movement and benchmark checks.
+Status alone cannot prove a game appearance or an exact stint.
+The later roster is retrospective and does not advance the game cutoff.
+
 The [December 29 checkpoint](audits/2026-12-29-pregame-followup.json)
 records new retrievals of the same four sources credited below under
 CC BY 4.0. Schedule credit goes to Lee Sharpe (nfldata) via nflverse.

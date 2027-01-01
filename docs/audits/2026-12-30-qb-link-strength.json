@@ -1,0 +1,52 @@
+{
+  "code_sha256": "460f07c3ec6c562ce964e47d24659813989c36ce328a376f574a65da132bb1b8",
+  "design_sha256": "90ca3afdb056fb21c2e54f6690a6b01e79f21ed43f4da8ed171d4eb7964e17fd",
+  "kind": "qb-link-strength-v1",
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "results": {
+    "distinct_critical_games": 2,
+    "fragile": 3,
+    "pairs": [
+      {
+        "critical_games": 1,
+        "edges": 1,
+        "max_game_fraction": "122/123",
+        "min_leg": 1,
+        "squared_sum": "123/122"
+      },
+      {
+        "critical_games": 1,
+        "edges": 1,
+        "max_game_fraction": "56/61",
+        "min_leg": 35,
+        "squared_sum": "61/1960"
+      },
+      {
+        "critical_games": 0,
+        "edges": 1,
+        "max_game_fraction": "1655/12903",
+        "min_leg": 230,
+        "squared_sum": "561/76130"
+      },
+      {
+        "critical_games": 0,
+        "edges": 1,
+        "max_game_fraction": "3280/33517",
+        "min_leg": 277,
+        "squared_sum": "605/90856"
+      },
+      {
+        "critical_games": 2,
+        "edges": 2,
+        "max_game_fraction": "119560/124261",
+        "min_leg": 1,
+        "squared_sum": "124261/119560"
+      }
+    ]
+  },
+  "study_sha256": "8bca8e84b78c9a1eef1415340aba0fcc08ea92e4e9867b512e0747d901a085f2",
+  "unresolved": {
+    "aborted_actor_requires_review": 1
+  }
+}

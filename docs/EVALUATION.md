@@ -1,5 +1,16 @@
 # Evaluation and release gates
 
+The [season link audit](QB_SEASON_LINKS_DESIGN.md) requires complete
+clock-confirmed coverage, the original ten-game play keys and exact
+agreement between observed team connectivity, independent reachability
+and rational matrix rank. Test every game and QB deletion. Separate
+roster-only links and unverified actors. Preserve the mass of every
+unsupported chart cell. The [follow-up](QB_LINK_STRENGTH_DESIGN.md)
+checks how individual games support the estimable team differences
+on the observed forest. Its path formulas cannot be applied to cycles.
+These are assumption checks. Keep the 2026 Week 10 prediction test
+sealed and require independent numerical and calibration evidence.
+
 The [ten-game comparison](TEN_GAME_SUPPORT_DESIGN.md) requires exact
 replay of both observations and the original nine-game analyst report.
 Match eligible plays by game and play ID before comparing actor, team

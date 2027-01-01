@@ -2,6 +2,25 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Cross-team evidence
+
+In the [season study](QB_SEASON_LINKS_RESULTS.md) a QB connects two
+offenses only if the same verified actor took dropbacks on both.
+Every team stays in the analysis. In an additive model with fixed
+other offsets, team differences within a connected group cancel
+the common shift in QB and team effects. This relies on a single
+season rate following each QB. Allowing that rate to vary by team
+removes the connection. Compare the roster graph separately to
+show how many apparent moves lack recorded plays.
+
+Multiply each own-minus-average rate by its own workload. Within
+one group, shared shifts cancel from equal-workload differences.
+With different workloads the common comparison still matters
+unless all benchmark mass lies in that group. Preserving this
+distinction avoids treating a supported difference of rates as
+a supported difference of season totals. No reconstructed listing
+establishes historical availability at kickoff.
+
 ## Separating a QB from his offense
 
 The [ten-game check](TEN_GAME_SUPPORT_RESULTS.md) holds other play

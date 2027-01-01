@@ -1,5 +1,22 @@
 # Project status
 
+## December 30 — cross-team QB evidence covers five team pairs
+
+The [season study](docs/QB_SEASON_LINKS_RESULTS.md) verified all
+240 games through Week 16. Four QBs have dropbacks for two teams.
+In a fixed-offset design they connect five of 496 team pairs.
+Three of the five depend on at least one irreplaceable game.
+Across the three benchmarks no individual cumulative comparison
+is invariant to the remaining QB/team credit shifts. Keep all
+17 scoring modules unavailable.
+
+The blinded numerical study has 3,072 of 7,168 trials recorded.
+Verify the prefix before batch 48. Next assess the historical
+sample for an out-of-team prediction check before fitting.
+The [independent Explorer](docs/PRODUCTION_REFRESH.md) published
+December 29. Its live Week 16 snapshot has 660 player rows, all
+without CAVAA. See the [learning report](docs/learning/2026-12-30.md).
+
 ## December 29 — all ten games confirmed, QB credit still depends on assumptions
 
 The [paired comparison](docs/TEN_GAME_SUPPORT_RESULTS.md) found no
