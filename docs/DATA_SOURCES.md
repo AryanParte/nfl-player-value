@@ -1,5 +1,16 @@
 # Data sources and provenance
 
+The [December 29 checkpoint](audits/2026-12-29-pregame-followup.json)
+records new retrievals of the same four sources credited below under
+CC BY 4.0. Schedule credit goes to Lee Sharpe (nfldata) via nflverse.
+Play-by-play, roster and depth chart credit goes to nflverse
+contributors. The [comparison](audits/2026-12-29-benchmark-support.json)
+joins game and play identifiers, reconciles team, player and chart
+membership, and reports aggregate counts and weight sensitivities.
+The cutoff of 14:01:26.888481 UTC includes license retrieval.
+The new observations preserve the December 27 pregame assignments and
+December 28 checkpoint. These local receipts do not refresh the site.
+
 The [December 28 checkpoint](PREGAME_FOLLOWUP_RESULTS.md) uses
 [nflverse play-by-play](https://github.com/nflverse/nflverse-data/releases/tag/pbp),
 [charts](https://github.com/nflverse/nflverse-data/releases/tag/depth_charts)

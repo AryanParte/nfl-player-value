@@ -2,6 +2,22 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## December 29 — test what evidence separates QB and team credit
+
+1. Recheck the [45 receipts](docs/audits/gradient-confirmation-v1.jsonl)
+   and saved objects before batch 45. Keep the numerical decision
+   blinded until the complete fixed study. Only a final pass permits
+   a separately frozen transfer study, further checks and calibration.
+2. The [ten-game comparison](docs/TEN_GAME_SUPPORT_RESULTS.md) is
+   complete. Specify a season design check for cross-team QB links
+   before using new records. Distinguish moves verified by dropbacks
+   on both teams from roster changes alone. Preserve signed totals,
+   all games, benchmark membership and sealed scoring evidence.
+3. Verify the unresolved PIT identity, changed IDL assignment and
+   defensive participation independently. Require admission before
+   any leaderboard entry. Check the next independent refresh and
+   preserve the latest valid Explorer release.
+
 ## December 28 — complete the ten-game observation and continue blinded trials
 
 1. Verify the [42 receipts](docs/audits/gradient-confirmation-v1.jsonl)

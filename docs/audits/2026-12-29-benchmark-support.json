@@ -1,0 +1,245 @@
+{
+  "code": {
+    "pregame_revisions.py": "4a8f12452e2e830f579803abbb00a5d085933b97989e22b24867c1f3db86da2f",
+    "qb_group_shifts.py": "1ca3d7b495e00da1e28bd3939ec753c614c00bab47702eebcf5a7369b7d77a7f",
+    "qb_weight_support.py": "de6324743d50ea794003fe788971e26915e65c206da6f1dab004d682e0498cd9",
+    "ten_game_support.py": "41803ee40d56a45ede28e6e8009f4f34aff19f4e05ec12735a6b3fde4b7a48cc"
+  },
+  "design_sha256": "8dc61b329b04f9a16d8687b6602842e7154e70d41b1eb0c791907ddd301999bc",
+  "kind": "ten-game-support-v1",
+  "lock_sha256": "558e5824d1a1eed33ff86dcf78cda090d2694ff0769dfbd3f6f5acbec9185a29",
+  "observation_sha256": "7dc0f4fd34ab086e8eafd54356b9767152914a95b010343ba58544e17a71a591",
+  "prior_nine": {
+    "all_actor_proxy": {
+      "first_units": 18,
+      "first_without_exposure": 1,
+      "opportunities": 650,
+      "positive_actors": 21,
+      "tv_from_first": {
+        "equal_positive": "4/21",
+        "opportunity": "57/325",
+        "within_side": "41767/342720"
+      },
+      "tv_within_to_opportunity": "9/130"
+    },
+    "block": null,
+    "by_actor_mix": {
+      "mixed": {
+        "listed": 46,
+        "other": 38,
+        "sides": 3
+      },
+      "only_listed": {
+        "listed": 535,
+        "other": 0,
+        "sides": 14
+      },
+      "only_other": {
+        "listed": 0,
+        "other": 31,
+        "sides": 1
+      }
+    },
+    "equal_side_listed_share": "300953/342720",
+    "roster_evidence": {
+      "events": {
+        "qb": 650
+      },
+      "listed": {
+        "qb": 18
+      },
+      "other": {
+        "qb": 4
+      }
+    },
+    "structural": {
+      "benchmark_shifts": {
+        "equal_positive": {
+          "cold_only": "1/18",
+          "group_tv": "1/6",
+          "invariant": false,
+          "player_tv": "4/21"
+        },
+        "opportunity": {
+          "cold_only": "1/18",
+          "group_tv": "38/325",
+          "invariant": false,
+          "player_tv": "57/325"
+        },
+        "within_side": {
+          "cold_only": "1/18",
+          "group_tv": "1/18",
+          "invariant": false,
+          "player_tv": "41767/342720"
+        }
+      },
+      "cumulative": {
+        "equal_positive": {
+          "actors": 21,
+          "equal_workload_pairs": 2,
+          "invariant_pairs": 0,
+          "invariant_totals": 0,
+          "pairs": 210
+        },
+        "first": {
+          "actors": 21,
+          "equal_workload_pairs": 2,
+          "invariant_pairs": 0,
+          "invariant_totals": 0,
+          "pairs": 210
+        },
+        "opportunity": {
+          "actors": 21,
+          "equal_workload_pairs": 2,
+          "invariant_pairs": 0,
+          "invariant_totals": 0,
+          "pairs": 210
+        }
+      },
+      "groups": 19,
+      "isolated": 1
+    }
+  },
+  "prior_sha256": "a7153644a0fb701d0947651b934dbffa8734f951eea4f220ca81ba8e3856ccd4",
+  "prior_weights_sha256": "8376026ff33cc7da62e587c9650aa0fdad1aaea78eaa868bab01982464504af8",
+  "qualification_granted": false,
+  "ranking_ready": false,
+  "revisions": {
+    "lost_games": [],
+    "new_games": [
+      "2026_16_NYG_DET"
+    ],
+    "pending": [],
+    "shared_charts": {
+      "CB": {
+        "same": 18
+      },
+      "EDGE": {
+        "same": 18
+      },
+      "IDL": {
+        "both_unresolved": 1,
+        "same": 17
+      },
+      "LB": {
+        "same": 18
+      },
+      "QB": {
+        "same": 18
+      },
+      "S": {
+        "same": 18
+      }
+    },
+    "shared_dropbacks": {
+      "added": 0,
+      "changed_actor": 0,
+      "changed_team": 0,
+      "common": 650,
+      "removed": 0,
+      "unchanged": 650
+    },
+    "shared_games": [
+      "2026_16_ARI_NO",
+      "2026_16_CAR_PIT",
+      "2026_16_CLE_BAL",
+      "2026_16_JAX_DAL",
+      "2026_16_LAC_MIA",
+      "2026_16_NE_NYJ",
+      "2026_16_SF_KC",
+      "2026_16_TB_ATL",
+      "2026_16_TEN_LV"
+    ]
+  },
+  "ten_games": {
+    "all_actor_proxy": {
+      "first_units": 20,
+      "first_without_exposure": 1,
+      "opportunities": 721,
+      "positive_actors": 24,
+      "tv_from_first": {
+        "equal_positive": "5/24",
+        "opportunity": "2351/14420",
+        "within_side": "130061/1142400"
+      },
+      "tv_within_to_opportunity": "911/14420"
+    },
+    "block": null,
+    "by_actor_mix": {
+      "mixed": {
+        "listed": 79,
+        "other": 41,
+        "sides": 4
+      },
+      "only_listed": {
+        "listed": 570,
+        "other": 0,
+        "sides": 15
+      },
+      "only_other": {
+        "listed": 0,
+        "other": 31,
+        "sides": 1
+      }
+    },
+    "equal_side_listed_share": "1012339/1142400",
+    "roster_evidence": {
+      "events": {
+        "qb": 721
+      },
+      "listed": {
+        "qb": 20
+      },
+      "other": {
+        "qb": 5
+      }
+    },
+    "structural": {
+      "benchmark_shifts": {
+        "equal_positive": {
+          "cold_only": "1/20",
+          "group_tv": "7/40",
+          "invariant": false,
+          "player_tv": "5/24"
+        },
+        "opportunity": {
+          "cold_only": "1/20",
+          "group_tv": "1531/14420",
+          "invariant": false,
+          "player_tv": "2351/14420"
+        },
+        "within_side": {
+          "cold_only": "1/20",
+          "group_tv": "1/20",
+          "invariant": false,
+          "player_tv": "130061/1142400"
+        }
+      },
+      "cumulative": {
+        "equal_positive": {
+          "actors": 24,
+          "equal_workload_pairs": 6,
+          "invariant_pairs": 0,
+          "invariant_totals": 0,
+          "pairs": 276
+        },
+        "first": {
+          "actors": 24,
+          "equal_workload_pairs": 6,
+          "invariant_pairs": 0,
+          "invariant_totals": 0,
+          "pairs": 276
+        },
+        "opportunity": {
+          "actors": 24,
+          "equal_workload_pairs": 6,
+          "invariant_pairs": 0,
+          "invariant_totals": 0,
+          "pairs": 276
+        }
+      },
+      "groups": 21,
+      "isolated": 1
+    }
+  }
+}

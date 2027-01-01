@@ -1,5 +1,16 @@
 # Evaluation and release gates
 
+The [ten-game comparison](TEN_GAME_SUPPORT_DESIGN.md) requires exact
+replay of both observations and the original nine-game analyst report.
+Match eligible plays by game and play ID before comparing actor, team
+and chart changes. Separate newly confirmed games. Block a complete
+diagnostic on incomplete coverage, ambiguous links, missing QB roster
+support or teams and actors spanning sides. Reconcile the exact group
+shift bound with its attainable value and verify workloads in player
+and group coordinates. Synthetic assignments check both invariance
+and failure. A nonzero sensitivity is a counterexample to invariance,
+without evidence about how likely that shift is.
+
 The [December 28 checkpoint](PREGAME_FOLLOWUP_RESULTS.md) retains
 all ten frozen games. Do not report a complete comparison for any
 role while a game remains outstanding. Check schedule identity and

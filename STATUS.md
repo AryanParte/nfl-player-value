@@ -1,5 +1,20 @@
 # Project status
 
+## December 29 — all ten games confirmed, QB credit still depends on assumptions
+
+The [paired comparison](docs/TEN_GAME_SUPPORT_RESULTS.md) found no
+revisions to 650 earlier dropback links. NYG–DET added 71. The
+20 original QB listings agree with the later file, and 19 have
+recorded dropbacks. All 24 player totals and all 276 pair differences
+can move in a simplified QB/team design without changing observed
+play means. This holds under all three benchmarks. No scoring module
+is admitted. Keep defensive interior identity gaps explicit.
+
+The [blinded study](docs/GRADIENT_CONFIRMATION_DESIGN.md) has
+2,880 of 7,168 trials recorded. Verify the prefix before batch 45.
+This work builds on PR #70. The local receipts leave the independent
+Explorer release unchanged. See the [learning report](docs/learning/2026-12-29.md).
+
 ## December 28 — nine confirmed games, ten retained
 
 The [follow-up](docs/PREGAME_FOLLOWUP_RESULTS.md) verified nine
