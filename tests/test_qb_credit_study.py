@@ -9,6 +9,7 @@ import numpy as np
 from scripts import qb_credit_inputs as inputs
 from scripts import qb_credit_math as credit
 from scripts import qb_credit_study as study
+from scripts import qb_team_signal as signal
 from test_qb_math import plan
 
 
@@ -90,6 +91,48 @@ class CreditDesignTests(unittest.TestCase):
                 )
                 if arm == "free_offense":
                     self.assertAlmostEqual(target["offense"], 0, places=11)
+
+
+class TeamSignalTests(unittest.TestCase):
+    def test_team_mix_uses_only_own_observed_players_and_exact_workload(self):
+        pop = population()
+        np.testing.assert_allclose(signal.composition(pop), [[0.4, 0.6, 0.0], [0, 0, 1]])
+        d = pop.design("joint")
+        reference = credit.known_risk(pop, d, plan())
+        audit = signal.analyze(pop, plan(), reference)
+        for cell in audit.values():
+            self.assertLess(cell["clean_change_mse"], 0)
+            self.assertAlmostEqual(cell["independent"]["mean_coverage"], 0.95)
+        reference["first_unit"]["portable_rmse"] += 0.01
+        with self.assertRaisesRegex(ValueError, "reconcile"):
+            signal.analyze(pop, plan(), reference)
+
+    def test_measurement_error_covariance_against_augmented_observation_solve(self):
+        pop = population()
+        d = pop.design("joint")
+        cfg = plan()
+        sd = cfg["simulation_effect_sd"]
+        noise = cfg["simulation_noise_sd"]
+        tau = sd["offense"]
+        mix = signal.composition(pop)
+        verified = signal.augmented_errors(d, sd, noise, tau, mix)
+        q, o = d.group_indices[:2]
+        m = len(o)
+        rows = np.eye(len(d.names))[o]
+        x = np.vstack([d.x, rows])
+        f, z = x[:, :1], x[:, 1:]
+        g = np.diag([sd[k.split("/")[0]] ** 2 for k in d.names[1:]])
+        errors = np.diag([noise**2] * len(d.x) + [tau**2] * m)
+        vi = np.linalg.inv(z @ g @ z.T + errors)
+        residual = vi - vi @ f @ np.linalg.inv(f.T @ vi @ f) @ f.T @ vi
+        # The same estimator gets either accurate or contaminated measurements.
+        mapping = (g @ z.T @ residual)[q - 1]
+        for dirty in (0, 1):
+            actual = z.copy()
+            actual[-m:, q - 1] += dirty * mix
+            change = mapping @ actual - np.eye(len(g))[q - 1]
+            expected = change @ g @ change.T + mapping @ errors @ mapping.T
+            np.testing.assert_allclose(verified[dirty], expected, atol=1e-11, rtol=0)
 
 
 class TrialTests(unittest.TestCase):

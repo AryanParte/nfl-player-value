@@ -1,0 +1,61 @@
+{
+  "benchmarks": {
+    "equal_player": {
+      "clean_change_mse": -411.6268562519697,
+      "contaminated": {
+        "mean_coverage": 0.895833739700795,
+        "rmse_ep": 51.25462087942656
+      },
+      "contamination_change_mse": 1349.6967258623179,
+      "gain_erased": true,
+      "independent": {
+        "mean_coverage": 0.95,
+        "rmse_ep": 35.73988578089515
+      },
+      "original": {
+        "mean_coverage": 0.95,
+        "rmse_ep": 41.09703507411941
+      }
+    },
+    "first_unit": {
+      "clean_change_mse": -407.427753075038,
+      "contaminated": {
+        "mean_coverage": 0.894164813849643,
+        "rmse_ep": 50.6989567655038
+      },
+      "contamination_change_mse": 1336.523267141054,
+      "gain_erased": true,
+      "independent": {
+        "mean_coverage": 0.95,
+        "rmse_ep": 35.12635691285633
+      },
+      "original": {
+        "mean_coverage": 0.95,
+        "rmse_ep": 40.51282146486971
+      }
+    },
+    "opportunity_weighted": {
+      "clean_change_mse": -407.1493874231535,
+      "contaminated": {
+        "mean_coverage": 0.8941054727991318,
+        "rmse_ep": 50.67943419588256
+      },
+      "contamination_change_mse": 1335.612158425265,
+      "gain_erased": true,
+      "independent": {
+        "mean_coverage": 0.95,
+        "rmse_ep": 35.11115053639691
+      },
+      "original": {
+        "mean_coverage": 0.95,
+        "rmse_ep": 40.4962008022071
+      }
+    }
+  },
+  "code_sha256": "1f26350c0bd7634a0566785672e9128fedf1da8df473ef1908a32ebb6e517df7",
+  "credit_sha256": "c9ca4ec7853ba27acdde59bf3e2b8318cc47f4a9b9cb52c939a32b81a2eb01a8",
+  "design_sha256": "e779a29eaa454339d2d620770d98a2b2faa521aa5b1b86cdf84424fa4888f579",
+  "kind": "qb-team-signal-v1",
+  "ranking_ready": false,
+  "synthetic_only": true
+}
