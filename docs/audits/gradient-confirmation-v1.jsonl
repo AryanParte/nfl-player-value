@@ -51,3 +51,4 @@
 {"batch": 50, "build_seconds": 137.63039008295164, "bytes": 75516165, "manifest": "87cc1bb5e649d9a011d6b3b0b2dcdb7b96321cd56bf760ddf382886da8d22de2", "replay_seconds": 136.31173704192042, "revision": "e41359ceae1e03a59c5b3b80783b3229dcac7625"}
 {"batch": 51, "build_seconds": 237.51829195814207, "bytes": 75160783, "manifest": "d26fd941908b49dfe42d1bb2dc71b5269ca22e70a4f8f752ee9d1b9b3fbdea1f", "replay_seconds": 208.17266154196113, "revision": "3bcd56acaad01ad530a167767c33e9435a4e9542"}
 {"batch": 52, "build_seconds": 149.69041924970224, "bytes": 75467459, "manifest": "aaa1c3022b86060f086d5b12e38b713c63b6a0474bdf7483c8fd34fb98b35475", "replay_seconds": 153.55880754208192, "revision": "67d191db347693f0d5d7b75cff2fd419e7ebcc2d"}
+{"batch": 53, "build_seconds": 213.83701949985698, "bytes": 75138778, "manifest": "58d1a88d13fc6f4ce82c06079bbec866a95ac135f2c6cbd74a250ddb24560263", "replay_seconds": 419.4279339578934, "revision": "2d7ac0311513ba51b2ef9faa311070c856f1e38e"}

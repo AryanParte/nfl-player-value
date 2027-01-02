@@ -1,0 +1,216 @@
+{
+  "code": {
+    "qb_line.py": "a3cf2a70df59cd21eada9bf2e1041e34b7a1e6ee0c052cf7fa589f14231f5cb6",
+    "qb_line_rank.py": "39cac21087687377f1fe5cd9baac0668b956485102dba3a1e91c00281af0f043",
+    "qb_line_study.py": "40226af80e4890927156f88da401d2681961ee91f18254d84248f0a313d3f992"
+  },
+  "design_sha256": "0cdd67e1a8b086fdf2a19d4de6a686b4a898a13b8fe754b183ac09abd3ce7e35",
+  "exact_participation_validated": false,
+  "historical": {
+    "attribution": "FTN Data via nflverse; PBP and schedules via nflverse",
+    "depth_charts": "e93594899b3e775416aba905fed1dd22cafb8efaa15d10f4b397b9a14cfdc794",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt",
+    "lineup_report": "62f3bfabba7ca58f1f4c3b3b9e3c8993b327ca96772ab232d63666e9819433c9",
+    "offensive_report": "97363672ae959a88782a4fd459e5711eabfd1cccdcf9a83dae11047579b5e293",
+    "split": "f447fc8a36ff59f968c62f56aaa5d03cea962156afb63800fd827e50afaf19fb",
+    "table_sha256": "76d69fb0d833e6193bedfb67812dccad23e71a3b129329f3cb8df38f36e93619",
+    "weekly_roster": "6d3845dabb7e41a567115c47c2648b2ca4f4145fb970935aa3a35ed0fa9d9835"
+  },
+  "prior_sha256": "c9ca4ec7853ba27acdde59bf3e2b8318cc47f4a9b9cb52c939a32b81a2eb01a8",
+  "rank_design_sha256": "7cfc74cb5bb42a9df5dd1784f97a25c9ef7a643f2e236614bd50010a7d3729e5",
+  "ranking_ready": false,
+  "season": {
+    "dropped_from_qb_scope": {
+      "non_qb": 28,
+      "unresolved": 1
+    },
+    "paired": {
+      "different": 9,
+      "unchanged": 69,
+      "unknown": 402
+    },
+    "prior_capture": {
+      "21a808d00f40217e22997bfc53fa7a26f3aa175795de6cb3b216f03351505326": 2,
+      "30dffcecbebac4561482ec51b05b68f929cf343f4757f3110b40871d461ca040": 116,
+      "b0af3dae42c708056897e3c69502e1e696e1210255fd8f3166476f8335bbafeb": 100,
+      "ce3331952271741cdfe59502c67b1998d9a5a9bf97c9bf2d26f252193b63b29b": 56,
+      "d56a2973407c36a6e742733012658db993446f9ce9e28cfe83b363e575fa4b2f": 2,
+      "ff3ae87ce0dd16677b67f844da00c5a2a28d4af3578a67a9860d67b221286eff": 18,
+      "missing": 186
+    },
+    "qb_component_shifts": {
+      "affected": {
+        "equal_player": 80,
+        "first_unit": 80,
+        "opportunity_weighted": 80
+      },
+      "components": 28,
+      "players": 80
+    },
+    "reconstructed": {
+      "chart": {
+        "changed_slots": {
+          "1": 100,
+          "2": 40,
+          "3": 9
+        },
+        "complete": 480,
+        "quarterbacks": {
+          "all": 80,
+          "deletion_stable": 36,
+          "listed": 80,
+          "multiple_sets": 53
+        },
+        "support": {
+          "all_cells": 548,
+          "all_plays": 17516,
+          "deletion_stable_cells": 369,
+          "deletion_stable_plays": 12648,
+          "listed_cells": 548,
+          "listed_plays": 17516,
+          "multiple_sets_cells": 482,
+          "multiple_sets_plays": 15992
+        },
+        "team_games": 480,
+        "transitions": {
+          "different": 149,
+          "first": 84,
+          "unchanged": 315
+        }
+      },
+      "checked": {
+        "changed_slots": {
+          "1": 100,
+          "2": 40,
+          "3": 9
+        },
+        "complete": 480,
+        "quarterbacks": {
+          "all": 80,
+          "deletion_stable": 36,
+          "listed": 80,
+          "multiple_sets": 53
+        },
+        "support": {
+          "all_cells": 548,
+          "all_plays": 17516,
+          "deletion_stable_cells": 369,
+          "deletion_stable_plays": 12648,
+          "listed_cells": 548,
+          "listed_plays": 17516,
+          "multiple_sets_cells": 482,
+          "multiple_sets_plays": 15992
+        },
+        "team_games": 480,
+        "transitions": {
+          "different": 149,
+          "first": 84,
+          "unchanged": 315
+        }
+      },
+      "identity": {
+        "affected_sides": {},
+        "literal_labels": {
+          "OL": 2400
+        }
+      },
+      "line_comparisons": {
+        "direct_swaps": 104,
+        "known_offsets": {
+          "estimable_pairs": 146,
+          "extra_rank": 88,
+          "nuisance_rank": 84
+        },
+        "opponent_intercepts": {
+          "estimable_pairs": 146,
+          "extra_rank": 88,
+          "nuisance_rank": 115
+        },
+        "pairs": 28203,
+        "players": 238,
+        "rows": 548
+      }
+    },
+    "source_audit_sha256": "8bca8e84b78c9a1eef1415340aba0fcc08ea92e4e9867b512e0747d901a085f2",
+    "timely": {
+      "chart": {
+        "changed_slots": {},
+        "complete": 78,
+        "quarterbacks": {
+          "all": 80,
+          "deletion_stable": 5,
+          "listed": 54,
+          "multiple_sets": 18
+        },
+        "support": {
+          "all_cells": 548,
+          "all_plays": 17516,
+          "deletion_stable_cells": 15,
+          "deletion_stable_plays": 450,
+          "listed_cells": 93,
+          "listed_plays": 2764,
+          "multiple_sets_cells": 44,
+          "multiple_sets_plays": 1352
+        },
+        "team_games": 480,
+        "transitions": {
+          "first": 84,
+          "unknown": 464
+        }
+      },
+      "checked": {
+        "changed_slots": {},
+        "complete": 77,
+        "quarterbacks": {
+          "all": 80,
+          "deletion_stable": 4,
+          "listed": 54,
+          "multiple_sets": 18
+        },
+        "support": {
+          "all_cells": 548,
+          "all_plays": 17516,
+          "deletion_stable_cells": 12,
+          "deletion_stable_plays": 354,
+          "listed_cells": 92,
+          "listed_plays": 2735,
+          "multiple_sets_cells": 43,
+          "multiple_sets_plays": 1323
+        },
+        "team_games": 480,
+        "transitions": {
+          "first": 84,
+          "unknown": 464
+        }
+      },
+      "identity": {
+        "affected_sides": {
+          "missing_week": 1,
+          "no_prior_receipt": 186,
+          "stale_snapshot": 216
+        },
+        "literal_labels": {
+          "OL": 389
+        }
+      },
+      "line_comparisons": {
+        "direct_swaps": 15,
+        "known_offsets": {
+          "estimable_pairs": 15,
+          "extra_rank": 20,
+          "nuisance_rank": 56
+        },
+        "opponent_intercepts": {
+          "estimable_pairs": 0,
+          "extra_rank": 5,
+          "nuisance_rank": 86
+        },
+        "pairs": 17955,
+        "players": 190,
+        "rows": 92
+      }
+    },
+    "workload_sha256": "fff8e55cb7ebd795a183db1b077fd4f9d9244cc99e3e89d6a97668b80554ae61"
+  }
+}

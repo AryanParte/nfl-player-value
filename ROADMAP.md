@@ -2,6 +2,19 @@
 
 Target release: **November 7, 2026**. Research and design were approved on October 18. This roadmap deliberately reserves time for validation and release repair rather than adding increasingly elaborate models.
 
+## January 2, 2027 — test portable information without carrying over credit
+
+1. Keep the [line measurement decision](docs/QB_LINE_RESULTS.md).
+   The next QB study should freeze a comparison of prior-season
+   evidence against the same estimator without it. Test portability,
+   team persistence, skill changes and zero current QB effects on
+   fresh synthetic draws. Keep past games out of cumulative credit.
+2. Verify the 54 blinded receipts before batch 54. Require all 112
+   batches, subsequent transfer, numerical checks and calibration.
+3. Keep participation and defensive assignment gaps visible. Confirm
+   independent capture and replay after the January 1 rate limit.
+   Keep the last valid Explorer on failure.
+
 ## January 1, 2027 — test what information is available about teammates
 
 1. Retain the [negative decision](docs/QB_CREDIT_RECOVERY_RESULTS.md).

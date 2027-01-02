@@ -129,6 +129,8 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  scripts/qb_link_strength.py tests/test_qb_link_strength.py \
  scripts/qb_mover_cohort.py scripts/qb_mover_data.py tests/test_qb_mover_cohort.py \
  scripts/qb_mover_study.py scripts/qb_mover_influence.py tests/test_qb_mover_study.py \
+ scripts/qb_line_rank.py tests/test_qb_line_rank.py \
+ scripts/qb_line.py scripts/qb_line_study.py tests/test_qb_line.py \
  scripts/qb_credit_inputs.py scripts/qb_credit_math.py scripts/qb_credit_study.py scripts/qb_team_signal.py tests/test_qb_credit_study.py \
  scripts/qb_team_history.py tests/test_qb_team_history.py
 

@@ -2,6 +2,19 @@
 
 Approved research direction, October 18, 2026. This is the implementation contract, not a claim that the model has already been fitted or validated.
 
+## Offensive line evidence and identifiability
+
+The [line measurement study](QB_LINE_RESULTS.md) distinguishes later
+chart reconstruction, chart capture before kickoff, weekly team
+identity and actual snap evidence. None alone measures protection.
+Holding QB and offense fixed, a pairwise lineman difference must lie
+in the design row space to be identified by that additive model.
+Opposing defenses may explain variation otherwise attributed to a
+line change. Even adding a column for each participating lineman
+leaves a compensating shift between an offense and its QBs possible.
+Do not use the depth chart as a per-play exposure or assign an
+adjustment based on listed starters.
+
 ## QB and offense credit under controlled outcomes
 
 The [paired diagnosis](QB_CREDIT_RECOVERY_RESULTS.md) replaces performance
