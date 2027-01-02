@@ -1,5 +1,23 @@
 # Project status
 
+## January 2, 2027 — line changes cannot separate QB and offense value
+
+The [line study](docs/QB_LINE_RESULTS.md) found 149 changes within
+the same QB and team across reconstructed charts. Only 77 of 480
+team-games had a chart archived before kickoff and five corroborated
+weekly identities. In that panel, allowing for opposing defenses left
+zero identifiable lineman pairs under the within-QB/team specification.
+Even perfect line regressors leave all 80 QB totals ambiguous under
+each benchmark with unrestricted offense effects.
+
+Keep all scores unavailable. Next freeze a prior-season evidence
+experiment with skill changes and a zero current effect control.
+The blinded study has 54 verified receipts covering 3,456 of 7,168
+trials. Verify the prefix before batch 54. The January 1 scheduled
+Explorer build hit HTTP 403 during capture and skipped publication.
+The last verified release covers Week 16. See the
+[learning report](docs/learning/2027-01-02.md).
+
 ## January 1, 2027 — the QB adjustment trades false credit for lost signal
 
 The [paired simulation](docs/QB_CREDIT_RECOVERY_RESULTS.md) on Week 16
