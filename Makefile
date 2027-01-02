@@ -15,6 +15,7 @@ PYTHON_FORMAT_FILES = src/nfl_value/baseline_cli.py tests/test_release_reliabili
  src/nfl_value/recovery_io.py src/nfl_value/recovery.py src/nfl_value/recovery_cli.py tests/test_recovery.py \
  src/nfl_value/readiness.py src/nfl_value/refresh_candidate.py src/nfl_value/readiness_cli.py tests/test_readiness.py \
  src/nfl_value/launch_bundle.py src/nfl_value/launch_cli.py tests/test_launch_bundle.py \
+ scripts/explorer_capture.py tests/test_explorer_capture.py \
  src/nfl_value/production.py src/nfl_value/production_cli.py tests/test_production.py \
  src/nfl_value/qb_math.py src/nfl_value/qb_recovery.py src/nfl_value/qb_simulation.py \
  src/nfl_value/qb_recovery_cli.py src/nfl_value/qb_variance_control.py src/nfl_value/research_roster.py \

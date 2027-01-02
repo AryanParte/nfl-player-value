@@ -62,7 +62,9 @@ jobs:
           python -m nfl_value.production_cli previous --workspace work/production "${args[@]}"
       - name: Capture sources and build immutable candidate
         id: build
-        run: python -m nfl_value.production_cli build --workspace work/production --output artifacts/production
+        env:
+          EXPLORER_METADATA_TOKEN: ${{ github.token }}
+        run: python -m scripts.explorer_capture --workspace work/production --output artifacts/production
       - name: Restore and recheck the exact deployable bytes
         env:
           ARCHIVE_SHA: ${{ steps.build.outputs.sha256 }}
