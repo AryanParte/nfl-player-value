@@ -1,5 +1,42 @@
 # Explorer production refresh
 
+## January 2 capture recovery
+
+[January 1 run 53208031272](https://github.com/AryanParte/nfl-player-value/actions/runs/53208031272)
+restored the previous candidate and stopped with HTTP 403, rate limit
+exceeded, in the capture and build step. Publication was skipped.
+That log did not identify the request. Release metadata is the
+GitHub API dependency exposed to the anonymous rate limit during
+capture. The previous successful release remains the last verified
+snapshot described below.
+
+On the canonical main workflow the capture step now passes its existing
+read-only job token as `EXPLORER_METADATA_TOKEN`. The CLI removes this
+variable before running git or build tools. Only the initial HTTPS
+request for a registered nflverse release tag gets an authorization
+header. Assets, license files and redirects use public access, including
+redirects to the same host. Ordinary local capture stays anonymous.
+No token is required for offline tests or replay.
+
+Historical experiments check the digest of every Python file under
+`src/nfl_value`. An initial in-package transport change broke those
+checks. The standalone `scripts.explorer_capture` process instead
+binds the production CLI's capture reference for one build and restores
+it on exit. It uses the original capture function's fetch argument.
+The read limit, source registry, offline replay, provenance and existing
+package digests stay intact. Keep this adapter single-use. When a new
+scientific package version is deliberately validated, prefer making
+the fetch argument explicit on the build entry point.
+
+On an HTTP failure check the source kind, stage, status and any exhausted
+quota indicator. No anonymous retry follows an authenticated failure.
+No failed capture can advance the release. Check the next independent
+run for successful capture, readiness, retention, replay and Pages before
+claiming recovery. The workflow schedule, privileges, admission checks
+and development automation are unchanged.
+
+## Verified publication history
+
 The `Refresh and publish Defense Explorer` workflow implements independent
 source capture, verification, release retention and GitHub Pages deployment.
 It is **Explorer-only**: observed events, team context, missingness and the pinned
